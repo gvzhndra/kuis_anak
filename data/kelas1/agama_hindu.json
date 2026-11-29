@@ -4,7 +4,8 @@
  "source": "Buku Siswa Pendidikan Agama Hindu dan Budi Pekerti untuk SD Kelas I (Kemendikdasmen) · Bab 1–2",
  "chapters": [
   "Bab 1 Cerita Ramayana",
-  "Bab 2 Ciptaan Hyang Widhi Wasa"
+  "Bab 2 Ciptaan Hyang Widhi Wasa",
+  "Bab 3 Subha dan Asubha Karma"
  ],
  "questions": [
   {
@@ -665,12 +666,341 @@
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
    "id": "k1-agama_hindu-044"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Karma artinya …",
+   "choices": [
+    "perbuatan",
+    "makanan",
+    "permainan",
+    "pakaian"
+   ],
+   "answer": 0,
+   "explain": "Karma = perbuatan.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-045"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Subha Karma artinya perbuatan yang …",
+   "choices": [
+    "baik",
+    "buruk",
+    "malas",
+    "nakal"
+   ],
+   "answer": 0,
+   "explain": "Subha Karma = perbuatan baik.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-046"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Asubha Karma artinya perbuatan yang …",
+   "choices": [
+    "buruk / tidak baik",
+    "baik",
+    "rajin",
+    "sopan"
+   ],
+   "answer": 0,
+   "explain": "Asubha Karma = perbuatan buruk.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-047"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Menolong teman yang jatuh termasuk …",
+   "choices": [
+    "Subha Karma",
+    "Asubha Karma",
+    "Ramayana",
+    "Tri Murti"
+   ],
+   "answer": 0,
+   "explain": "Menolong adalah perbuatan baik = Subha Karma.",
+   "img": "🤝",
+   "imgSpeak": "",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-048"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Berbohong kepada ibu termasuk …",
+   "choices": [
+    "Asubha Karma",
+    "Subha Karma",
+    "Tri Murti",
+    "Purana"
+   ],
+   "answer": 0,
+   "explain": "Berbohong adalah perbuatan buruk = Asubha Karma.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-049"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Contoh Subha Karma di rumah adalah …",
+   "choices": [
+    "membantu ibu menyapu",
+    "bertengkar dengan adik",
+    "berbohong",
+    "membuang sampah sembarangan"
+   ],
+   "answer": 0,
+   "explain": "Membantu orang tua = perbuatan baik.",
+   "img": "🧹",
+   "imgSpeak": "",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-050"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Contoh Asubha Karma di sekolah adalah …",
+   "choices": [
+    "mengejek teman",
+    "berdoa sebelum belajar",
+    "meminjamkan pensil",
+    "menyapa guru"
+   ],
+   "answer": 0,
+   "explain": "Mengejek teman = perbuatan buruk.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-051"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Sebelum belajar, Komang berdoa kepada Sang Hyang Widhi. Perbuatan Komang termasuk …",
+   "choices": [
+    "Subha Karma",
+    "Asubha Karma",
+    "berbohong",
+    "malas"
+   ],
+   "answer": 0,
+   "explain": "Berdoa = perbuatan baik.",
+   "img": "🙏",
+   "imgSpeak": "",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-052"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengambil barang milik teman tanpa izin termasuk …",
+   "choices": [
+    "Asubha Karma",
+    "Subha Karma",
+    "menolong",
+    "berbagi"
+   ],
+   "answer": 0,
+   "explain": "Mengambil tanpa izin = perbuatan buruk.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-053"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Perbuatan baik akan menghasilkan …",
+   "choices": [
+    "hasil yang baik",
+    "hasil yang buruk",
+    "tidak ada hasil",
+    "hukuman"
+   ],
+   "answer": 0,
+   "explain": "Setiap perbuatan ada hasilnya (karma phala). Perbuatan baik → hasil baik.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-054"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Yang termasuk Subha Karma adalah …",
+   "choices": [
+    "berbagi bekal dengan teman",
+    "mencoret-coret meja",
+    "memukul teman",
+    "menyontek"
+   ],
+   "answer": 0,
+   "explain": "Berbagi = perbuatan baik.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-055"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Yang termasuk Asubha Karma adalah …",
+   "choices": [
+    "menyakiti binatang",
+    "memberi makan kucing",
+    "menyiram tanaman",
+    "membuang sampah pada tempatnya"
+   ],
+   "answer": 0,
+   "explain": "Menyakiti makhluk lain = perbuatan buruk.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-056"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Kita harus berpikir, berkata, dan berbuat yang …",
+   "choices": [
+    "baik",
+    "buruk",
+    "kasar",
+    "bohong"
+   ],
+   "answer": 0,
+   "explain": "Pikiran, perkataan, dan perbuatan yang baik (Tri Kaya Parisudha).",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-057"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Made tidak sengaja menginjak kaki temannya. Sikap yang termasuk Subha Karma adalah …",
+   "choices": [
+    "meminta maaf",
+    "tertawa",
+    "pergi saja",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Meminta maaf = perbuatan baik.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-058"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Mengapa kita harus melakukan Subha Karma?",
+   "choices": [
+    "agar hidup bahagia dan disayangi",
+    "agar dimarahi",
+    "agar tidak punya teman",
+    "agar dihukum"
+   ],
+   "answer": 0,
+   "explain": "Perbuatan baik membawa kebahagiaan.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-059"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Perbuatan baik disebut … Karma.",
+   "answer": "Subha",
+   "accept": [],
+   "explain": "Subha Karma = perbuatan baik.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-060"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Perbuatan buruk disebut … Karma.",
+   "answer": "Asubha",
+   "accept": [],
+   "explain": "Asubha Karma = perbuatan buruk.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-061"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Karma artinya …",
+   "answer": "perbuatan",
+   "accept": [],
+   "explain": "Karma = perbuatan.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-062"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Menolong orang lain termasuk … Karma.",
+   "answer": "Subha",
+   "accept": [],
+   "explain": "Menolong = Subha Karma.",
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-063"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh Subha Karma!",
+   "answer": "Menolong teman, membantu orang tua, berdoa, berbagi, berkata jujur, menyayangi binatang.",
+   "keywords": [
+    "menolong",
+    "membantu",
+    "berdoa",
+    "berbagi",
+    "jujur"
+   ],
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-064"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh Asubha Karma!",
+   "answer": "Berbohong, mencuri, berkelahi, mengejek teman, menyakiti binatang, membuang sampah sembarangan.",
+   "keywords": [
+    "berbohong",
+    "mencuri",
+    "berkelahi",
+    "mengejek",
+    "menyakiti"
+   ],
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-065"
   }
  ],
  "semesters": {
   "1": [
    1,
-   2
+   2,
+   3
   ],
   "2": []
  }

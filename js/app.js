@@ -460,7 +460,7 @@
     });
   }
 
-  const learnBtn = d => d.lessons ? `<button class="learnbtn press" id="learn"><span>📖</span><div><b>Belajar Dulu</b><small>Materi seru + main cocokkan + mini kuis</small></div></button>` : "";
+  const learnBtn = d => d.lessons ? `<button class="learnbtn press" id="learn"><span>📖</span><div><b>Belajar Dulu</b><small>Materi seru + permainan + mini kuis</small></div></button>` : "";
 
   function semesters() {
     stopTimer(); stopSpeak();

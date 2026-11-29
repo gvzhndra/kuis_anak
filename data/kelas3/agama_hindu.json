@@ -1137,6 +1137,88 @@
    "bab": "Bab 3 Tri Parartha",
    "fromSource": true,
    "id": "k3-agama_hindu-075"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kitab Purana dibagi menjadi Mahapurana dan …",
+   "choices": [
+    "Upapurana",
+    "Itihasa",
+    "Ramayana",
+    "Weda Sruti"
+   ],
+   "answer": 0,
+   "explain": "Purana: Mahapurana dan Upapurana.",
+   "bab": "Bab 1 Kitab Purana",
+   "fromSource": true,
+   "id": "k3-agama_hindu-076"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Mahapurana yang memuliakan Dewa Wisnu disebut …",
+   "choices": [
+    "Sattwika Purana",
+    "Rajasika Purana",
+    "Tamasika Purana",
+    "Upapurana"
+   ],
+   "answer": 0,
+   "explain": "Sattwika = Wisnu.",
+   "bab": "Bab 1 Kitab Purana",
+   "fromSource": true,
+   "id": "k3-agama_hindu-077"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Jumlah kitab Upapurana ada …",
+   "choices": [
+    "18",
+    "6",
+    "10",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "Mahapurana 18, Upapurana juga 18.",
+   "bab": "Bab 1 Kitab Purana",
+   "fromSource": true,
+   "id": "k3-agama_hindu-078"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Contoh kitab Mahapurana adalah …",
+   "choices": [
+    "Wisnu Purana",
+    "Ramayana",
+    "Mahabharata",
+    "Bhagawad Gita"
+   ],
+   "answer": 0,
+   "explain": "Wisnu Purana termasuk Mahapurana.",
+   "bab": "Bab 1 Kitab Purana",
+   "fromSource": true,
+   "id": "k3-agama_hindu-079"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan tiga kelompok Mahapurana dan dewa yang dimuliakan!",
+   "answer": "Sattwika Purana (Dewa Wisnu), Rajasika Purana (Dewa Brahma), Tamasika Purana (Dewa Siwa).",
+   "keywords": [
+    "sattwika",
+    "rajasika",
+    "tamasika",
+    "wisnu",
+    "brahma",
+    "siwa"
+   ],
+   "bab": "Bab 1 Kitab Purana",
+   "fromSource": true,
+   "id": "k3-agama_hindu-080"
   }
  ],
  "semesters": {

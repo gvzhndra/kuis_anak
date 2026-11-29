@@ -959,6 +959,319 @@
    ]
   },
   {
+   "id": "mine",
+   "icon": "🙋",
+   "color": "var(--c5)",
+   "title": "My & Your",
+   "sub": "punyaku & punyamu",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Punya siapa?",
+     "rows": [
+      {
+       "pic": "🙋",
+       "a": "punyaku",
+       "b": "my",
+       "c": "my bag = tasku"
+      },
+      {
+       "pic": "👉",
+       "a": "punyamu",
+       "b": "your",
+       "c": "your bag = tasmu"
+      }
+     ],
+     "tip": "MY → tunjuk dada sendiri 🙋. YOUR → tunjuk teman 👉.",
+     "say": [
+      {
+       "text": "my bag. your bag.",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "pic": "🙋🎒",
+     "en": "my bag",
+     "id": "tasku",
+     "ex": "This is my bag."
+    },
+    {
+     "pic": "👉🎒",
+     "en": "your bag",
+     "id": "tasmu",
+     "ex": "This is your bag."
+    },
+    {
+     "pic": "🙋📘",
+     "en": "my book",
+     "id": "bukuku",
+     "ex": "This is my book."
+    },
+    {
+     "pic": "👉📘",
+     "en": "your book",
+     "id": "bukumu",
+     "ex": "Is this your book?"
+    },
+    {
+     "pic": "🙋✏️",
+     "en": "my pencil",
+     "id": "pensilku",
+     "ex": "This is my pencil."
+    },
+    {
+     "pic": "👉✏️",
+     "en": "your pencil",
+     "id": "pensilmu",
+     "ex": "Is this your pencil?"
+    }
+   ],
+   "quizMix": 5,
+   "quiz": [
+    {
+     "q": "\"This is my bag.\" artinya …",
+     "img": "🙋🎒",
+     "choices": [
+      "Ini tasku.",
+      "Ini tasmu.",
+      "Aku punya tas.",
+      "Berapa tasnya?"
+     ],
+     "answer": 0,
+     "explain": "My = milikku.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "\"Is this your book?\" artinya …",
+     "img": "👉📘",
+     "choices": [
+      "Apakah ini bukumu?",
+      "Ini bukuku.",
+      "Berapa bukumu?",
+      "Aku punya buku."
+     ],
+     "answer": 0,
+     "explain": "Your = milikmu.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "Kamu menunjuk tasmu sendiri. \"This is … bag.\"",
+     "img": "🙋🎒",
+     "choices": [
+      "my",
+      "your"
+     ],
+     "answer": 0,
+     "explain": "Milik sendiri → my."
+    },
+    {
+     "q": "Kamu menunjuk pensil temanmu. \"This is … pencil.\"",
+     "img": "👉✏️",
+     "choices": [
+      "your",
+      "my"
+     ],
+     "answer": 0,
+     "explain": "Milik teman → your."
+    },
+    {
+     "q": "Bahasa Inggris dari \"bukuku\" adalah …",
+     "choices": [
+      "my book",
+      "your book",
+      "I have book",
+      "how many book"
+     ],
+     "answer": 0,
+     "explain": "Bukuku = my book."
+    },
+    {
+     "q": "Bahasa Inggris dari \"tasmu\" adalah …",
+     "choices": [
+      "your bag",
+      "my bag",
+      "I have bag",
+      "bag your"
+     ],
+     "answer": 0,
+     "explain": "Tasmu = your bag."
+    },
+    {
+     "q": "Pilih gambar untuk \"my pencil\"!",
+     "sayEn": "my pencil",
+     "choices": [
+      {
+       "pic": "🙋✏️",
+       "t": "my pencil"
+      },
+      {
+       "pic": "👉✏️",
+       "t": "your pencil"
+      }
+     ],
+     "answer": 0,
+     "explain": "My = punyaku (tunjuk diri sendiri)."
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "icon": "🔢",
+   "color": "var(--c2)",
+   "title": "How many? · I have",
+   "sub": "berapa banyak & aku punya",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Bertanya dan menjawab",
+     "rows": [
+      {
+       "pic": "❓",
+       "a": "Berapa banyak?",
+       "b": "How many?",
+       "c": "How many books?"
+      },
+      {
+       "pic": "🤲",
+       "a": "Aku punya …",
+       "b": "I have …",
+       "c": "I have three books."
+      }
+     ],
+     "tip": "Lebih dari satu → tambah huruf s: one book, two bookS, three bookS.",
+     "say": [
+      {
+       "text": "How many books? I have three books.",
+       "lang": "en"
+      }
+     ]
+    },
+    {
+     "pic": "🎒",
+     "en": "one bag",
+     "id": "satu tas",
+     "ex": "I have one bag."
+    },
+    {
+     "pic": "✏️✏️",
+     "en": "two pencils",
+     "id": "dua pensil",
+     "ex": "I have two pencils."
+    },
+    {
+     "pic": "📘📘📘",
+     "en": "three books",
+     "id": "tiga buku",
+     "ex": "I have three books."
+    },
+    {
+     "pic": "📏📏📏📏",
+     "en": "four rulers",
+     "id": "empat penggaris",
+     "ex": "I have four rulers."
+    },
+    {
+     "pic": "🖍️🖍️🖍️🖍️🖍️",
+     "en": "five crayons",
+     "id": "lima krayon",
+     "ex": "I have five crayons."
+    },
+    {
+     "pic": "🍎🍎🍎🍎🍎🍎",
+     "en": "six apples",
+     "id": "enam apel",
+     "ex": "I have six apples."
+    }
+   ],
+   "quizMix": 4,
+   "quiz": [
+    {
+     "q": "\"How many books?\" artinya …",
+     "choices": [
+      "Berapa banyak buku?",
+      "Ini buku siapa?",
+      "Apa warna bukunya?",
+      "Aku punya buku."
+     ],
+     "answer": 0,
+     "explain": "How many = berapa banyak.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "\"I have two pencils.\" artinya …",
+     "img": "✏️✏️",
+     "choices": [
+      "Aku punya dua pensil.",
+      "Kamu punya dua pensil.",
+      "Ini pensilku.",
+      "Berapa pensilmu?"
+     ],
+     "answer": 0,
+     "explain": "I have = aku punya.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "\"How many books?\" — \"… books.\"",
+     "img": "📘📘📘",
+     "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "Five"
+     ],
+     "answer": 0,
+     "explain": "Ada 3 buku = three books."
+    },
+    {
+     "q": "\"How many crayons?\" — \"… crayons.\"",
+     "img": "🖍️🖍️🖍️🖍️🖍️",
+     "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+     ],
+     "answer": 0,
+     "explain": "Ada 5 krayon = five crayons."
+    },
+    {
+     "q": "Lengkapi: \"I … four rulers.\" (aku punya)",
+     "img": "📏📏📏📏",
+     "choices": [
+      "have",
+      "my",
+      "your",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "I have = aku punya."
+    },
+    {
+     "q": "Lengkapi: \"How … pencils?\" (berapa banyak)",
+     "choices": [
+      "many",
+      "have",
+      "my",
+      "your"
+     ],
+     "answer": 0,
+     "explain": "How many = berapa banyak."
+    },
+    {
+     "q": "Pilih yang BENAR!",
+     "choices": [
+      "two books",
+      "two book",
+      "one books",
+      "three book"
+     ],
+     "answer": 0,
+     "explain": "Lebih dari satu → books (pakai s)."
+    }
+   ]
+  },
+  {
    "id": "tobe",
    "icon": "👦",
    "color": "var(--c4)",

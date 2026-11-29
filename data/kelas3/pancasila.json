@@ -905,6 +905,89 @@
    "bab": "Bab 2 Aku Patuh Aturan",
    "fromSource": true,
    "id": "k3-pancasila-060"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tari Kecak dan Tari Pendet adalah budaya dari daerah …",
+   "choices": [
+    "Bali",
+    "Jawa Barat",
+    "Papua",
+    "Aceh"
+   ],
+   "answer": 0,
+   "explain": "Kecak dan Pendet berasal dari Bali.",
+   "bab": "Bab 1 Aku Anak Indonesia",
+   "fromSource": true,
+   "id": "k3-pancasila-061"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Teman kita memiliki budaya yang berbeda. Sikap kita adalah …",
+   "choices": [
+    "menghargai dan tetap berteman",
+    "mengejek",
+    "menjauhi",
+    "memaksa ikut budaya kita"
+   ],
+   "answer": 0,
+   "explain": "Perbedaan budaya harus dihargai.",
+   "bab": "Bab 1 Aku Anak Indonesia",
+   "fromSource": true,
+   "id": "k3-pancasila-062"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Pakaian adat, rumah adat, dan tarian daerah adalah contoh …",
+   "choices": [
+    "budaya",
+    "agama",
+    "cuaca",
+    "permainan modern"
+   ],
+   "answer": 0,
+   "explain": "Itu adalah keragaman budaya.",
+   "bab": "Bab 1 Aku Anak Indonesia",
+   "fromSource": true,
+   "id": "k3-pancasila-063"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Penjor dipasang di depan rumah umat Hindu Bali saat hari raya …",
+   "choices": [
+    "Galungan",
+    "Lebaran",
+    "Natal",
+    "Imlek"
+   ],
+   "answer": 0,
+   "explain": "Penjor dipasang saat Galungan.",
+   "bab": "Bab 1 Aku Anak Indonesia",
+   "fromSource": true,
+   "id": "k3-pancasila-064"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh budaya di daerahmu!",
+   "answer": "Contoh di Bali: tari Pendet, tari Kecak, penjor, ngaben, ogoh-ogoh, pakaian adat Bali, gamelan.",
+   "keywords": [
+    "tari",
+    "pendet",
+    "kecak",
+    "penjor",
+    "ogoh",
+    "gamelan",
+    "pakaian adat"
+   ],
+   "bab": "Bab 1 Aku Anak Indonesia",
+   "fromSource": true,
+   "id": "k3-pancasila-065"
   }
  ],
  "semesters": {

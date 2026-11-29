@@ -209,6 +209,171 @@
    "explain": "Topi ulang tahun bentuknya kerucut: bawahnya bulat, atasnya runcing.",
    "id": "k1-matematika-013",
    "ch": 4
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "4 + 3 = 7, maka 7 − 3 = …",
+   "choices": [
+    "4",
+    "3",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Pengurangan adalah kebalikan penjumlahan: 4 + 3 = 7 → 7 − 3 = 4.",
+   "tp": true,
+   "id": "k1-matematika-014"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "5 + 2 = 7, maka 7 − 5 = …",
+   "choices": [
+    "2",
+    "5",
+    "7",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "5 + 2 = 7 → 7 − 5 = 2.",
+   "tp": true,
+   "id": "k1-matematika-015"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Jika 9 − 4 = 5, maka 5 + 4 = …",
+   "choices": [
+    "9",
+    "1",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Penjumlahan kebalikan pengurangan: 5 + 4 = 9.",
+   "tp": true,
+   "id": "k1-matematika-016"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Pasangan yang benar dari 6 + 2 = 8 adalah …",
+   "choices": [
+    "8 − 2 = 6",
+    "8 + 2 = 10",
+    "6 − 2 = 4",
+    "2 + 2 = 4"
+   ],
+   "answer": 0,
+   "explain": "6 + 2 = 8 → 8 − 2 = 6 dan 8 − 6 = 2.",
+   "tp": true,
+   "id": "k1-matematika-017"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "🍎 🍓 🍒 🍌 Yang warnanya BERBEDA adalah …",
+   "choices": [
+    "🍌",
+    "🍎",
+    "🍓",
+    "🍒"
+   ],
+   "answer": 0,
+   "explain": "Apel, stroberi, ceri merah. Pisang kuning.",
+   "tp": true,
+   "id": "k1-matematika-018"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "⚽ 🏀 🎲 🌕 Yang bentuknya BUKAN bulat adalah …",
+   "choices": [
+    "🎲",
+    "⚽",
+    "🏀",
+    "🌕"
+   ],
+   "answer": 0,
+   "explain": "Dadu berbentuk kotak.",
+   "tp": true,
+   "id": "k1-matematika-019"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "🐘 🐜 Kelompok hewan BESAR adalah …",
+   "choices": [
+    "🐘",
+    "🐜",
+    "keduanya",
+    "tidak ada"
+   ],
+   "answer": 0,
+   "explain": "Gajah besar, semut kecil.",
+   "tp": true,
+   "id": "k1-matematika-020"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Benda dikelompokkan menjadi: kelompok merah dan kelompok biru. Benda dikelompokkan menurut …",
+   "choices": [
+    "warna",
+    "bentuk",
+    "ukuran",
+    "jumlah"
+   ],
+   "answer": 0,
+   "explain": "Merah dan biru adalah warna.",
+   "tp": true,
+   "id": "k1-matematika-021"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Atap rumah 🏠 berbentuk segitiga dan badan rumah berbentuk …",
+   "choices": [
+    "persegi / segi empat",
+    "lingkaran",
+    "segitiga",
+    "bintang"
+   ],
+   "answer": 0,
+   "explain": "Gambar rumah disusun dari segitiga dan segi empat.",
+   "tp": true,
+   "id": "k1-matematika-022"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Gambar es krim 🍦 bisa disusun dari bentuk …",
+   "choices": [
+    "segitiga dan lingkaran",
+    "dua persegi",
+    "tiga segi empat",
+    "dua segitiga"
+   ],
+   "answer": 0,
+   "explain": "Cone segitiga + bola es krim lingkaran.",
+   "tp": true,
+   "id": "k1-matematika-023"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Roda sepeda berbentuk …",
+   "choices": [
+    "lingkaran",
+    "segitiga",
+    "segi empat",
+    "bintang"
+   ],
+   "answer": 0,
+   "explain": "Roda berbentuk lingkaran (bentuk lengkung).",
+   "tp": true,
+   "id": "k1-matematika-024"
   }
  ],
  "chGenerators": {

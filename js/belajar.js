@@ -31,20 +31,24 @@
     return "";
   }
   const hasVis = o => o && (o.shape || o.svg || o.color || o.pic || o.img);
-  // kalimat campuran: bagian dalam tanda kutip dibacakan dengan suara bahasa Inggris
-  function mixedParts(text) {
-    return String(text).split(/"([^"]+)"/).map((t, i) => ({ text: t, lang: i % 2 ? "en" : "id" })).filter(p => p.text.trim());
+  // kalimat campuran: bagian dalam tanda kutip dibacakan dengan suara bahasa materi (mis. Inggris)
+  function mixedParts(text, lang) {
+    return String(text).split(/"([^"]+)"/).map((t, i) => ({ text: t, lang: i % 2 ? lang : "id" })).filter(p => p.text.trim());
   }
 
   window.KUIS_BELAJAR = function (K) {
     const { view, on, esc, shake, beep, confetti, topbar, S, saveProg, prog, store, ONLINE, enqueue, sendLive, speak, stopSpeak, shuffle } = K;
-    let L = null, subj = null, goBack = null, onResize = null;
+    let L = null, subj = null, goBack = null, onResize = null, LANG = "en"; // LANG = bahasa kata utama di kartu ("en" atau "id")
     const STEPS = [
       { id: "cards", ic: "📖", name: "Kartu materi", desc: "Ketuk kartu untuk mendengar" },
       { id: "match", ic: "🔗", name: "Cocokkan", desc: "Ketuk gambar, lalu ketuk katanya" },
       { id: "listen", ic: "👂", name: "Dengar & pilih", desc: "Dengarkan, lalu ketuk gambarnya" },
+      { id: "order", ic: "🔢", name: "Urutkan langkah", desc: "Ketuk langkah dari yang pertama" },
       { id: "quiz", ic: "⭐", name: "Mini kuis", desc: "5 soal, kumpulkan bintang!" }
     ];
+    // langkah tiap topik bisa diatur lewat "steps" di file materi; bawaan: kartu, cocokkan, dengar, kuis
+    const stepsOf = t => STEPS.filter(s => (t.steps || ["cards", "match", "listen", "quiz"]).includes(s.id));
+    const RUN = () => ({ cards, match, listen, quiz, order });
     const pkey = t => `${subj.key}#learn-${t.id}`;
     const words = t => t.cards.filter(c => c.type !== "rule" && c.en);
     const starsOf = pct => pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
@@ -56,7 +60,8 @@
       all[k] = l; store.set("learnSteps", all);
     }
     function clean() { stopSpeak(); if (onResize) { window.removeEventListener("resize", onResize); onResize = null; } }
-    const sayWord = c => speak([{ text: c.en, lang: "en" }]);
+    const sayWord = c => speak([{ text: c.en, lang: LANG }]);
+    const sayCard = c => speak(LANG === "en" ? [{ text: c.en, lang: "en" }, { text: c.id, lang: "id" }] : [{ text: c.en, lang: "id" }, { text: c.id, lang: "id" }]);
 
     async function open(d, back) {
       subj = d; goBack = back;
@@ -69,6 +74,7 @@
           L = await r.json(); L._src = want;
         } catch (e) { view(`${topbar("📖 Belajar Dulu")}<p class="note">Materi belum tersedia (${esc(want)}).</p>`, "wide"); on("#back", goBack); return; }
       }
+      LANG = L.lang || "en";
       list();
     }
 
@@ -84,7 +90,7 @@
           return `<button class="ltopic press" data-t="${i}" style="--tc:${t.color || "var(--c2)"}">
             <span class="li">${esc(t.icon)}</span>
             <span class="lt"><b>${esc(t.title)}</b><small>${esc(t.sub || "")}</small></span>
-            <span class="ls"><span>${[1, 2, 3].map(n => `<i class="${n <= st ? "" : "off"}">⭐</i>`).join("")}</span><small>${steps}/4 langkah</small></span></button>`;
+            <span class="ls"><span>${[1, 2, 3].map(n => `<i class="${n <= st ? "" : "off"}">⭐</i>`).join("")}</span><small>${steps}/${stepsOf(t).length} langkah</small></span></button>`;
         }).join("")}</div>`, "wide");
       on("#back", goBack);
       on("[data-t]", e => topic(L.topics[+e.currentTarget.dataset.t]));
@@ -94,19 +100,19 @@
     function topic(t) {
       clean();
       const u = S.user, done = doneSteps(t), p = prog(u, pkey(t), 1);
-      const next = (STEPS.find(s => !done.includes(s.id)) || {}).id;
+      const next = (stepsOf(t).find(s => !done.includes(s.id)) || {}).id;
       view(`${topbar(`📖 ${esc(subj.subject)}`)}
         <div class="lhead" style="--tc:${t.color || "var(--c2)"}"><span>${esc(t.icon)}</span><div><h1 class="title">${esc(t.title)}</h1><small>${esc(t.sub || "")}</small></div></div>
-        <div class="lsteps">${STEPS.map((s, i) => `<button class="lstep press ${s.id === next ? "sugg" : ""}" data-step="${s.id}">
+        <div class="lsteps">${stepsOf(t).map((s, i) => `<button class="lstep press ${s.id === next ? "sugg" : ""}" data-step="${s.id}">
           <span class="lnum">${done.includes(s.id) ? "✅" : i + 1}</span><span class="lic">${s.ic}</span>
           <span class="lt"><b>${s.name}</b><small>${s.id === "quiz" && p ? `🏆 terbaik ${p.best} · ${"⭐".repeat(starsOf(p.best)) || "coba lagi"}` : s.id === "cards" ? `${t.cards.length} kartu · ${s.desc.toLowerCase()}` : s.desc}</small></span></button>`).join("")}</div>`, "wide");
       on("#back", list);
-      on("[data-step]", e => ({ cards, match, listen, quiz })[e.currentTarget.dataset.step](t));
+      on("[data-step]", e => RUN()[e.currentTarget.dataset.step](t));
     }
 
     function doneScreen(t, step, icon, msg, sub) {
       markDone(t, step);
-      const i = STEPS.findIndex(s => s.id === step), nx = STEPS[i + 1];
+      const st = stepsOf(t), i = st.findIndex(s => s.id === step), nx = st[i + 1];
       view(`<div class="result">
         <div style="font-size:84px">${icon}</div><div class="big">${msg}</div>
         ${sub ? `<div class="score">${sub}</div>` : ""}
@@ -115,8 +121,8 @@
         <button class="btn blue press" id="again">🔁 Ulangi</button>
         <button class="btn white press" id="tp">← ${esc(t.title)}</button></div>`, "wide");
       confetti(); beep(true);
-      if (nx) on("#nx", () => ({ cards, match, listen, quiz })[nx.id](t));
-      on("#again", () => ({ cards, match, listen, quiz })[step](t));
+      if (nx) on("#nx", () => RUN()[nx.id](t));
+      on("#again", () => RUN()[step](t));
       on("#tp", () => topic(t));
     }
 
@@ -150,12 +156,12 @@
         on("#back", () => topic(t));
         on("#prev", () => { if (i) { i--; render(); } });
         on("#next", () => { if (last) return doneScreen(t, "cards", "📖", "Kartu selesai!", "Sekarang kita main cocokkan, yuk!"); i++; render(); });
-        on("#card", () => speak([{ text: c.en, lang: "en" }, { text: c.id, lang: "id" }]));
-        on("#ex", () => speak([{ text: c.ex, lang: "en" }]));
-        on("[data-row]", e => speak([{ text: c.rows[+e.currentTarget.dataset.row].b, lang: "en" }]));
+        on("#card", () => sayCard(c));
+        on("#ex", () => speak([{ text: c.ex, lang: LANG }]));
+        on("[data-row]", e => speak([{ text: c.rows[+e.currentTarget.dataset.row].b, lang: LANG }]));
         // bacakan otomatis setiap kartu
         if (c.type === "rule") speak(c.say || [{ text: c.title, lang: "id" }]);
-        else speak([{ text: c.en, lang: "en" }, { text: c.id, lang: "id" }]);
+        else sayCard(c);
       };
       render();
     }
@@ -244,7 +250,7 @@
           if (c === target) {
             locked = true; if (tries === 1) firstOk++;
             b.classList.add("ok"); b.querySelector("small").textContent = c.en; beep(true);
-            speak([{ text: c.en, lang: "en" }, { text: c.id, lang: "id" }]);
+            sayCard(c);
             setTimeout(() => { if (++i < order.length) play(); else doneScreen(t, "listen", "👂", "Telingamu hebat!", `${firstOk} dari ${order.length} benar pada percobaan pertama`); }, 1600);
           } else {
             b.classList.add("bad"); b.querySelector("small").textContent = c.en; beep(false); shake(b);
@@ -252,6 +258,38 @@
           }
         });
       };
+      play();
+    }
+
+    // ---------------------------------------------------------------- 🔢 urutkan langkah (algoritma)
+    // t.orders = [{ title, icon, steps: [{ pic, t }] }] — langkah ditulis berurutan, ditampilkan acak
+    function order(t) {
+      clean();
+      const list = shuffle(t.orders || []);
+      let r = 0, mistakes = 0;
+      const play = () => {
+        const o = list[r], idx = shuffle(o.steps.map((_, k) => k));
+        let next = 0;
+        view(`${topbar(`🔢 Urutkan · ${r + 1}/${list.length}`)}
+          <div class="lsay" style="cursor:default"><span>${esc(o.icon || "🔢")}</span><b>${esc(o.title)}</b></div>
+          <p class="lhint">Ketuk langkah dari yang <b>pertama</b> sampai yang <b>terakhir</b>.</p>
+          <div class="oslots">${o.steps.map((_, k) => `<div class="oslot" id="os${k}"><b>${k + 1}</b><span></span></div>`).join("")}</div>
+          <div class="ocards">${idx.map(k => `<button class="ocard press" data-o="${k}">${vis({ pic: o.steps[k].pic })}<span>${esc(o.steps[k].t)}</span></button>`).join("")}</div>`, "wide");
+        on("#back", () => topic(t));
+        speak([{ text: o.title, lang: "id" }]);
+        on("[data-o]", e => {
+          const b = e.currentTarget, k = +b.dataset.o;
+          if (b.classList.contains("done")) return;
+          if (k === next) {
+            b.classList.add("done"); beep(true); speak([{ text: o.steps[k].t, lang: "id" }]);
+            const slot = document.getElementById("os" + k);
+            slot.classList.add("ok"); slot.querySelector("span").innerHTML = `${vis({ pic: o.steps[k].pic })} ${esc(o.steps[k].t)}`;
+            next++;
+            if (next === o.steps.length) setTimeout(() => { if (++r < list.length) play(); else doneScreen(t, "order", "🔢", "Urutannya benar semua!", mistakes ? `Salah ${mistakes} kali — tidak apa-apa!` : "Tanpa salah! Kamu paham algoritma 🌟"); }, 1300);
+          } else { mistakes++; beep(false); shake(b); }
+        });
+      };
+      if (!list.length) return topic(t);
       play();
     }
 
@@ -264,7 +302,7 @@
         const others = shuffle(ws.filter(x => x !== c && x.en !== c.en)).slice(0, 3);
         if (others.length < 3) return;
         if (k % 2 === 0) auto.push({ q: "Dengarkan, lalu pilih gambarnya!", sayEn: c.en, choices: [c, ...others], answer: 0, explain: `${c.en} = ${c.id}.` });
-        else auto.push({ q: "Bahasa Inggris dari gambar ini adalah …", vis: c, choices: [c.en, ...others.map(x => x.en)], answer: 0, explain: `${c.en} = ${c.id}.` });
+        else auto.push({ q: LANG === "en" ? "Bahasa Inggris dari gambar ini adalah …" : "Nama gambar ini adalah …", vis: c, choices: [c.en, ...others.map(x => x.en)], answer: 0, explain: `${c.en} = ${c.id}.` });
       });
       return shuffle(hand.concat(auto)).map(q => {
         const idx = shuffle(q.choices.map((_, k) => k));
@@ -290,11 +328,11 @@
           <div id="fb"></div>`, "wide");
         on("#back", () => topic(t));
         const readQ = () => {
-          const parts = mixedParts(q.q);
-          if (q.sayEn) parts.push({ text: q.sayEn, lang: "en" });
+          const parts = mixedParts(q.q, LANG);
+          if (q.sayEn) parts.push({ text: q.sayEn, lang: LANG });
           return parts;
         };
-        on("#spk", e => speak(readQ().concat(picChoices ? [] : q.choices.map(c => ({ text: c, lang: q.choiceLang === "id" ? "id" : "en" }))), e.currentTarget));
+        on("#spk", e => speak(readQ().concat(picChoices ? [] : q.choices.map(c => ({ text: c, lang: q.choiceLang || LANG }))), e.currentTarget));
         speak(readQ());
         on("[data-a]", e => {
           if (z.answers[z.i]) return;
@@ -305,10 +343,10 @@
             if (n === q.answer) b.classList.add("ok");
             else if (n === k) b.classList.add("bad");
             else b.classList.add("dim");
-            if (picChoices && (n === q.answer || n === k)) b.querySelector("small").textContent = q.choices[n].en || q.choices[n].shape || "";
+            if (picChoices && (n === q.answer || n === k)) b.querySelector("small").textContent = q.choices[n].en || q.choices[n].t || q.choices[n].shape || "";
           });
           beep(ok);
-          if (picChoices || ok) { const c = q.choices[q.answer]; speak([{ text: typeof c === "object" ? c.en : c, lang: q.choiceLang === "id" ? "id" : "en" }]); }
+          if (picChoices || ok) { const c = q.choices[q.answer]; const say = typeof c === "object" ? c.en || c.t : c; if (say) speak([{ text: say, lang: q.choiceLang || LANG }]); }
           document.getElementById("fb").innerHTML = `<div class="fb ${ok ? "good" : "bad"}"><b>${ok ? "✅ Benar!" : "❌ Belum tepat"}</b> ${esc(q.explain || "")}</div>
             <button class="btn green press" id="nx">${z.i + 1 < z.qs.length ? "Lanjut ▶" : "Lihat hasil 🏆"}</button>`;
           on("#nx", () => { z.i++; if (z.i < z.qs.length) { sendLive("bermain"); ask(); } else result(); });

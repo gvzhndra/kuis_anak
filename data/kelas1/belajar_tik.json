@@ -1,0 +1,634 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Materi singkat Informatika: pola, algoritma, dan data. Ketuk kartu untuk mendengar penjelasannya.",
+ "topics": [
+  {
+   "id": "pola",
+   "icon": "🔴",
+   "color": "var(--c1)",
+   "title": "Pola",
+   "sub": "susunan yang berulang",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Apa itu pola?",
+     "rows": [
+      {
+       "pic": "🔁",
+       "a": "Pola",
+       "b": "susunan yang berulang-ulang",
+       "c": "diulang terus dengan urutan yang sama"
+      },
+      {
+       "pic": "🔍",
+       "a": "Caranya",
+       "b": "cari bagian yang berulang",
+       "c": "lalu teruskan urutannya"
+      }
+     ],
+     "tip": "Baca polanya keras-keras: merah, biru, merah, biru … lalu tebak berikutnya!",
+     "say": [
+      {
+       "text": "Pola adalah susunan yang berulang-ulang. Cari bagian yang berulang, lalu teruskan.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "pic": "🔴🔵🔴🔵",
+     "en": "merah, biru, merah, biru",
+     "id": "Berikutnya: merah 🔴"
+    },
+    {
+     "pic": "⭐🌙⭐🌙",
+     "en": "bintang, bulan, bintang, bulan",
+     "id": "Berikutnya: bintang ⭐"
+    },
+    {
+     "pic": "🍎🍌🍌🍎🍌🍌",
+     "en": "apel, pisang, pisang",
+     "id": "Berikutnya: apel 🍎"
+    },
+    {
+     "pic": "🔺⚪🔺⚪",
+     "en": "segitiga, lingkaran",
+     "id": "Berikutnya: segitiga 🔺"
+    },
+    {
+     "pic": "👏👏🦶",
+     "en": "tepuk, tepuk, hentak",
+     "id": "Pola gerakan! Coba tirukan: tepuk, tepuk, hentak"
+    }
+   ],
+   "quizMix": 5,
+   "quiz": [
+    {
+     "q": "Gambar berikutnya adalah …",
+     "choices": [
+      {
+       "pic": "🔵",
+       "t": "biru"
+      },
+      {
+       "pic": "🔴",
+       "t": "merah"
+      },
+      {
+       "pic": "🟢",
+       "t": "hijau"
+      },
+      {
+       "pic": "🟡",
+       "t": "kuning"
+      }
+     ],
+     "answer": 0,
+     "explain": "Polanya merah, biru, merah, biru.",
+     "img": "🔴🔵🔴🔵🔴"
+    },
+    {
+     "q": "Gambar berikutnya adalah …",
+     "choices": [
+      {
+       "pic": "🌙",
+       "t": "bulan"
+      },
+      {
+       "pic": "⭐",
+       "t": "bintang"
+      },
+      {
+       "pic": "☀️",
+       "t": "matahari"
+      },
+      {
+       "pic": "☁️",
+       "t": "awan"
+      }
+     ],
+     "answer": 0,
+     "explain": "Polanya bintang, bulan.",
+     "img": "⭐🌙⭐🌙⭐"
+    },
+    {
+     "q": "Gambar berikutnya adalah …",
+     "choices": [
+      {
+       "pic": "🍌",
+       "t": "pisang"
+      },
+      {
+       "pic": "🍎",
+       "t": "apel"
+      },
+      {
+       "pic": "🍇",
+       "t": "anggur"
+      },
+      {
+       "pic": "🍊",
+       "t": "jeruk"
+      }
+     ],
+     "answer": 0,
+     "explain": "Polanya apel, pisang, pisang.",
+     "img": "🍎🍌🍌🍎🍌🍌🍎"
+    },
+    {
+     "q": "Gambar berikutnya adalah …",
+     "choices": [
+      {
+       "pic": "🐶",
+       "t": "anjing"
+      },
+      {
+       "pic": "🐱",
+       "t": "kucing"
+      },
+      {
+       "pic": "🐰",
+       "t": "kelinci"
+      },
+      {
+       "pic": "🐟",
+       "t": "ikan"
+      }
+     ],
+     "answer": 0,
+     "explain": "Polanya kucing, anjing.",
+     "img": "🐱🐶🐱🐶🐱"
+    },
+    {
+     "q": "Gambar berikutnya adalah …",
+     "choices": [
+      {
+       "pic": "🟦",
+       "t": "biru"
+      },
+      {
+       "pic": "🟥",
+       "t": "merah"
+      },
+      {
+       "pic": "🟩",
+       "t": "hijau"
+      },
+      {
+       "pic": "🟨",
+       "t": "kuning"
+      }
+     ],
+     "answer": 0,
+     "explain": "Polanya merah, merah, biru.",
+     "img": "🟥🟥🟦🟥🟥🟦🟥🟥"
+    },
+    {
+     "q": "1, 2, 1, 2, 1, … Angka berikutnya adalah …",
+     "choices": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "Polanya 1, 2."
+    },
+    {
+     "q": "Susunan yang berulang-ulang disebut …",
+     "choices": [
+      "pola",
+      "data",
+      "monitor",
+      "mouse"
+     ],
+     "answer": 0,
+     "explain": "Pola = susunan yang berulang."
+    }
+   ]
+  },
+  {
+   "id": "algo",
+   "icon": "🪥",
+   "color": "var(--c3)",
+   "title": "Algoritma",
+   "sub": "langkah-langkah berurutan",
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Apa itu algoritma?",
+     "rows": [
+      {
+       "pic": "🔢",
+       "a": "Algoritma",
+       "b": "langkah-langkah yang berurutan",
+       "c": "untuk menyelesaikan sesuatu"
+      },
+      {
+       "pic": "⚠️",
+       "a": "Kalau urutannya salah",
+       "b": "hasilnya jadi salah",
+       "c": "misalnya memakai sepatu dulu baru kaus kaki 😅"
+      }
+     ],
+     "tip": "Algoritma ada di sekitar kita: menyikat gigi, mencuci tangan, memakai sepatu.",
+     "say": [
+      {
+       "text": "Algoritma adalah langkah-langkah yang berurutan untuk menyelesaikan sesuatu.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Algoritma menyikat gigi 🪥",
+     "rows": [
+      {
+       "pic": "🧴",
+       "a": "Langkah 1",
+       "b": "beri pasta gigi"
+      },
+      {
+       "pic": "🪥",
+       "a": "Langkah 2",
+       "b": "sikat gigi"
+      },
+      {
+       "pic": "💧",
+       "a": "Langkah 3",
+       "b": "kumur-kumur"
+      }
+     ],
+     "say": [
+      {
+       "text": "Menyikat gigi. Satu, beri pasta gigi. Dua, sikat gigi. Tiga, kumur-kumur.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Algoritma mencuci tangan 🧼",
+     "rows": [
+      {
+       "pic": "💧",
+       "a": "Langkah 1",
+       "b": "basahi tangan"
+      },
+      {
+       "pic": "🧼",
+       "a": "Langkah 2",
+       "b": "beri sabun"
+      },
+      {
+       "pic": "👐",
+       "a": "Langkah 3",
+       "b": "gosok tangan"
+      },
+      {
+       "pic": "🚿",
+       "a": "Langkah 4",
+       "b": "bilas dengan air"
+      },
+      {
+       "pic": "🧻",
+       "a": "Langkah 5",
+       "b": "keringkan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Mencuci tangan. Basahi tangan, beri sabun, gosok tangan, bilas dengan air, keringkan.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "orders": [
+    {
+     "title": "Menyikat gigi",
+     "icon": "🪥",
+     "steps": [
+      {
+       "pic": "🧴",
+       "t": "beri pasta gigi"
+      },
+      {
+       "pic": "🪥",
+       "t": "sikat gigi"
+      },
+      {
+       "pic": "💧",
+       "t": "kumur-kumur"
+      }
+     ]
+    },
+    {
+     "title": "Mencuci tangan",
+     "icon": "🧼",
+     "steps": [
+      {
+       "pic": "💧",
+       "t": "basahi tangan"
+      },
+      {
+       "pic": "🧼",
+       "t": "beri sabun"
+      },
+      {
+       "pic": "👐",
+       "t": "gosok tangan"
+      },
+      {
+       "pic": "🚿",
+       "t": "bilas dengan air"
+      }
+     ]
+    },
+    {
+     "title": "Memakai sepatu",
+     "icon": "👟",
+     "steps": [
+      {
+       "pic": "🧦",
+       "t": "pakai kaus kaki"
+      },
+      {
+       "pic": "👟",
+       "t": "pakai sepatu"
+      },
+      {
+       "pic": "🎀",
+       "t": "ikat tali sepatu"
+      }
+     ]
+    },
+    {
+     "title": "Menanam pohon",
+     "icon": "🌱",
+     "steps": [
+      {
+       "pic": "🕳️",
+       "t": "gali lubang"
+      },
+      {
+       "pic": "🌱",
+       "t": "masukkan bibit"
+      },
+      {
+       "pic": "🟫",
+       "t": "tutup dengan tanah"
+      },
+      {
+       "pic": "💧",
+       "t": "siram air"
+      }
+     ]
+    }
+   ],
+   "quizMix": 5,
+   "quiz": [
+    {
+     "q": "Langkah-langkah yang berurutan disebut …",
+     "choices": [
+      "algoritma",
+      "pola",
+      "data",
+      "keyboard"
+     ],
+     "answer": 0,
+     "explain": "Algoritma = langkah berurutan."
+    },
+    {
+     "q": "Saat menyikat gigi, langkah PERTAMA adalah …",
+     "choices": [
+      {
+       "pic": "🧴",
+       "t": "beri pasta gigi"
+      },
+      {
+       "pic": "💧",
+       "t": "kumur-kumur"
+      },
+      {
+       "pic": "🪥",
+       "t": "sikat gigi"
+      }
+     ],
+     "answer": 0,
+     "explain": "Pasta dulu, lalu sikat, lalu kumur."
+    },
+    {
+     "q": "Saat mencuci tangan, langkah TERAKHIR adalah …",
+     "choices": [
+      {
+       "pic": "🧻",
+       "t": "keringkan"
+      },
+      {
+       "pic": "🧼",
+       "t": "beri sabun"
+      },
+      {
+       "pic": "💧",
+       "t": "basahi tangan"
+      },
+      {
+       "pic": "👐",
+       "t": "gosok tangan"
+      }
+     ],
+     "answer": 0,
+     "explain": "Terakhir: keringkan tangan."
+    },
+    {
+     "q": "Sebelum memakai sepatu, kita memakai …",
+     "choices": [
+      {
+       "pic": "🧦",
+       "t": "kaus kaki"
+      },
+      {
+       "pic": "🎀",
+       "t": "tali sepatu"
+      },
+      {
+       "pic": "🧢",
+       "t": "topi"
+      }
+     ],
+     "answer": 0,
+     "explain": "Kaus kaki dulu, baru sepatu."
+    },
+    {
+     "q": "Mana urutan yang BENAR?",
+     "choices": [
+      "bangun → mandi → sarapan",
+      "sarapan → bangun → mandi",
+      "mandi → bangun → sarapan",
+      "sarapan → mandi → bangun"
+     ],
+     "answer": 0,
+     "explain": "Bangun dulu, lalu mandi, lalu sarapan."
+    },
+    {
+     "q": "Jika urutan langkahnya salah, maka …",
+     "choices": [
+      "hasilnya bisa salah",
+      "hasilnya selalu benar",
+      "tidak apa-apa",
+      "komputer menyala"
+     ],
+     "answer": 0,
+     "explain": "Urutan penting dalam algoritma."
+    }
+   ]
+  },
+  {
+   "id": "data",
+   "icon": "📊",
+   "color": "var(--c4)",
+   "title": "Data Sederhana",
+   "sub": "menghitung & membandingkan",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Apa itu data?",
+     "rows": [
+      {
+       "pic": "📋",
+       "a": "Data",
+       "b": "keterangan yang kita kumpulkan",
+       "c": "misalnya jumlah buah atau warna kesukaan teman"
+      },
+      {
+       "pic": "🔢",
+       "a": "Cara membaca",
+       "b": "hitung, lalu bandingkan",
+       "c": "mana yang paling banyak, mana yang paling sedikit"
+      }
+     ],
+     "tip": "Hitung pelan-pelan sambil menunjuk satu per satu ☝️",
+     "say": [
+      {
+       "text": "Data adalah keterangan yang kita kumpulkan. Hitung, lalu bandingkan.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "pic": "🍎🍎🍎",
+     "en": "3 apel",
+     "id": "Hitung: satu, dua, tiga"
+    },
+    {
+     "pic": "🐱🐱🐶🐶🐶🐶",
+     "en": "kucing 2, anjing 4",
+     "id": "Anjing paling banyak"
+    },
+    {
+     "pic": "🔴🔴🔴🔵",
+     "en": "merah 3, biru 1",
+     "id": "Biru paling sedikit"
+    }
+   ],
+   "quizMix": 5,
+   "quiz": [
+    {
+     "q": "Ada berapa apel?",
+     "choices": [
+      "3",
+      "2",
+      "5",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "Apel ada 3.",
+     "img": "🍎🍎🍎🍌🍌"
+    },
+    {
+     "q": "Hewan yang paling banyak adalah …",
+     "choices": [
+      {
+       "pic": "🐶",
+       "t": "anjing"
+      },
+      {
+       "pic": "🐱",
+       "t": "kucing"
+      }
+     ],
+     "answer": 0,
+     "explain": "Kucing 3, anjing 4.",
+     "img": "🐱🐱🐱🐶🐶🐶🐶"
+    },
+    {
+     "q": "Warna yang paling sedikit adalah …",
+     "choices": [
+      {
+       "pic": "🟢",
+       "t": "hijau"
+      },
+      {
+       "pic": "🔴",
+       "t": "merah"
+      },
+      {
+       "pic": "🔵",
+       "t": "biru"
+      }
+     ],
+     "answer": 0,
+     "explain": "Hijau hanya 1.",
+     "img": "🔴🔴🔴🔴🔵🔵🟢"
+    },
+    {
+     "q": "Data jajan teman: roti 4 anak, nasi 2 anak, buah 5 anak. Jajan yang paling disukai adalah …",
+     "choices": [
+      "buah",
+      "roti",
+      "nasi"
+     ],
+     "answer": 0,
+     "explain": "Buah 5 anak = paling banyak."
+    },
+    {
+     "q": "Ada berapa bintang?",
+     "choices": [
+      "6",
+      "5",
+      "7",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "Bintang ada 6.",
+     "img": "⭐⭐⭐⭐⭐⭐"
+    },
+    {
+     "q": "Keterangan yang kita kumpulkan, misalnya jumlah buah, disebut …",
+     "choices": [
+      "data",
+      "pola",
+      "algoritma",
+      "mouse"
+     ],
+     "answer": 0,
+     "explain": "Data = keterangan yang dikumpulkan."
+    }
+   ]
+  }
+ ]
+}

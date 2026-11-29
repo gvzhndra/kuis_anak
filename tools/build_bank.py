@@ -3,10 +3,10 @@ Jalankan: python3 tools/build_bank.py   (aman dijalankan berulang — soal sumbe
 import json, re, glob, os
 CH3 = {
  "bahasa_indonesia": ["Bab 1 Kawan Seiring", "Bab 2 Yuk, Berpendapat!"],
- "ipas": ["Bab 1 Mari Kenali Hewan di Sekitar Kita", "Bab 2 Ayo, Mengenal Siklus pada Makhluk Hidup", "Bab 3 Hidup Bersama Alam", "Bab 4 Berkenalan dengan Energi"],
+ "ipas": ["Bab 1 Mari Kenali Hewan di Sekitar Kita", "Bab 2 Ayo, Mengenal Siklus pada Makhluk Hidup", "Bab 3 Hidup Bersama Alam", "Bab 4 Berkenalan dengan Energi", "Bab 5 Pancaindra (TP sekolah)"],
  "pancasila": ["Bab 1 Aku Anak Indonesia", "Bab 2 Aku Patuh Aturan"],
  "agama_hindu": ["Bab 1 Kitab Purana", "Bab 2 Tri Murti", "Bab 3 Tri Parartha"],
- "bahasa_bali": ["Bab 1 Pangastungkara, Kulawarga & Anggan Awak", "Bab 2 Wilangan & Wewaran", "Bab 3 Basa Alus (Sor Singgih)", "Bab 4 Aksara Bali & Angka Bali"],
+ "bahasa_bali": ["Bab 1 Pangastungkara, Kulawarga & Anggan Awak", "Bab 2 Wilangan & Wewaran", "Bab 3 Basa Alus (Sor Singgih)", "Bab 4 Aksara Bali & Angka Bali", "Bab 5 Buron lan Entik-entikan"],
  "bahasa_inggris": ["Bab 1 Food & Drinks: Like/Likes (Unit 1–2)", "Bab 2 Breakfast, Lunch & Dinner (Unit 3)", "Bab 3 Hobbies: Do You Like Swimming? (Unit 4)",
                     "Bab 4 Days of the Week (Unit 5)", "Bab 5 Rooms at School (Unit 6)", "Bab 6 Where Is It? In/On/Under… (Unit 7)",
                     "Bab 7 Activities at School (Unit 8)", "Bab 8 My Classroom Is Clean (Unit 9)", "Bab 9 Numbers 21–50 & There Are (Unit 10)"],
@@ -21,12 +21,12 @@ TOPIC3 = {  # bab lama tanpa nomor → nomor bab
 CH1 = {
  "bahasa_indonesia": ["Bab 1 Bunyi Apa? (huruf vokal & huruf awal)", "Bab 2 Ayo, Bermain! (suku kata)", "Bab 3 Awas Kuman!", "Bab 4 Aku Bisa! (membaca & kalimat)"],
  "pancasila": ["Bab 1 Aku dan Teman-Temanku", "Bab 2 Aku Patuh pada Aturan"],
- "agama_hindu": ["Bab 1 Cerita Ramayana", "Bab 2 Ciptaan Hyang Widhi Wasa"],
- "bahasa_bali": ["Bab 1 Pangastungkara & Kulawarga", "Bab 2 Wilangan (Angka)", "Bab 3 Anggan Awak, Warna & Wewalungan"],
+ "agama_hindu": ["Bab 1 Cerita Ramayana", "Bab 2 Ciptaan Hyang Widhi Wasa", "Bab 3 Subha dan Asubha Karma"],
+ "bahasa_bali": ["Bab 1 Pangastungkara & Kulawarga", "Bab 2 Wilangan (Angka)", "Bab 3 Anggan Awak, Warna & Wewalungan", "Bab 4 Adan-adan Dina (Nama Hari)", "Bab 5 Piranti Sekolah & Liang lan Sebet"],
  "bahasa_inggris": ["Bab 1 Greetings & Names (Unit 1–3)", "Bab 2 Numbers & Things in the Classroom (Unit 4–5)", "Bab 3 Colors, Shapes & Sizes (Unit 6–7)",
                     "Bab 4 I Have… & At Cici's Farm (Unit 8–9)", "Bab 5 He/She & Aisyah's Family (Unit 10–11)", "Bab 6 Fruits: Have/Has & Like/Likes (Unit 12–13)"],
  "pjok": ["Bab 1 Serunya Gerak di Tempat", "Bab 2 Asyiknya Gerak Berpindah Tempat", "Bab 3 Bergerak Menggunakan Benda"],
- "tik": ["Bab 1 Mengenal Komputer & Gawai", "Bab 2 Bagian-Bagian Komputer", "Bab 3 Mouse & Keyboard", "Bab 4 Aturan Memakai Komputer"],
+ "tik": ["Bab 1 Mengenal Komputer & Gawai", "Bab 2 Bagian-Bagian Komputer", "Bab 3 Mouse & Keyboard", "Bab 4 Aturan Memakai Komputer", "Bab 5 Data, Pola & Algoritma"],
 }
 TOPIC1 = {
  "Huruf vokal": 1, "Huruf awal": 1, "Suku kata": 2, "Kata sopan": 4, "Tanda baca": 4, "Menyusun kata": 4, "Membaca": 4, "Kalimat": 4, "Huruf kapital": 4,

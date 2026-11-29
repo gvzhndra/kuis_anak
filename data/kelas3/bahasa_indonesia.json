@@ -920,6 +920,423 @@
    "bab": "Bab 2 Yuk, Berpendapat!",
    "fromSource": true,
    "id": "k3-bahasa_indonesia-060"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sapu, kemoceng, dan pel termasuk kelompok benda …",
+   "choices": [
+    "alat kebersihan",
+    "alat tulis",
+    "alat makan",
+    "alat musik"
+   ],
+   "answer": 0,
+   "explain": "Benda-benda itu dipakai untuk bersih-bersih.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-061"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang TIDAK termasuk kelompok alat tulis adalah …",
+   "choices": [
+    "piring",
+    "pensil",
+    "pulpen",
+    "penghapus"
+   ],
+   "answer": 0,
+   "explain": "Piring adalah alat makan.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-062"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cerita yang benar-benar terjadi disebut …",
+   "choices": [
+    "fakta",
+    "fiksi",
+    "dongeng",
+    "khayalan"
+   ],
+   "answer": 0,
+   "explain": "Fakta = kenyataan.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-063"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cerita khayalan yang tidak benar-benar terjadi disebut …",
+   "choices": [
+    "fiksi",
+    "fakta",
+    "berita",
+    "laporan"
+   ],
+   "answer": 0,
+   "explain": "Fiksi = khayalan / rekaan.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-064"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Kancil berbicara dengan buaya.\" Kalimat ini termasuk …",
+   "choices": [
+    "fiksi",
+    "fakta",
+    "berita",
+    "pengumuman"
+   ],
+   "answer": 0,
+   "explain": "Hewan berbicara hanya ada dalam cerita khayalan.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-065"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Matahari terbit di sebelah timur.\" Kalimat ini termasuk …",
+   "choices": [
+    "fakta",
+    "fiksi",
+    "dongeng",
+    "khayalan"
+   ],
+   "answer": 0,
+   "explain": "Itu kenyataan yang benar.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-066"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang merupakan FAKTA adalah …",
+   "choices": [
+    "Bali adalah sebuah pulau.",
+    "Ikan bisa terbang ke bulan.",
+    "Pohon itu bisa berjalan.",
+    "Kucing itu pandai menyanyi lagu."
+   ],
+   "answer": 0,
+   "explain": "Bali memang sebuah pulau.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-067"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat tunggal adalah kalimat yang memiliki … subjek dan predikat.",
+   "choices": [
+    "satu",
+    "dua",
+    "tiga",
+    "tidak ada"
+   ],
+   "answer": 0,
+   "explain": "Kalimat tunggal = satu subjek + satu predikat.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-068"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang termasuk kalimat tunggal adalah …",
+   "choices": [
+    "Adik menangis.",
+    "Adik menangis karena jatuh dari sepeda.",
+    "Ibu memasak dan ayah menyapu.",
+    "Kakak belajar, lalu tidur."
+   ],
+   "answer": 0,
+   "explain": "Adik (S) menangis (P) → satu S dan satu P.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-069"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Ayah membaca koran.\" Subjek kalimat ini adalah …",
+   "choices": [
+    "Ayah",
+    "membaca",
+    "koran",
+    "membaca koran"
+   ],
+   "answer": 0,
+   "explain": "Subjek = pelaku = Ayah.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-070"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Ayah membaca koran.\" Predikat kalimat ini adalah …",
+   "choices": [
+    "membaca",
+    "Ayah",
+    "koran",
+    "Ayah membaca"
+   ],
+   "answer": 0,
+   "explain": "Predikat = yang dilakukan = membaca.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-071"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Cerita khayalan disebut … (fakta/fiksi)",
+   "answer": "fiksi",
+   "accept": [],
+   "explain": "Fiksi = khayalan.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-072"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Kalimat yang hanya punya satu subjek dan satu predikat disebut kalimat …",
+   "answer": "tunggal",
+   "accept": [],
+   "explain": "Kalimat tunggal.",
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-073"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Tuliskan satu contoh kalimat fakta dan satu contoh kalimat fiksi!",
+   "answer": "Fakta: Ibu kota Indonesia adalah Jakarta. Fiksi: Kelinci itu berbicara kepada kura-kura.",
+   "keywords": [
+    "fakta",
+    "fiksi"
+   ],
+   "bab": "Bab 1 Kawan Seiring",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-074"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Berbicara kepada guru sebaiknya dengan …",
+   "choices": [
+    "bahasa yang sopan",
+    "berteriak",
+    "membentak",
+    "sambil makan"
+   ],
+   "answer": 0,
+   "explain": "Gunakan kata-kata sopan dan nada yang baik.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-075"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang sopan saat meminta tolong adalah …",
+   "choices": [
+    "tolong",
+    "cepat",
+    "awas",
+    "minggir"
+   ],
+   "answer": 0,
+   "explain": "Gunakan kata tolong, maaf, terima kasih.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-076"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gambar yang menjelaskan isi cerita disebut …",
+   "choices": [
+    "ilustrasi",
+    "judul",
+    "paragraf",
+    "kesimpulan"
+   ],
+   "answer": 0,
+   "explain": "Ilustrasi = gambar pendukung cerita.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-077"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ilustrasi pada buku cerita berguna untuk …",
+   "choices": [
+    "membantu memahami isi cerita",
+    "membuat buku berat",
+    "mengganti judul",
+    "menghapus tulisan"
+   ],
+   "answer": 0,
+   "explain": "Gambar membantu pembaca memahami cerita.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-078"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Puisi disusun dalam bentuk …",
+   "choices": [
+    "bait dan baris",
+    "paragraf panjang",
+    "tabel",
+    "daftar harga"
+   ],
+   "answer": 0,
+   "explain": "Puisi terdiri dari bait, setiap bait terdiri dari baris.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-079"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kumpulan baris dalam puisi disebut …",
+   "choices": [
+    "bait",
+    "paragraf",
+    "kalimat",
+    "judul"
+   ],
+   "answer": 0,
+   "explain": "Satu kelompok baris = satu bait.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-080"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Ibu, kasihmu sepanjang masa / engkau merawatku setiap hari\" Isi puisi ini tentang …",
+   "choices": [
+    "kasih sayang ibu",
+    "indahnya pantai",
+    "bermain bola",
+    "hewan peliharaan"
+   ],
+   "answer": 0,
+   "explain": "Puisi membicarakan kasih ibu.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-081"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kesimpulan biasanya terdapat di bagian … bacaan.",
+   "choices": [
+    "akhir",
+    "awal",
+    "judul",
+    "tengah"
+   ],
+   "answer": 0,
+   "explain": "Kesimpulan = ringkasan di akhir.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-082"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Rina rajin belajar. Ia juga rajin membaca. Akhirnya Rina juara kelas.\" Kesimpulannya …",
+   "choices": [
+    "Rajin belajar membuat Rina berprestasi.",
+    "Rina suka bermain.",
+    "Rina malas membaca.",
+    "Rina tidak naik kelas."
+   ],
+   "answer": 0,
+   "explain": "Kesimpulan merangkum isi bacaan.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-083"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kalimat pendukung berfungsi untuk …",
+   "choices": [
+    "menjelaskan ide pokok",
+    "mengganti judul",
+    "menutup buku",
+    "menggambar ilustrasi"
+   ],
+   "answer": 0,
+   "explain": "Ide pendukung menjelaskan ide pokok.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-084"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Gambar yang mendukung isi cerita disebut …",
+   "answer": "ilustrasi",
+   "accept": [
+    "gambar ilustrasi"
+   ],
+   "explain": "Ilustrasi.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-085"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Kumpulan baris pada puisi disebut …",
+   "answer": "bait",
+   "accept": [],
+   "explain": "Bait.",
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-086"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Tuliskan tiga kata sopan yang sering kita ucapkan!",
+   "answer": "Tolong, maaf, terima kasih, permisi, silakan.",
+   "keywords": [
+    "tolong",
+    "maaf",
+    "terima kasih",
+    "permisi",
+    "silakan"
+   ],
+   "bab": "Bab 2 Yuk, Berpendapat!",
+   "fromSource": true,
+   "id": "k3-bahasa_indonesia-087"
   }
  ],
  "semesters": {

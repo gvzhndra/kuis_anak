@@ -59,13 +59,15 @@ Setelah memilih pelajaran, anak memilih **Semester 1** atau **Semester 2**. Seti
 - Matematika: soal dibuat otomatis per bab; bagian C Bos Final berisi **soal cerita** (kelas 3: dua langkah).
 - Soal isian & uraian juga muncul di latihan biasa (isian di level Sedang/Sulit, uraian maks. 2 di level Sulit).
 
-## 📖 Belajar Dulu (Bahasa Inggris kelas 1)
+## 📖 Belajar Dulu (Bahasa Inggris & Informatika kelas 1)
 
 Menu di layar semester/bab Bahasa Inggris kelas 1 untuk anak yang belum lancar membaca. Tiap topik punya 4 langkah:
 ① **Kartu materi** (bergambar, ketuk untuk mendengar suara bahasa Inggris) → ② **Cocokkan** (ketuk gambar lalu ketuk kata, muncul garis)
 → ③ **Dengar & pilih** gambar → ④ **Mini kuis** 5 soal (bintang tersimpan di progres akun dan terlihat di Pojok Orang Tua).
 
-Topik: Salam (Good morning … Good night) · Bentuk · Ukuran (big/small) · Warna · Benda di Kelas · I am / You are / He is / She is.
+Topik Bahasa Inggris: Salam · Bentuk · Ukuran (big/small) · Warna · Benda di Kelas · My & Your · How many & I have · I am / You are / He is / She is.
+Topik Informatika (`data/kelas1/belajar_tik.json`, `"lang": "id"`): Pola · Algoritma (permainan 🔢 urutkan langkah, isi di `"orders"`) · Data sederhana.
+Langkah tiap topik bisa diatur dengan `"steps"` (cards, match, listen, order, quiz).
 Isi materi ada di `data/kelas1/belajar_bahasa_inggris.json` (ubah langsung, tidak perlu menjalankan skrip). Kode: `js/belajar.js`.
 Untuk menambah Belajar Dulu ke pelajaran lain, buat file materi serupa lalu isi `"lessons": "<nama file>"` di JSON pelajarannya.
 
@@ -131,9 +133,9 @@ Skrip ini memasukkan soal ke file JSON, memberi nomor bab, dan mengecek kesalaha
 Soal **pangangge suara** aksara Bali kelas 3 (ulu, suku, taleng, pepet) disimpan tetapi **tidak dipakai** karena belum diajarkan di sekolah.
 Jika sudah diajarkan: buka `tools/build_bank.py`, hapus baris `(3, "bahasa_bali")` di bagian `SKIP`, lalu jalankan `python3 tools/build_bank.py`.
 
-Soal Bahasa Inggris dibuat oleh `tools/gen_inggris_k1.py` dan `tools/gen_inggris_k3.py` (dari buku *My Next Words* Grade 1 & 3), soal IPAS kelas 3 oleh `tools/gen_ipas_k3.py`. Soal aksara Bali dibuat oleh `tools/gen_aksara.py` (daftar kata ada di dalamnya). Setelah mengubahnya, jalankan:
+Soal Bahasa Inggris dibuat oleh `tools/gen_inggris_k1.py` dan `tools/gen_inggris_k3.py` (dari buku *My Next Words* Grade 1 & 3), soal IPAS kelas 3 oleh `tools/gen_ipas_k3.py`, dan soal tambahan sesuai Rincian TP Semester 1 sekolah oleh `tools/gen_tp.py` (termasuk soal Matematika kelas 1 yang ditempel langsung ke `data/kelas1/matematika.json`). Soal aksara Bali dibuat oleh `tools/gen_aksara.py` (daftar kata ada di dalamnya). Setelah mengubahnya, jalankan:
 ```bash
-python3 tools/gen_aksara.py && python3 tools/gen_inggris_k1.py && python3 tools/gen_inggris_k3.py && python3 tools/gen_ipas_k3.py && python3 tools/build_bank.py
+python3 tools/gen_aksara.py && python3 tools/gen_inggris_k1.py && python3 tools/gen_inggris_k3.py && python3 tools/gen_ipas_k3.py && python3 tools/gen_tp.py && python3 tools/build_bank.py
 ```
 
 ## Menjalankan di laptop

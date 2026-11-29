@@ -6,7 +6,8 @@
   "Bab 1 Pangastungkara, Kulawarga & Anggan Awak",
   "Bab 2 Wilangan & Wewaran",
   "Bab 3 Basa Alus (Sor Singgih)",
-  "Bab 4 Aksara Bali & Angka Bali"
+  "Bab 4 Aksara Bali & Angka Bali",
+  "Bab 5 Buron lan Entik-entikan"
  ],
  "questions": [
   {
@@ -3254,6 +3255,562 @@
    "imgSpeak": "",
    "fromSource": true,
    "id": "k3-bahasa_bali-190"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 11 dalam bahasa Bali adalah …",
+   "choices": [
+    "solas",
+    "roras",
+    "selikur",
+    "telung dasa"
+   ],
+   "answer": 0,
+   "explain": "11 = solas.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-191"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 12 dalam bahasa Bali adalah …",
+   "choices": [
+    "roras",
+    "limolas",
+    "selae",
+    "petang dasa"
+   ],
+   "answer": 0,
+   "explain": "12 = roras.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-192"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 15 dalam bahasa Bali adalah …",
+   "choices": [
+    "limolas",
+    "duang dasa",
+    "telung dasa",
+    "seket"
+   ],
+   "answer": 0,
+   "explain": "15 = limolas.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-193"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 20 dalam bahasa Bali adalah …",
+   "choices": [
+    "duang dasa",
+    "selikur",
+    "petang dasa",
+    "solas"
+   ],
+   "answer": 0,
+   "explain": "20 = duang dasa.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-194"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 21 dalam bahasa Bali adalah …",
+   "choices": [
+    "selikur",
+    "selae",
+    "seket",
+    "roras"
+   ],
+   "answer": 0,
+   "explain": "21 = selikur.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-195"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 25 dalam bahasa Bali adalah …",
+   "choices": [
+    "selae",
+    "telung dasa",
+    "solas",
+    "limolas"
+   ],
+   "answer": 0,
+   "explain": "25 = selae.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-196"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 30 dalam bahasa Bali adalah …",
+   "choices": [
+    "telung dasa",
+    "petang dasa",
+    "roras",
+    "duang dasa"
+   ],
+   "answer": 0,
+   "explain": "30 = telung dasa.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-197"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 40 dalam bahasa Bali adalah …",
+   "choices": [
+    "petang dasa",
+    "seket",
+    "limolas",
+    "selikur"
+   ],
+   "answer": 0,
+   "explain": "40 = petang dasa.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-198"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 50 dalam bahasa Bali adalah …",
+   "choices": [
+    "seket",
+    "solas",
+    "duang dasa",
+    "selae"
+   ],
+   "answer": 0,
+   "explain": "50 = seket.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-199"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Seket\" adalah angka …",
+   "choices": [
+    "50",
+    "40",
+    "15",
+    "25"
+   ],
+   "answer": 0,
+   "explain": "Seket = 50.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-200"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Selae\" adalah angka …",
+   "choices": [
+    "25",
+    "20",
+    "15",
+    "52"
+   ],
+   "answer": 0,
+   "explain": "Selae = 25.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-201"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "duang dasa + dasa = …",
+   "choices": [
+    "telung dasa",
+    "petang dasa",
+    "selae",
+    "seket"
+   ],
+   "answer": 0,
+   "explain": "20 + 10 = 30 = telung dasa.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-202"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 50 dalam bahasa Bali adalah …",
+   "answer": "seket",
+   "accept": [],
+   "explain": "50 = seket.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-203"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 25 dalam bahasa Bali adalah …",
+   "answer": "selae",
+   "accept": [],
+   "explain": "25 = selae.",
+   "bab": "Bab 2 Wilangan & Wewaran",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-204"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Buron\" artinya …",
+   "choices": [
+    "binatang / hewan",
+    "tumbuhan",
+    "rumah",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Buron = binatang.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-205"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bahasa Bali dari kucing adalah …",
+   "choices": [
+    "meong",
+    "cicing",
+    "siap",
+    "sampi"
+   ],
+   "answer": 0,
+   "explain": "Kucing = meong.",
+   "img": "🐈",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-206"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bahasa Bali dari anjing adalah …",
+   "choices": [
+    "cicing",
+    "meong",
+    "bikul",
+    "kedis"
+   ],
+   "answer": 0,
+   "explain": "Anjing = cicing.",
+   "img": "🐕",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-207"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari ayam adalah …",
+   "choices": [
+    "siap",
+    "sampi",
+    "be",
+    "celeng"
+   ],
+   "answer": 0,
+   "explain": "Ayam = siap.",
+   "img": "🐔",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-208"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari burung adalah …",
+   "choices": [
+    "kedis",
+    "be",
+    "siap",
+    "bikul"
+   ],
+   "answer": 0,
+   "explain": "Burung = kedis.",
+   "img": "🐦",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-209"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Amah-amahan (makanan) sampi (sapi) adalah …",
+   "choices": [
+    "padang (rumput)",
+    "be (ikan)",
+    "balung (tulang)",
+    "nasi"
+   ],
+   "answer": 0,
+   "explain": "Sapi makan rumput = padang.",
+   "img": "🐄",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-210"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Meong demen ngamah (kucing suka makan) …",
+   "choices": [
+    "be (ikan)",
+    "padang (rumput)",
+    "jagung",
+    "don (daun)"
+   ],
+   "answer": 0,
+   "explain": "Kucing suka ikan.",
+   "img": "🐟",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-211"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Siap ngamah (ayam makan) …",
+   "choices": [
+    "jagung lan dedak",
+    "balung",
+    "padang",
+    "be"
+   ],
+   "answer": 0,
+   "explain": "Ayam diberi jagung dan dedak.",
+   "img": "🌽",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-212"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Cara ngubuh (memelihara) buron sane becik adalah …",
+   "choices": [
+    "maang amah lan yeh (memberi makan dan minum)",
+    "nyakitin (menyakiti)",
+    "ngutang (membuang)",
+    "tusing maang amah (tidak memberi makan)"
+   ],
+   "answer": 0,
+   "explain": "Hewan peliharaan diberi makan, minum, kandang bersih, dan disayangi.",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-213"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bagian tumbuhan yang ada di dalam tanah disebut …",
+   "choices": [
+    "akah",
+    "don",
+    "bunga",
+    "buah"
+   ],
+   "answer": 0,
+   "explain": "Akah = akar.",
+   "img": "🌱",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-214"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Don\" artinya …",
+   "choices": [
+    "daun",
+    "akar",
+    "batang",
+    "buah"
+   ],
+   "answer": 0,
+   "explain": "Don = daun.",
+   "img": "🍃",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-215"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"bunga\" adalah …",
+   "choices": [
+    "bunga / bungan",
+    "don",
+    "akah",
+    "carang"
+   ],
+   "answer": 0,
+   "explain": "Bunga = bunga.",
+   "img": "🌺",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-216"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Carang\" artinya …",
+   "choices": [
+    "cabang / ranting",
+    "akar",
+    "daun",
+    "biji"
+   ],
+   "answer": 0,
+   "explain": "Carang = cabang.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-217"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Pahan entik-entikan (bagian tumbuhan) yang bisa dimakan, misalnya mangga, adalah …",
+   "choices": [
+    "buah",
+    "akah",
+    "carang",
+    "don kering"
+   ],
+   "answer": 0,
+   "explain": "Buah mangga bisa dimakan.",
+   "img": "🥭",
+   "imgSpeak": "",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-218"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Urutan bagian tumbuhan dari bawah ke atas adalah …",
+   "choices": [
+    "akah – batang – carang – don",
+    "don – akah – batang – carang",
+    "carang – akah – don – batang",
+    "batang – don – akah – carang"
+   ],
+   "answer": 0,
+   "explain": "Akar di bawah, lalu batang, cabang, daun.",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-219"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"akar\" adalah …",
+   "answer": "akah",
+   "accept": [],
+   "explain": "Akar = akah.",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-220"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"daun\" adalah …",
+   "answer": "don",
+   "accept": [],
+   "explain": "Daun = don.",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-221"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"kucing\" adalah …",
+   "answer": "meong",
+   "accept": [],
+   "explain": "Kucing = meong.",
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-222"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan tiga buron (hewan) dalam bahasa Bali beserta amah-amahannya!",
+   "answer": "Contoh: sampi ngamah padang, meong ngamah be, siap ngamah jagung, cicing ngamah balung.",
+   "keywords": [
+    "sampi",
+    "meong",
+    "siap",
+    "cicing",
+    "padang",
+    "be",
+    "jagung"
+   ],
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-223"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan pahan entik-entikan (bagian tumbuhan) dalam bahasa Bali!",
+   "answer": "Akah (akar), batang, carang (cabang), don (daun), bunga, buah.",
+   "keywords": [
+    "akah",
+    "batang",
+    "carang",
+    "don",
+    "bunga",
+    "buah"
+   ],
+   "bab": "Bab 5 Buron lan Entik-entikan",
+   "fromSource": true,
+   "id": "k3-bahasa_bali-224"
   }
  ],
  "semesters": {
@@ -3261,7 +3818,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "2": []
  }

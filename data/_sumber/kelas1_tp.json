@@ -1,0 +1,1440 @@
+{
+ "agama_hindu": [
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Karma artinya …",
+   "choices": [
+    "perbuatan",
+    "makanan",
+    "permainan",
+    "pakaian"
+   ],
+   "answer": 0,
+   "explain": "Karma = perbuatan."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Subha Karma artinya perbuatan yang …",
+   "choices": [
+    "baik",
+    "buruk",
+    "malas",
+    "nakal"
+   ],
+   "answer": 0,
+   "explain": "Subha Karma = perbuatan baik."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Asubha Karma artinya perbuatan yang …",
+   "choices": [
+    "buruk / tidak baik",
+    "baik",
+    "rajin",
+    "sopan"
+   ],
+   "answer": 0,
+   "explain": "Asubha Karma = perbuatan buruk."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Menolong teman yang jatuh termasuk …",
+   "choices": [
+    "Subha Karma",
+    "Asubha Karma",
+    "Ramayana",
+    "Tri Murti"
+   ],
+   "answer": 0,
+   "explain": "Menolong adalah perbuatan baik = Subha Karma.",
+   "img": "🤝",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Berbohong kepada ibu termasuk …",
+   "choices": [
+    "Asubha Karma",
+    "Subha Karma",
+    "Tri Murti",
+    "Purana"
+   ],
+   "answer": 0,
+   "explain": "Berbohong adalah perbuatan buruk = Asubha Karma."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Contoh Subha Karma di rumah adalah …",
+   "choices": [
+    "membantu ibu menyapu",
+    "bertengkar dengan adik",
+    "berbohong",
+    "membuang sampah sembarangan"
+   ],
+   "answer": 0,
+   "explain": "Membantu orang tua = perbuatan baik.",
+   "img": "🧹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Contoh Asubha Karma di sekolah adalah …",
+   "choices": [
+    "mengejek teman",
+    "berdoa sebelum belajar",
+    "meminjamkan pensil",
+    "menyapa guru"
+   ],
+   "answer": 0,
+   "explain": "Mengejek teman = perbuatan buruk."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Sebelum belajar, Komang berdoa kepada Sang Hyang Widhi. Perbuatan Komang termasuk …",
+   "choices": [
+    "Subha Karma",
+    "Asubha Karma",
+    "berbohong",
+    "malas"
+   ],
+   "answer": 0,
+   "explain": "Berdoa = perbuatan baik.",
+   "img": "🙏",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengambil barang milik teman tanpa izin termasuk …",
+   "choices": [
+    "Asubha Karma",
+    "Subha Karma",
+    "menolong",
+    "berbagi"
+   ],
+   "answer": 0,
+   "explain": "Mengambil tanpa izin = perbuatan buruk."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Perbuatan baik akan menghasilkan …",
+   "choices": [
+    "hasil yang baik",
+    "hasil yang buruk",
+    "tidak ada hasil",
+    "hukuman"
+   ],
+   "answer": 0,
+   "explain": "Setiap perbuatan ada hasilnya (karma phala). Perbuatan baik → hasil baik."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Yang termasuk Subha Karma adalah …",
+   "choices": [
+    "berbagi bekal dengan teman",
+    "mencoret-coret meja",
+    "memukul teman",
+    "menyontek"
+   ],
+   "answer": 0,
+   "explain": "Berbagi = perbuatan baik."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Yang termasuk Asubha Karma adalah …",
+   "choices": [
+    "menyakiti binatang",
+    "memberi makan kucing",
+    "menyiram tanaman",
+    "membuang sampah pada tempatnya"
+   ],
+   "answer": 0,
+   "explain": "Menyakiti makhluk lain = perbuatan buruk."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Kita harus berpikir, berkata, dan berbuat yang …",
+   "choices": [
+    "baik",
+    "buruk",
+    "kasar",
+    "bohong"
+   ],
+   "answer": 0,
+   "explain": "Pikiran, perkataan, dan perbuatan yang baik (Tri Kaya Parisudha)."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Made tidak sengaja menginjak kaki temannya. Sikap yang termasuk Subha Karma adalah …",
+   "choices": [
+    "meminta maaf",
+    "tertawa",
+    "pergi saja",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Meminta maaf = perbuatan baik."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Mengapa kita harus melakukan Subha Karma?",
+   "choices": [
+    "agar hidup bahagia dan disayangi",
+    "agar dimarahi",
+    "agar tidak punya teman",
+    "agar dihukum"
+   ],
+   "answer": 0,
+   "explain": "Perbuatan baik membawa kebahagiaan."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Perbuatan baik disebut … Karma.",
+   "answer": "Subha",
+   "accept": [],
+   "explain": "Subha Karma = perbuatan baik."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Perbuatan buruk disebut … Karma.",
+   "answer": "Asubha",
+   "accept": [],
+   "explain": "Asubha Karma = perbuatan buruk."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Karma artinya …",
+   "answer": "perbuatan",
+   "accept": [],
+   "explain": "Karma = perbuatan."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Menolong orang lain termasuk … Karma.",
+   "answer": "Subha",
+   "accept": [],
+   "explain": "Menolong = Subha Karma."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh Subha Karma!",
+   "answer": "Menolong teman, membantu orang tua, berdoa, berbagi, berkata jujur, menyayangi binatang.",
+   "keywords": [
+    "menolong",
+    "membantu",
+    "berdoa",
+    "berbagi",
+    "jujur"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh Asubha Karma!",
+   "answer": "Berbohong, mencuri, berkelahi, mengejek teman, menyakiti binatang, membuang sampah sembarangan.",
+   "keywords": [
+    "berbohong",
+    "mencuri",
+    "berkelahi",
+    "mengejek",
+    "menyakiti"
+   ]
+  }
+ ],
+ "bahasa_bali": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Wastan tiang Komang\" artinya …",
+   "choices": [
+    "Nama saya Komang",
+    "Rumah saya Komang",
+    "Kakak saya Komang",
+    "Teman saya Komang"
+   ],
+   "answer": 0,
+   "explain": "Wastan tiang = nama saya.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Untuk menanyakan nama dengan sopan, kita bertanya …",
+   "choices": [
+    "Sira wastan ragane?",
+    "Dija umah ragane?",
+    "Kenken kabare?",
+    "Suksma"
+   ],
+   "answer": 0,
+   "explain": "Sira wastan ragane? = Siapa namamu?"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Teman bertanya \"Sira wastan ragane?\" Jawaban yang tepat adalah …",
+   "choices": [
+    "Wastan tiang Putu.",
+    "Tiang becik.",
+    "Suksma.",
+    "Om Swastyastu."
+   ],
+   "answer": 0,
+   "explain": "Jawab dengan: Wastan tiang …"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Saat makenalan, pertama kita mengucapkan salam …",
+   "choices": [
+    "Om Swastyastu",
+    "Om Shanti Shanti Shanti Om",
+    "Suksma",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Mulai dengan salam Om Swastyastu, lalu sebut nama."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Tiang mumah ring Gianyar\" artinya …",
+   "choices": [
+    "Saya tinggal di Gianyar",
+    "Saya sekolah di Gianyar",
+    "Nama saya Gianyar",
+    "Saya suka Gianyar"
+   ],
+   "answer": 0,
+   "explain": "Mumah ring = tinggal di.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Lengkapi: \"… tiang Komang.\" (nama saya Komang)",
+   "answer": "Wastan",
+   "accept": [
+    "wastane"
+   ],
+   "explain": "Wastan tiang Komang."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Perkenalkan dirimu dalam bahasa Bali!",
+   "answer": "Om Swastyastu. Wastan tiang … . Tiang mumah ring … . Suksma.",
+   "keywords": [
+    "swastyastu",
+    "wastan tiang",
+    "mumah",
+    "suksma"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Redite\" artinya hari …",
+   "choices": [
+    "Minggu",
+    "Selasa",
+    "Kamis",
+    "Sabtu"
+   ],
+   "answer": 0,
+   "explain": "Redite = Minggu.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Soma\" artinya hari …",
+   "choices": [
+    "Senin",
+    "Rabu",
+    "Jumat",
+    "Minggu"
+   ],
+   "answer": 0,
+   "explain": "Soma = Senin.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "\"Anggara\" artinya hari …",
+   "choices": [
+    "Selasa",
+    "Kamis",
+    "Sabtu",
+    "Senin"
+   ],
+   "answer": 0,
+   "explain": "Anggara = Selasa.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Buda\" artinya hari …",
+   "choices": [
+    "Rabu",
+    "Jumat",
+    "Minggu",
+    "Selasa"
+   ],
+   "answer": 0,
+   "explain": "Buda = Rabu.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Wraspati\" artinya hari …",
+   "choices": [
+    "Kamis",
+    "Sabtu",
+    "Senin",
+    "Rabu"
+   ],
+   "answer": 0,
+   "explain": "Wraspati = Kamis.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "\"Sukra\" artinya hari …",
+   "choices": [
+    "Jumat",
+    "Minggu",
+    "Selasa",
+    "Kamis"
+   ],
+   "answer": 0,
+   "explain": "Sukra = Jumat.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Saniscara\" artinya hari …",
+   "choices": [
+    "Sabtu",
+    "Senin",
+    "Rabu",
+    "Jumat"
+   ],
+   "answer": 0,
+   "explain": "Saniscara = Sabtu.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahasa Bali dari hari Senin adalah …",
+   "choices": [
+    "Soma",
+    "Redite",
+    "Buda",
+    "Sukra"
+   ],
+   "answer": 0,
+   "explain": "Senin = Soma."
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahasa Bali dari hari Minggu adalah …",
+   "choices": [
+    "Redite",
+    "Soma",
+    "Saniscara",
+    "Anggara"
+   ],
+   "answer": 0,
+   "explain": "Minggu = Redite."
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Hari setelah Soma adalah …",
+   "choices": [
+    "Anggara",
+    "Redite",
+    "Buda",
+    "Wraspati"
+   ],
+   "answer": 0,
+   "explain": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara."
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Hari sebelum Redite adalah …",
+   "choices": [
+    "Saniscara",
+    "Soma",
+    "Sukra",
+    "Buda"
+   ],
+   "answer": 0,
+   "explain": "Saniscara (Sabtu) → Redite (Minggu)."
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Dalam satu minggu ada … hari.",
+   "choices": [
+    "7 (pitu)",
+    "5 (lima)",
+    "6 (nem)",
+    "10 (dasa)"
+   ],
+   "answer": 0,
+   "explain": "Sapta Wara = 7 hari.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Rabu adalah …",
+   "answer": "Buda",
+   "accept": [],
+   "explain": "Rabu = Buda."
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Jumat adalah …",
+   "answer": "Sukra",
+   "accept": [],
+   "explain": "Jumat = Sukra."
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Kamis adalah …",
+   "answer": "Wraspati",
+   "accept": [
+    "Wrespati"
+   ],
+   "explain": "Kamis = Wraspati."
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "uraian",
+   "q": "Tuliskan nama-nama hari dalam bahasa Bali secara berurutan!",
+   "answer": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
+   "keywords": [
+    "redite",
+    "soma",
+    "anggara",
+    "buda",
+    "wraspati",
+    "sukra",
+    "saniscara"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sekolah anggen nulis (untuk menulis) adalah …",
+   "choices": [
+    "pensil",
+    "meja",
+    "tas",
+    "jam"
+   ],
+   "answer": 0,
+   "explain": "Pensil dipakai untuk menulis.",
+   "img": "✏️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sekolah anggen ngapus (untuk menghapus) adalah …",
+   "choices": [
+    "pangapus (penghapus)",
+    "penggaris",
+    "buku",
+    "tas"
+   ],
+   "answer": 0,
+   "explain": "Pangapus = penghapus."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Piranti anggen ngaris (menggaris lurus) adalah …",
+   "choices": [
+    "penggaris",
+    "pensil warna",
+    "tas",
+    "pangapus"
+   ],
+   "answer": 0,
+   "explain": "Penggaris untuk menggaris lurus.",
+   "img": "📏",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Genah (tempat) ngadutin buku lan pensil adalah …",
+   "choices": [
+    "tas",
+    "meja",
+    "papan tulis",
+    "jam"
+   ],
+   "answer": 0,
+   "explain": "Buku dan pensil dibawa dengan tas.",
+   "img": "🎒",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Yang BUKAN piranti sekolah adalah …",
+   "choices": [
+    "piring",
+    "buku",
+    "pensil",
+    "penggaris"
+   ],
+   "answer": 0,
+   "explain": "Piring adalah alat makan, bukan piranti sekolah."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Liang\" artinya …",
+   "choices": [
+    "senang / gembira",
+    "sedih",
+    "marah",
+    "takut"
+   ],
+   "answer": 0,
+   "explain": "Liang = senang.",
+   "img": "😄",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Sebet\" artinya …",
+   "choices": [
+    "sedih",
+    "senang",
+    "lapar",
+    "ngantuk"
+   ],
+   "answer": 0,
+   "explain": "Sebet = sedih.",
+   "img": "😢",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Komang maan hadiah (dapat hadiah). Keneh Komang (perasaan Komang) …",
+   "choices": [
+    "liang",
+    "sebet",
+    "jejeh",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Dapat hadiah → liang (senang).",
+   "img": "🎁",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Meong Made ilang (kucing Made hilang). Keneh Made …",
+   "choices": [
+    "sebet",
+    "liang",
+    "kedek",
+    "becik"
+   ],
+   "answer": 0,
+   "explain": "Kucing hilang → sebet (sedih).",
+   "img": "🐈",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"senang\" adalah …",
+   "choices": [
+    "liang",
+    "sebet",
+    "jejeh",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Senang = liang."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"sedih\" adalah …",
+   "choices": [
+    "sebet",
+    "liang",
+    "becik",
+    "kedek"
+   ],
+   "answer": 0,
+   "explain": "Sedih = sebet."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"senang\" adalah …",
+   "answer": "liang",
+   "accept": [
+    "demen"
+   ],
+   "explain": "Senang = liang."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"sedih\" adalah …",
+   "answer": "sebet",
+   "accept": [],
+   "explain": "Sedih = sebet."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan tiga piranti sekolah!",
+   "answer": "Pensil, buku, pangapus (penghapus), penggaris, tas, krayon.",
+   "keywords": [
+    "pensil",
+    "buku",
+    "pangapus",
+    "penghapus",
+    "penggaris",
+    "tas"
+   ]
+  }
+ ],
+ "bahasa_indonesia": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Biodata berisi keterangan tentang …",
+   "choices": [
+    "diri sendiri",
+    "hewan",
+    "makanan",
+    "cuaca"
+   ],
+   "answer": 0,
+   "explain": "Biodata = keterangan tentang diri kita."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang ditulis pada biodata adalah …",
+   "choices": [
+    "nama, alamat, dan tanggal lahir",
+    "harga barang",
+    "nama hewan",
+    "resep kue"
+   ],
+   "answer": 0,
+   "explain": "Biodata: nama, tempat dan tanggal lahir, alamat, hobi, cita-cita."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Saya tinggal di Jalan Melati nomor 5.\" Kalimat ini menjelaskan …",
+   "choices": [
+    "alamat",
+    "nama",
+    "hobi",
+    "cita-cita"
+   ],
+   "answer": 0,
+   "explain": "Tempat tinggal = alamat."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Saya suka menggambar.\" Kalimat ini menjelaskan …",
+   "choices": [
+    "hobi",
+    "alamat",
+    "nama",
+    "umur"
+   ],
+   "answer": 0,
+   "explain": "Kegemaran = hobi."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Keterangan tentang diri sendiri disebut bio…",
+   "answer": "data",
+   "accept": [
+    "biodata"
+   ],
+   "explain": "Biodata."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Tuliskan biodata singkat dirimu (nama, umur, alamat, hobi)!",
+   "answer": "Contoh: Nama saya Komang. Umur saya 7 tahun. Saya tinggal di Gianyar. Hobi saya menyanyi.",
+   "keywords": [
+    "nama",
+    "umur",
+    "tinggal",
+    "hobi"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Yang termasuk permainan tradisional adalah …",
+   "choices": [
+    "engklek",
+    "game di HP",
+    "video kartun",
+    "robot mainan"
+   ],
+   "answer": 0,
+   "explain": "Engklek, congklak, petak umpet, gobak sodor = permainan tradisional."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan dengan biji-bijian dan papan berlubang disebut …",
+   "choices": [
+    "congklak",
+    "engklek",
+    "layang-layang",
+    "kelereng"
+   ],
+   "answer": 0,
+   "explain": "Congklak dimainkan dengan biji dan papan berlubang."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tempat bermain yang AMAN adalah …",
+   "choices": [
+    "taman bermain atau halaman rumah",
+    "jalan raya",
+    "pinggir sungai",
+    "dekat kabel listrik"
+   ],
+   "answer": 0,
+   "explain": "Jangan bermain di jalan raya, sungai, atau dekat listrik."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain di jalan raya berbahaya karena …",
+   "choices": [
+    "banyak kendaraan lewat",
+    "jalannya bersih",
+    "banyak teman",
+    "ada pohon"
+   ],
+   "answer": 0,
+   "explain": "Bisa tertabrak kendaraan."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Saat bermain petak umpet, kita sebaiknya bersembunyi di tempat yang …",
+   "choices": [
+    "aman",
+    "gelap dan sempit",
+    "dekat sumur",
+    "di tengah jalan"
+   ],
+   "answer": 0,
+   "explain": "Pilih tempat yang aman."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"hari\" adalah …",
+   "choices": [
+    "ha",
+    "ri",
+    "hi",
+    "ra"
+   ],
+   "answer": 0,
+   "explain": "ha-ri."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"cicak\" adalah …",
+   "choices": [
+    "ci",
+    "ca",
+    "cak",
+    "ki"
+   ],
+   "answer": 0,
+   "explain": "ci-cak.",
+   "img": "🦎",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"ha\" adalah …",
+   "choices": [
+    "harimau",
+    "kuda",
+    "rusa",
+    "sapi"
+   ],
+   "answer": 0,
+   "explain": "ha-ri-mau.",
+   "img": "🐯",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"co\" adalah …",
+   "choices": [
+    "cokelat",
+    "kucing",
+    "buku",
+    "roti"
+   ],
+   "answer": 0,
+   "explain": "co-ke-lat.",
+   "img": "🍫",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "hu + jan = …",
+   "choices": [
+    "hujan",
+    "huja",
+    "jahan",
+    "hujang"
+   ],
+   "answer": 0,
+   "explain": "hu-jan = hujan.",
+   "img": "🌧️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "ca + bai = …",
+   "answer": "cabai",
+   "accept": [
+    "cabe"
+   ],
+   "explain": "ca-bai = cabai."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: … + ti = hati",
+   "answer": "ha",
+   "accept": [],
+   "explain": "ha-ti."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Sebutkan dua permainan tradisional yang kamu ketahui!",
+   "answer": "Engklek, congklak, petak umpet, gobak sodor, kelereng, lompat tali, layang-layang.",
+   "keywords": [
+    "engklek",
+    "congklak",
+    "petak umpet",
+    "gobak sodor",
+    "kelereng",
+    "lompat tali"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Binatang yang bergerak dengan melompat adalah …",
+   "choices": [
+    "katak",
+    "ular",
+    "siput",
+    "ikan"
+   ],
+   "answer": 0,
+   "explain": "Katak melompat.",
+   "img": "🐸",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Ular bergerak dengan cara …",
+   "choices": [
+    "melata",
+    "terbang",
+    "melompat",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Ular melata (merayap).",
+   "img": "🐍",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Burung bergerak dengan cara …",
+   "choices": [
+    "terbang",
+    "melata",
+    "berenang",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Burung terbang dengan sayap.",
+   "img": "🐦",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Menirukan gerakan kanguru, kita …",
+   "choices": [
+    "melompat-lompat",
+    "merayap",
+    "berenang",
+    "terbang"
+   ],
+   "answer": 0,
+   "explain": "Kanguru melompat.",
+   "img": "🦘",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Ikan bergerak dengan cara ber…",
+   "answer": "renang",
+   "accept": [
+    "berenang"
+   ],
+   "explain": "Ikan berenang."
+  }
+ ],
+ "bahasa_inggris": [
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"I have a bag.\" artinya …",
+   "choices": [
+    "Aku punya tas.",
+    "Aku suka tas.",
+    "Itu tasmu.",
+    "Tas itu besar."
+   ],
+   "answer": 0,
+   "explain": "I have = aku punya.",
+   "img": "🎒",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"This is my book.\" artinya …",
+   "choices": [
+    "Ini bukuku.",
+    "Ini bukumu.",
+    "Itu buku besar.",
+    "Aku punya dua buku."
+   ],
+   "answer": 0,
+   "explain": "My = milikku.",
+   "img": "📘",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Is this your pencil?\" artinya …",
+   "choices": [
+    "Apakah ini pensilmu?",
+    "Ini pensilku.",
+    "Berapa pensilmu?",
+    "Aku punya pensil."
+   ],
+   "answer": 0,
+   "explain": "Your = milikmu.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"How many books?\" artinya …",
+   "choices": [
+    "Berapa banyak buku?",
+    "Apa warna bukunya?",
+    "Di mana bukunya?",
+    "Ini buku siapa?"
+   ],
+   "answer": 0,
+   "explain": "How many = berapa banyak.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "📘📘📘 \"How many books?\" — \"… books.\"",
+   "choices": [
+    "Three",
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "answer": 0,
+   "explain": "Ada 3 buku = three books."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "✏️✏️✏️✏️✏️ \"How many pencils do you have?\" — \"I have … pencils.\"",
+   "choices": [
+    "five",
+    "four",
+    "six",
+    "three"
+   ],
+   "answer": 0,
+   "explain": "Ada 5 pensil = five pencils."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lengkapi: \"I … two erasers.\" (aku punya)",
+   "choices": [
+    "have",
+    "my",
+    "your",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "I have = aku punya."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lengkapi: \"This is … bag.\" (tasku)",
+   "choices": [
+    "my",
+    "your",
+    "have",
+    "I"
+   ],
+   "answer": 0,
+   "explain": "My bag = tasku. Your bag = tasmu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: \"How … pencils?\" (berapa banyak)",
+   "answer": "many",
+   "accept": [],
+   "explain": "How many = berapa banyak."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: \"Is this … book?\" (bukumu)",
+   "answer": "your",
+   "accept": [],
+   "explain": "Your = milikmu."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Tulis satu kalimat dengan \"I have …\" tentang benda milikmu!",
+   "answer": "Contoh: I have two pencils. / I have a red bag.",
+   "keywords": [
+    "I have"
+   ]
+  }
+ ],
+ "tik": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat komunikasi tradisional di Bali yang dipukul untuk memberi tanda adalah …",
+   "choices": [
+    "kulkul (kentongan)",
+    "HP",
+    "laptop",
+    "televisi"
+   ],
+   "answer": 0,
+   "explain": "Kulkul/kentongan adalah alat komunikasi tradisional."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat komunikasi modern adalah …",
+   "choices": [
+    "HP (telepon genggam)",
+    "kentongan",
+    "surat",
+    "bedug"
+   ],
+   "answer": 0,
+   "explain": "HP termasuk TIK modern.",
+   "img": "📱",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Dulu orang mengirim kabar dengan surat. Sekarang kita bisa memakai …",
+   "choices": [
+    "pesan di HP",
+    "kentongan",
+    "asap",
+    "burung merpati"
+   ],
+   "answer": 0,
+   "explain": "Pesan di HP lebih cepat."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Perbedaan HP dan surat adalah …",
+   "choices": [
+    "HP lebih cepat sampai",
+    "surat lebih cepat",
+    "HP harus dikirim pak pos",
+    "surat bisa menelepon"
+   ],
+   "answer": 0,
+   "explain": "Pesan HP sampai dalam hitungan detik."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang termasuk TIK tradisional adalah …",
+   "choices": [
+    "kentongan dan surat",
+    "HP dan laptop",
+    "tablet dan komputer",
+    "televisi pintar"
+   ],
+   "answer": 0,
+   "explain": "Kentongan dan surat adalah cara lama berkomunikasi."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "🍎🍎🍎🍌🍌 Ada berapa apel?",
+   "choices": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Hitung apel: 3.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "🔴🔵🔴🔵🔴 … Gambar berikutnya adalah …",
+   "choices": [
+    "🔵",
+    "🔴",
+    "🟢",
+    "🟡"
+   ],
+   "answer": 0,
+   "explain": "Polanya merah, biru, merah, biru …"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "⭐🌙⭐🌙⭐ … Gambar berikutnya adalah …",
+   "choices": [
+    "🌙",
+    "⭐",
+    "☀️",
+    "☁️"
+   ],
+   "answer": 0,
+   "explain": "Polanya bintang, bulan, bintang, bulan …"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "🐱🐱🐶🐱🐶🐶🐶 Hewan yang paling banyak adalah …",
+   "choices": [
+    "anjing",
+    "kucing",
+    "sama banyak",
+    "ikan"
+   ],
+   "answer": 0,
+   "explain": "Kucing 3, anjing 4 → anjing paling banyak.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Urutan menyikat gigi yang benar: (1) sikat gigi (2) beri pasta gigi (3) kumur-kumur. Urutannya …",
+   "choices": [
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Pasta dulu, lalu sikat, lalu kumur. Langkah berurutan = algoritma.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Langkah-langkah yang berurutan untuk menyelesaikan sesuatu disebut …",
+   "choices": [
+    "algoritma",
+    "data",
+    "monitor",
+    "pola"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "🟥🟥🟦🟥🟥🟦🟥🟥 … Gambar berikutnya adalah …",
+   "choices": [
+    "🟦",
+    "🟥",
+    "🟩",
+    "🟨"
+   ],
+   "answer": 0,
+   "explain": "Polanya merah, merah, biru."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Data jajan teman: roti 4 anak, nasi 2 anak, buah 5 anak. Jajan yang paling disukai adalah …",
+   "choices": [
+    "buah",
+    "roti",
+    "nasi",
+    "sama banyak"
+   ],
+   "answer": 0,
+   "explain": "Buah 5 anak = paling banyak.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "🔺⚪🔺⚪🔺 … Bentuk berikutnya adalah … (segitiga/lingkaran)",
+   "answer": "lingkaran",
+   "accept": [
+    "bulat"
+   ],
+   "explain": "Polanya segitiga, lingkaran."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "input",
+   "q": "Urutan langkah untuk menyelesaikan sesuatu disebut …",
+   "answer": "algoritma",
+   "accept": [],
+   "explain": "Algoritma."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Tuliskan urutan langkah mencuci tangan!",
+   "answer": "Basahi tangan, beri sabun, gosok tangan, bilas dengan air, keringkan dengan lap.",
+   "keywords": [
+    "basahi",
+    "sabun",
+    "gosok",
+    "bilas",
+    "keringkan"
+   ]
+  }
+ ]
+}

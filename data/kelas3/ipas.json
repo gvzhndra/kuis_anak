@@ -6,7 +6,8 @@
   "Bab 1 Mari Kenali Hewan di Sekitar Kita",
   "Bab 2 Ayo, Mengenal Siklus pada Makhluk Hidup",
   "Bab 3 Hidup Bersama Alam",
-  "Bab 4 Berkenalan dengan Energi"
+  "Bab 4 Berkenalan dengan Energi",
+  "Bab 5 Pancaindra (TP sekolah)"
  ],
  "questions": [
   {
@@ -1403,6 +1404,417 @@
    "bab": "Bab 4 Berkenalan dengan Energi",
    "fromSource": true,
    "id": "k3-ipas-088"
+  },
+  {
+   "level": 1,
+   "q": "Kita melihat menggunakan indra …",
+   "img": "👁️",
+   "choices": [
+    "penglihatan (mata)",
+    "pendengaran (telinga)",
+    "penciuman (hidung)",
+    "pengecap (lidah)"
+   ],
+   "answer": 0,
+   "explain": "Mata adalah indra penglihatan.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-089"
+  },
+  {
+   "level": 1,
+   "q": "Indra untuk mencium bau adalah …",
+   "choices": [
+    "hidung",
+    "telinga",
+    "lidah",
+    "kulit"
+   ],
+   "answer": 0,
+   "explain": "Hidung adalah indra penciuman.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-090"
+  },
+  {
+   "level": 1,
+   "q": "Rasa manis gula dapat kita ketahui dengan …",
+   "img": "👅",
+   "choices": [
+    "lidah",
+    "mata",
+    "telinga",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Lidah adalah indra pengecap.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-091"
+  },
+  {
+   "level": 1,
+   "q": "Pancaindra berjumlah …",
+   "choices": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Panca = lima: mata, telinga, hidung, lidah, kulit.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-092"
+  },
+  {
+   "level": 2,
+   "q": "Kulit adalah indra …",
+   "choices": [
+    "peraba",
+    "pengecap",
+    "pendengar",
+    "penglihatan"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan panas, dingin, halus, kasar → indra peraba.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-093"
+  },
+  {
+   "level": 1,
+   "q": "Telinga berfungsi untuk …",
+   "img": "👂",
+   "choices": [
+    "mendengar",
+    "melihat",
+    "mencium",
+    "mengecap"
+   ],
+   "answer": 0,
+   "explain": "Telinga adalah indra pendengaran.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-094"
+  },
+  {
+   "level": 2,
+   "q": "Cara merawat mata yang benar adalah …",
+   "choices": [
+    "membaca di tempat terang",
+    "membaca sambil tiduran",
+    "menonton TV terlalu dekat",
+    "mengucek mata dengan tangan kotor"
+   ],
+   "answer": 0,
+   "explain": "Membaca di tempat terang dan menjaga jarak menjaga kesehatan mata.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-095"
+  },
+  {
+   "level": 2,
+   "q": "Bulu hidung berfungsi untuk …",
+   "choices": [
+    "menyaring debu & kotoran",
+    "mencium bau harum",
+    "membuat hidung mancung",
+    "mengeluarkan suara"
+   ],
+   "answer": 0,
+   "explain": "Bulu hidung menyaring debu yang masuk saat bernapas.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-096"
+  },
+  {
+   "level": 3,
+   "q": "Telinga kita berlekuk-lekuk. Gunanya adalah …",
+   "choices": [
+    "menangkap dan mengarahkan suara",
+    "agar telinga terlihat lucu",
+    "menyimpan kotoran",
+    "membantu mencium bau"
+   ],
+   "answer": 0,
+   "explain": "Bentuk daun telinga membantu menangkap dan mengarahkan suara ke dalam telinga.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-097"
+  },
+  {
+   "level": 3,
+   "q": "Saat menyentuh panci panas, tangan kita langsung menjauh. Indra yang bekerja adalah …",
+   "choices": [
+    "kulit",
+    "mata",
+    "lidah",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan panas dan melindungi kita dari bahaya.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-098"
+  },
+  {
+   "level": 3,
+   "q": "Saat pilek, makanan terasa kurang enak karena …",
+   "choices": [
+    "hidung tersumbat sehingga sulit mencium aroma",
+    "lidah hilang",
+    "mata tertutup",
+    "telinga sakit"
+   ],
+   "answer": 0,
+   "explain": "Indra penciuman dan pengecap bekerja sama merasakan makanan.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-099"
+  },
+  {
+   "level": 1,
+   "q": "Indra peraba adalah …",
+   "choices": [
+    "kulit",
+    "mata",
+    "telinga",
+    "lidah"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan halus, kasar, panas, dan dingin.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-100"
+  },
+  {
+   "level": 1,
+   "q": "Kita dapat mengetahui bunga harum menggunakan …",
+   "choices": [
+    "hidung",
+    "mata",
+    "kulit",
+    "telinga"
+   ],
+   "answer": 0,
+   "explain": "Hidung adalah indra penciuman.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-101"
+  },
+  {
+   "level": 1,
+   "q": "Bagian tubuh untuk melihat warna pelangi adalah …",
+   "choices": [
+    "mata",
+    "hidung",
+    "lidah",
+    "kulit"
+   ],
+   "answer": 0,
+   "explain": "Mata adalah indra penglihatan.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-102"
+  },
+  {
+   "level": 2,
+   "q": "Cara merawat telinga yang benar adalah …",
+   "choices": [
+    "membersihkan bagian luar dengan lembut",
+    "mengorek dengan benda tajam",
+    "mendengar musik sangat keras",
+    "memasukkan air sabun"
+   ],
+   "answer": 0,
+   "explain": "Jangan mengorek telinga dengan benda tajam, cukup bersihkan bagian luar.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-103"
+  },
+  {
+   "level": 2,
+   "q": "Fungsi alis dan bulu mata adalah …",
+   "choices": [
+    "melindungi mata dari debu & keringat",
+    "membuat wajah lucu",
+    "membantu mendengar",
+    "membantu mencium"
+   ],
+   "answer": 0,
+   "explain": "Alis dan bulu mata melindungi mata.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-104"
+  },
+  {
+   "level": 2,
+   "q": "Rasa yang dapat dikecap lidah, kecuali …",
+   "choices": [
+    "harum",
+    "manis",
+    "asin",
+    "pahit"
+   ],
+   "answer": 0,
+   "explain": "Harum dicium dengan hidung, bukan dikecap lidah.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-105"
+  },
+  {
+   "level": 3,
+   "q": "Doni menutup mata lalu meraba benda: halus dan dingin. Indra yang bekerja adalah …",
+   "choices": [
+    "kulit (peraba)",
+    "mata",
+    "telinga",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Tanpa melihat, kulit tetap bisa merasakan halus dan dingin.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-106"
+  },
+  {
+   "level": 3,
+   "q": "Pancaindra membantu melindungi kita. Contohnya …",
+   "choices": [
+    "hidung mencium bau gosong sehingga kita tahu ada kebakaran",
+    "mata dipakai untuk tidur",
+    "lidah dipakai untuk melihat",
+    "telinga dipakai untuk mencium"
+   ],
+   "answer": 0,
+   "explain": "Indra memberi tanda bahaya, misalnya bau asap atau gosong.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-107"
+  },
+  {
+   "level": 3,
+   "q": "Membaca di tempat gelap terlalu lama dapat membuat …",
+   "choices": [
+    "mata cepat lelah",
+    "telinga sakit",
+    "hidung tersumbat",
+    "lidah pahit"
+   ],
+   "answer": 0,
+   "explain": "Membaca harus di tempat yang cukup terang.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-108"
+  },
+  {
+   "level": 2,
+   "type": "input",
+   "q": "Indra pengecap adalah …",
+   "answer": "lidah",
+   "accept": [],
+   "explain": "Lidah dapat merasakan manis, asin, asam, dan pahit.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-109"
+  },
+  {
+   "level": 2,
+   "type": "input",
+   "q": "Jumlah pancaindra manusia ada …",
+   "answer": "5",
+   "accept": [
+    "lima"
+   ],
+   "explain": "Panca = lima: mata, telinga, hidung, lidah, kulit.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-110"
+  },
+  {
+   "level": 3,
+   "type": "input",
+   "q": "Telinga adalah indra …",
+   "answer": "pendengaran",
+   "accept": [
+    "pendengar"
+   ],
+   "explain": "Telinga untuk mendengar.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-111"
+  },
+  {
+   "level": 3,
+   "type": "input",
+   "q": "Bulu-bulu di dalam hidung berfungsi untuk menyaring …",
+   "answer": "debu",
+   "accept": [
+    "kotoran",
+    "debu dan kotoran"
+   ],
+   "explain": "Bulu hidung menyaring debu yang masuk saat bernapas.",
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-112"
+  },
+  {
+   "level": 3,
+   "type": "uraian",
+   "q": "Sebutkan pancaindra dan fungsinya masing-masing!",
+   "answer": "Mata untuk melihat, telinga untuk mendengar, hidung untuk mencium, lidah untuk mengecap, kulit untuk meraba.",
+   "keywords": [
+    "melihat",
+    "mendengar",
+    "mencium",
+    "mengecap",
+    "meraba"
+   ],
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-113"
+  },
+  {
+   "level": 3,
+   "type": "uraian",
+   "q": "Tuliskan dua cara merawat mata!",
+   "answer": "Membaca di tempat terang, menjaga jarak saat menonton TV/gawai, tidak mengucek mata dengan tangan kotor, makan sayur (wortel), dan istirahat yang cukup.",
+   "keywords": [
+    "terang",
+    "jarak",
+    "mengucek",
+    "wortel"
+   ],
+   "ch": 5,
+   "bab": "Bab 5 Pancaindra (TP sekolah)",
+   "fromSource": true,
+   "id": "k3-ipas-114"
   }
  ],
  "semesters": {
@@ -1410,7 +1822,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "2": []
  }

@@ -1144,6 +1144,179 @@
    "bab": "Bab 3 Internet Sehat & Aman",
    "fromSource": true,
    "id": "k3-tik-075"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat mengetik 10 jari, jari telunjuk kiri diletakkan di huruf …",
+   "choices": [
+    "F",
+    "J",
+    "A",
+    "Spasi"
+   ],
+   "answer": 0,
+   "explain": "Telunjuk kiri di F, telunjuk kanan di J (ada tonjolan kecil).",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-076"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat mengetik 10 jari, jari telunjuk kanan diletakkan di huruf …",
+   "choices": [
+    "J",
+    "F",
+    "K",
+    "L"
+   ],
+   "answer": 0,
+   "explain": "Telunjuk kanan di J.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-077"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tombol spasi ditekan dengan …",
+   "choices": [
+    "ibu jari",
+    "kelingking",
+    "telunjuk",
+    "jari manis"
+   ],
+   "answer": 0,
+   "explain": "Ibu jari menekan spasi.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-078"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Baris huruf A S D F J K L disebut baris …",
+   "choices": [
+    "dasar (home row)",
+    "atas",
+    "angka",
+    "bawah"
+   ],
+   "answer": 0,
+   "explain": "Jari selalu kembali ke baris dasar.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-079"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Huruf F dan J memiliki tonjolan kecil agar …",
+   "choices": [
+    "jari bisa menemukan posisi tanpa melihat",
+    "keyboard lebih berat",
+    "huruf lebih besar",
+    "keyboard menyala"
+   ],
+   "answer": 0,
+   "explain": "Tonjolan membantu jari kembali ke posisi dasar.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-080"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Memecah masalah besar menjadi bagian-bagian kecil adalah bagian dari berpikir …",
+   "choices": [
+    "komputasional",
+    "malas",
+    "cepat",
+    "acak"
+   ],
+   "answer": 0,
+   "explain": "Berpikir komputasional: memecah masalah, mengenali pola, membuat langkah (algoritma).",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-081"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "2, 4, 6, 8, … Bilangan berikutnya adalah …",
+   "choices": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "Polanya ditambah 2 (mengenali pola).",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-082"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Urutan langkah yang jelas untuk menyelesaikan masalah disebut …",
+   "choices": [
+    "algoritma",
+    "pola",
+    "data",
+    "monitor"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-083"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Langkah membuat teh: (1) aduk (2) tuang air panas (3) masukkan teh dan gula ke gelas. Urutan yang benar …",
+   "choices": [
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "2 – 1 – 3"
+   ],
+   "answer": 0,
+   "explain": "Masukkan teh & gula, tuang air panas, lalu aduk.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-084"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Jari telunjuk kiri pada mengetik 10 jari diletakkan di huruf …",
+   "answer": "F",
+   "accept": [],
+   "explain": "Telunjuk kiri di F.",
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-085"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Apa saja langkah berpikir komputasional? Sebutkan dua!",
+   "answer": "Memecah masalah menjadi bagian kecil (dekomposisi), mengenali pola, membuat langkah-langkah/algoritma, fokus pada hal penting (abstraksi).",
+   "keywords": [
+    "memecah",
+    "pola",
+    "algoritma",
+    "langkah"
+   ],
+   "bab": "Bab 2 Keyboard, Mouse, File & Aplikasi",
+   "fromSource": true,
+   "id": "k3-tik-086"
   }
  ],
  "semesters": {

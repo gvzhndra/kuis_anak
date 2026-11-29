@@ -883,6 +883,398 @@
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
    "id": "k1-bahasa_indonesia-058"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Biodata berisi keterangan tentang …",
+   "choices": [
+    "diri sendiri",
+    "hewan",
+    "makanan",
+    "cuaca"
+   ],
+   "answer": 0,
+   "explain": "Biodata = keterangan tentang diri kita.",
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-059"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang ditulis pada biodata adalah …",
+   "choices": [
+    "nama, alamat, dan tanggal lahir",
+    "harga barang",
+    "nama hewan",
+    "resep kue"
+   ],
+   "answer": 0,
+   "explain": "Biodata: nama, tempat dan tanggal lahir, alamat, hobi, cita-cita.",
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-060"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Saya tinggal di Jalan Melati nomor 5.\" Kalimat ini menjelaskan …",
+   "choices": [
+    "alamat",
+    "nama",
+    "hobi",
+    "cita-cita"
+   ],
+   "answer": 0,
+   "explain": "Tempat tinggal = alamat.",
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-061"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Saya suka menggambar.\" Kalimat ini menjelaskan …",
+   "choices": [
+    "hobi",
+    "alamat",
+    "nama",
+    "umur"
+   ],
+   "answer": 0,
+   "explain": "Kegemaran = hobi.",
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-062"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Keterangan tentang diri sendiri disebut bio…",
+   "answer": "data",
+   "accept": [
+    "biodata"
+   ],
+   "explain": "Biodata.",
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-063"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Tuliskan biodata singkat dirimu (nama, umur, alamat, hobi)!",
+   "answer": "Contoh: Nama saya Komang. Umur saya 7 tahun. Saya tinggal di Gianyar. Hobi saya menyanyi.",
+   "keywords": [
+    "nama",
+    "umur",
+    "tinggal",
+    "hobi"
+   ],
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-064"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Yang termasuk permainan tradisional adalah …",
+   "choices": [
+    "engklek",
+    "game di HP",
+    "video kartun",
+    "robot mainan"
+   ],
+   "answer": 0,
+   "explain": "Engklek, congklak, petak umpet, gobak sodor = permainan tradisional.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-065"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan dengan biji-bijian dan papan berlubang disebut …",
+   "choices": [
+    "congklak",
+    "engklek",
+    "layang-layang",
+    "kelereng"
+   ],
+   "answer": 0,
+   "explain": "Congklak dimainkan dengan biji dan papan berlubang.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-066"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tempat bermain yang AMAN adalah …",
+   "choices": [
+    "taman bermain atau halaman rumah",
+    "jalan raya",
+    "pinggir sungai",
+    "dekat kabel listrik"
+   ],
+   "answer": 0,
+   "explain": "Jangan bermain di jalan raya, sungai, atau dekat listrik.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-067"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain di jalan raya berbahaya karena …",
+   "choices": [
+    "banyak kendaraan lewat",
+    "jalannya bersih",
+    "banyak teman",
+    "ada pohon"
+   ],
+   "answer": 0,
+   "explain": "Bisa tertabrak kendaraan.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-068"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Saat bermain petak umpet, kita sebaiknya bersembunyi di tempat yang …",
+   "choices": [
+    "aman",
+    "gelap dan sempit",
+    "dekat sumur",
+    "di tengah jalan"
+   ],
+   "answer": 0,
+   "explain": "Pilih tempat yang aman.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-069"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"hari\" adalah …",
+   "choices": [
+    "ha",
+    "ri",
+    "hi",
+    "ra"
+   ],
+   "answer": 0,
+   "explain": "ha-ri.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-070"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"cicak\" adalah …",
+   "choices": [
+    "ci",
+    "ca",
+    "cak",
+    "ki"
+   ],
+   "answer": 0,
+   "explain": "ci-cak.",
+   "img": "🦎",
+   "imgSpeak": "",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-071"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"ha\" adalah …",
+   "choices": [
+    "harimau",
+    "kuda",
+    "rusa",
+    "sapi"
+   ],
+   "answer": 0,
+   "explain": "ha-ri-mau.",
+   "img": "🐯",
+   "imgSpeak": "",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-072"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"co\" adalah …",
+   "choices": [
+    "cokelat",
+    "kucing",
+    "buku",
+    "roti"
+   ],
+   "answer": 0,
+   "explain": "co-ke-lat.",
+   "img": "🍫",
+   "imgSpeak": "",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-073"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "hu + jan = …",
+   "choices": [
+    "hujan",
+    "huja",
+    "jahan",
+    "hujang"
+   ],
+   "answer": 0,
+   "explain": "hu-jan = hujan.",
+   "img": "🌧️",
+   "imgSpeak": "",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-074"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "ca + bai = …",
+   "answer": "cabai",
+   "accept": [
+    "cabe"
+   ],
+   "explain": "ca-bai = cabai.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-075"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: … + ti = hati",
+   "answer": "ha",
+   "accept": [],
+   "explain": "ha-ti.",
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-076"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Sebutkan dua permainan tradisional yang kamu ketahui!",
+   "answer": "Engklek, congklak, petak umpet, gobak sodor, kelereng, lompat tali, layang-layang.",
+   "keywords": [
+    "engklek",
+    "congklak",
+    "petak umpet",
+    "gobak sodor",
+    "kelereng",
+    "lompat tali"
+   ],
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-077"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Binatang yang bergerak dengan melompat adalah …",
+   "choices": [
+    "katak",
+    "ular",
+    "siput",
+    "ikan"
+   ],
+   "answer": 0,
+   "explain": "Katak melompat.",
+   "img": "🐸",
+   "imgSpeak": "",
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-078"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Ular bergerak dengan cara …",
+   "choices": [
+    "melata",
+    "terbang",
+    "melompat",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Ular melata (merayap).",
+   "img": "🐍",
+   "imgSpeak": "",
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-079"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Burung bergerak dengan cara …",
+   "choices": [
+    "terbang",
+    "melata",
+    "berenang",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Burung terbang dengan sayap.",
+   "img": "🐦",
+   "imgSpeak": "",
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-080"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Menirukan gerakan kanguru, kita …",
+   "choices": [
+    "melompat-lompat",
+    "merayap",
+    "berenang",
+    "terbang"
+   ],
+   "answer": 0,
+   "explain": "Kanguru melompat.",
+   "img": "🦘",
+   "imgSpeak": "",
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-081"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Ikan bergerak dengan cara ber…",
+   "answer": "renang",
+   "accept": [
+    "berenang"
+   ],
+   "explain": "Ikan berenang.",
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-082"
   }
  ],
  "semesters": {

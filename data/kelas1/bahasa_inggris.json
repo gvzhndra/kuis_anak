@@ -1557,6 +1557,179 @@
    "bab": "Bab 6 Fruits: Have/Has & Like/Likes (Unit 12–13)",
    "fromSource": true,
    "id": "k1-bahasa_inggris-095"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"I have a bag.\" artinya …",
+   "choices": [
+    "Aku punya tas.",
+    "Aku suka tas.",
+    "Itu tasmu.",
+    "Tas itu besar."
+   ],
+   "answer": 0,
+   "explain": "I have = aku punya.",
+   "img": "🎒",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-096"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"This is my book.\" artinya …",
+   "choices": [
+    "Ini bukuku.",
+    "Ini bukumu.",
+    "Itu buku besar.",
+    "Aku punya dua buku."
+   ],
+   "answer": 0,
+   "explain": "My = milikku.",
+   "img": "📘",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-097"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Is this your pencil?\" artinya …",
+   "choices": [
+    "Apakah ini pensilmu?",
+    "Ini pensilku.",
+    "Berapa pensilmu?",
+    "Aku punya pensil."
+   ],
+   "answer": 0,
+   "explain": "Your = milikmu.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-098"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"How many books?\" artinya …",
+   "choices": [
+    "Berapa banyak buku?",
+    "Apa warna bukunya?",
+    "Di mana bukunya?",
+    "Ini buku siapa?"
+   ],
+   "answer": 0,
+   "explain": "How many = berapa banyak.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-099"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "📘📘📘 \"How many books?\" — \"… books.\"",
+   "choices": [
+    "Three",
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "answer": 0,
+   "explain": "Ada 3 buku = three books.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-100"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "✏️✏️✏️✏️✏️ \"How many pencils do you have?\" — \"I have … pencils.\"",
+   "choices": [
+    "five",
+    "four",
+    "six",
+    "three"
+   ],
+   "answer": 0,
+   "explain": "Ada 5 pensil = five pencils.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-101"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lengkapi: \"I … two erasers.\" (aku punya)",
+   "choices": [
+    "have",
+    "my",
+    "your",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "I have = aku punya.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-102"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lengkapi: \"This is … bag.\" (tasku)",
+   "choices": [
+    "my",
+    "your",
+    "have",
+    "I"
+   ],
+   "answer": 0,
+   "explain": "My bag = tasku. Your bag = tasmu.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-103"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: \"How … pencils?\" (berapa banyak)",
+   "answer": "many",
+   "accept": [],
+   "explain": "How many = berapa banyak.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-104"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Lengkapi: \"Is this … book?\" (bukumu)",
+   "answer": "your",
+   "accept": [],
+   "explain": "Your = milikmu.",
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-105"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Tulis satu kalimat dengan \"I have …\" tentang benda milikmu!",
+   "answer": "Contoh: I have two pencils. / I have a red bag.",
+   "keywords": [
+    "I have"
+   ],
+   "bab": "Bab 2 Numbers & Things in the Classroom (Unit 4–5)",
+   "fromSource": true,
+   "id": "k1-bahasa_inggris-106"
   }
  ],
  "semesters": {

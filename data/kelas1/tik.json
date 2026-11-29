@@ -6,7 +6,8 @@
   "Bab 1 Mengenal Komputer & Gawai",
   "Bab 2 Bagian-Bagian Komputer",
   "Bab 3 Mouse & Keyboard",
-  "Bab 4 Aturan Memakai Komputer"
+  "Bab 4 Aturan Memakai Komputer",
+  "Bab 5 Data, Pola & Algoritma"
  ],
  "questions": [
   {
@@ -884,6 +885,263 @@
    "bab": "Bab 4 Aturan Memakai Komputer",
    "fromSource": true,
    "id": "k1-tik-058"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat komunikasi tradisional di Bali yang dipukul untuk memberi tanda adalah …",
+   "choices": [
+    "kulkul (kentongan)",
+    "HP",
+    "laptop",
+    "televisi"
+   ],
+   "answer": 0,
+   "explain": "Kulkul/kentongan adalah alat komunikasi tradisional.",
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-059"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat komunikasi modern adalah …",
+   "choices": [
+    "HP (telepon genggam)",
+    "kentongan",
+    "surat",
+    "bedug"
+   ],
+   "answer": 0,
+   "explain": "HP termasuk TIK modern.",
+   "img": "📱",
+   "imgSpeak": "",
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-060"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Dulu orang mengirim kabar dengan surat. Sekarang kita bisa memakai …",
+   "choices": [
+    "pesan di HP",
+    "kentongan",
+    "asap",
+    "burung merpati"
+   ],
+   "answer": 0,
+   "explain": "Pesan di HP lebih cepat.",
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-061"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Perbedaan HP dan surat adalah …",
+   "choices": [
+    "HP lebih cepat sampai",
+    "surat lebih cepat",
+    "HP harus dikirim pak pos",
+    "surat bisa menelepon"
+   ],
+   "answer": 0,
+   "explain": "Pesan HP sampai dalam hitungan detik.",
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-062"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang termasuk TIK tradisional adalah …",
+   "choices": [
+    "kentongan dan surat",
+    "HP dan laptop",
+    "tablet dan komputer",
+    "televisi pintar"
+   ],
+   "answer": 0,
+   "explain": "Kentongan dan surat adalah cara lama berkomunikasi.",
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-063"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "🍎🍎🍎🍌🍌 Ada berapa apel?",
+   "choices": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Hitung apel: 3.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-064"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "🔴🔵🔴🔵🔴 … Gambar berikutnya adalah …",
+   "choices": [
+    "🔵",
+    "🔴",
+    "🟢",
+    "🟡"
+   ],
+   "answer": 0,
+   "explain": "Polanya merah, biru, merah, biru …",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-065"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "⭐🌙⭐🌙⭐ … Gambar berikutnya adalah …",
+   "choices": [
+    "🌙",
+    "⭐",
+    "☀️",
+    "☁️"
+   ],
+   "answer": 0,
+   "explain": "Polanya bintang, bulan, bintang, bulan …",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-066"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "🐱🐱🐶🐱🐶🐶🐶 Hewan yang paling banyak adalah …",
+   "choices": [
+    "anjing",
+    "kucing",
+    "sama banyak",
+    "ikan"
+   ],
+   "answer": 0,
+   "explain": "Kucing 3, anjing 4 → anjing paling banyak.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-067"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Urutan menyikat gigi yang benar: (1) sikat gigi (2) beri pasta gigi (3) kumur-kumur. Urutannya …",
+   "choices": [
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Pasta dulu, lalu sikat, lalu kumur. Langkah berurutan = algoritma.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-068"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Langkah-langkah yang berurutan untuk menyelesaikan sesuatu disebut …",
+   "choices": [
+    "algoritma",
+    "data",
+    "monitor",
+    "pola"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah.",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-069"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "🟥🟥🟦🟥🟥🟦🟥🟥 … Gambar berikutnya adalah …",
+   "choices": [
+    "🟦",
+    "🟥",
+    "🟩",
+    "🟨"
+   ],
+   "answer": 0,
+   "explain": "Polanya merah, merah, biru.",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-070"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Data jajan teman: roti 4 anak, nasi 2 anak, buah 5 anak. Jajan yang paling disukai adalah …",
+   "choices": [
+    "buah",
+    "roti",
+    "nasi",
+    "sama banyak"
+   ],
+   "answer": 0,
+   "explain": "Buah 5 anak = paling banyak.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-071"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "🔺⚪🔺⚪🔺 … Bentuk berikutnya adalah … (segitiga/lingkaran)",
+   "answer": "lingkaran",
+   "accept": [
+    "bulat"
+   ],
+   "explain": "Polanya segitiga, lingkaran.",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-072"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "input",
+   "q": "Urutan langkah untuk menyelesaikan sesuatu disebut …",
+   "answer": "algoritma",
+   "accept": [],
+   "explain": "Algoritma.",
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-073"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Tuliskan urutan langkah mencuci tangan!",
+   "answer": "Basahi tangan, beri sabun, gosok tangan, bilas dengan air, keringkan dengan lap.",
+   "keywords": [
+    "basahi",
+    "sabun",
+    "gosok",
+    "bilas",
+    "keringkan"
+   ],
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-074"
   }
  ],
  "semesters": {
@@ -891,8 +1149,10 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "2": []
- }
+ },
+ "lessons": "belajar_tik"
 }

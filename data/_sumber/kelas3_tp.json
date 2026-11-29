@@ -1,0 +1,1412 @@
+{
+ "ipas": [
+  {
+   "level": 1,
+   "q": "Kita melihat menggunakan indra …",
+   "img": "👁️",
+   "choices": [
+    "penglihatan (mata)",
+    "pendengaran (telinga)",
+    "penciuman (hidung)",
+    "pengecap (lidah)"
+   ],
+   "answer": 0,
+   "explain": "Mata adalah indra penglihatan.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Indra untuk mencium bau adalah …",
+   "choices": [
+    "hidung",
+    "telinga",
+    "lidah",
+    "kulit"
+   ],
+   "answer": 0,
+   "explain": "Hidung adalah indra penciuman.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Rasa manis gula dapat kita ketahui dengan …",
+   "img": "👅",
+   "choices": [
+    "lidah",
+    "mata",
+    "telinga",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Lidah adalah indra pengecap.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Pancaindra berjumlah …",
+   "choices": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Panca = lima: mata, telinga, hidung, lidah, kulit.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Kulit adalah indra …",
+   "choices": [
+    "peraba",
+    "pengecap",
+    "pendengar",
+    "penglihatan"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan panas, dingin, halus, kasar → indra peraba.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Telinga berfungsi untuk …",
+   "img": "👂",
+   "choices": [
+    "mendengar",
+    "melihat",
+    "mencium",
+    "mengecap"
+   ],
+   "answer": 0,
+   "explain": "Telinga adalah indra pendengaran.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Cara merawat mata yang benar adalah …",
+   "choices": [
+    "membaca di tempat terang",
+    "membaca sambil tiduran",
+    "menonton TV terlalu dekat",
+    "mengucek mata dengan tangan kotor"
+   ],
+   "answer": 0,
+   "explain": "Membaca di tempat terang dan menjaga jarak menjaga kesehatan mata.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Bulu hidung berfungsi untuk …",
+   "choices": [
+    "menyaring debu & kotoran",
+    "mencium bau harum",
+    "membuat hidung mancung",
+    "mengeluarkan suara"
+   ],
+   "answer": 0,
+   "explain": "Bulu hidung menyaring debu yang masuk saat bernapas.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Telinga kita berlekuk-lekuk. Gunanya adalah …",
+   "choices": [
+    "menangkap dan mengarahkan suara",
+    "agar telinga terlihat lucu",
+    "menyimpan kotoran",
+    "membantu mencium bau"
+   ],
+   "answer": 0,
+   "explain": "Bentuk daun telinga membantu menangkap dan mengarahkan suara ke dalam telinga.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Saat menyentuh panci panas, tangan kita langsung menjauh. Indra yang bekerja adalah …",
+   "choices": [
+    "kulit",
+    "mata",
+    "lidah",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan panas dan melindungi kita dari bahaya.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Saat pilek, makanan terasa kurang enak karena …",
+   "choices": [
+    "hidung tersumbat sehingga sulit mencium aroma",
+    "lidah hilang",
+    "mata tertutup",
+    "telinga sakit"
+   ],
+   "answer": 0,
+   "explain": "Indra penciuman dan pengecap bekerja sama merasakan makanan.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Indra peraba adalah …",
+   "choices": [
+    "kulit",
+    "mata",
+    "telinga",
+    "lidah"
+   ],
+   "answer": 0,
+   "explain": "Kulit merasakan halus, kasar, panas, dan dingin.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Kita dapat mengetahui bunga harum menggunakan …",
+   "choices": [
+    "hidung",
+    "mata",
+    "kulit",
+    "telinga"
+   ],
+   "answer": 0,
+   "explain": "Hidung adalah indra penciuman.",
+   "ch": 5
+  },
+  {
+   "level": 1,
+   "q": "Bagian tubuh untuk melihat warna pelangi adalah …",
+   "choices": [
+    "mata",
+    "hidung",
+    "lidah",
+    "kulit"
+   ],
+   "answer": 0,
+   "explain": "Mata adalah indra penglihatan.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Cara merawat telinga yang benar adalah …",
+   "choices": [
+    "membersihkan bagian luar dengan lembut",
+    "mengorek dengan benda tajam",
+    "mendengar musik sangat keras",
+    "memasukkan air sabun"
+   ],
+   "answer": 0,
+   "explain": "Jangan mengorek telinga dengan benda tajam, cukup bersihkan bagian luar.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Fungsi alis dan bulu mata adalah …",
+   "choices": [
+    "melindungi mata dari debu & keringat",
+    "membuat wajah lucu",
+    "membantu mendengar",
+    "membantu mencium"
+   ],
+   "answer": 0,
+   "explain": "Alis dan bulu mata melindungi mata.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "q": "Rasa yang dapat dikecap lidah, kecuali …",
+   "choices": [
+    "harum",
+    "manis",
+    "asin",
+    "pahit"
+   ],
+   "answer": 0,
+   "explain": "Harum dicium dengan hidung, bukan dikecap lidah.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Doni menutup mata lalu meraba benda: halus dan dingin. Indra yang bekerja adalah …",
+   "choices": [
+    "kulit (peraba)",
+    "mata",
+    "telinga",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Tanpa melihat, kulit tetap bisa merasakan halus dan dingin.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Pancaindra membantu melindungi kita. Contohnya …",
+   "choices": [
+    "hidung mencium bau gosong sehingga kita tahu ada kebakaran",
+    "mata dipakai untuk tidur",
+    "lidah dipakai untuk melihat",
+    "telinga dipakai untuk mencium"
+   ],
+   "answer": 0,
+   "explain": "Indra memberi tanda bahaya, misalnya bau asap atau gosong.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "q": "Membaca di tempat gelap terlalu lama dapat membuat …",
+   "choices": [
+    "mata cepat lelah",
+    "telinga sakit",
+    "hidung tersumbat",
+    "lidah pahit"
+   ],
+   "answer": 0,
+   "explain": "Membaca harus di tempat yang cukup terang.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "type": "input",
+   "q": "Indra pengecap adalah …",
+   "answer": "lidah",
+   "accept": [],
+   "explain": "Lidah dapat merasakan manis, asin, asam, dan pahit.",
+   "ch": 5
+  },
+  {
+   "level": 2,
+   "type": "input",
+   "q": "Jumlah pancaindra manusia ada …",
+   "answer": "5",
+   "accept": [
+    "lima"
+   ],
+   "explain": "Panca = lima: mata, telinga, hidung, lidah, kulit.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "type": "input",
+   "q": "Telinga adalah indra …",
+   "answer": "pendengaran",
+   "accept": [
+    "pendengar"
+   ],
+   "explain": "Telinga untuk mendengar.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "type": "input",
+   "q": "Bulu-bulu di dalam hidung berfungsi untuk menyaring …",
+   "answer": "debu",
+   "accept": [
+    "kotoran",
+    "debu dan kotoran"
+   ],
+   "explain": "Bulu hidung menyaring debu yang masuk saat bernapas.",
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "type": "uraian",
+   "q": "Sebutkan pancaindra dan fungsinya masing-masing!",
+   "answer": "Mata untuk melihat, telinga untuk mendengar, hidung untuk mencium, lidah untuk mengecap, kulit untuk meraba.",
+   "keywords": [
+    "melihat",
+    "mendengar",
+    "mencium",
+    "mengecap",
+    "meraba"
+   ],
+   "ch": 5
+  },
+  {
+   "level": 3,
+   "type": "uraian",
+   "q": "Tuliskan dua cara merawat mata!",
+   "answer": "Membaca di tempat terang, menjaga jarak saat menonton TV/gawai, tidak mengucek mata dengan tangan kotor, makan sayur (wortel), dan istirahat yang cukup.",
+   "keywords": [
+    "terang",
+    "jarak",
+    "mengucek",
+    "wortel"
+   ],
+   "ch": 5
+  }
+ ],
+ "bahasa_indonesia": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sapu, kemoceng, dan pel termasuk kelompok benda …",
+   "choices": [
+    "alat kebersihan",
+    "alat tulis",
+    "alat makan",
+    "alat musik"
+   ],
+   "answer": 0,
+   "explain": "Benda-benda itu dipakai untuk bersih-bersih."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang TIDAK termasuk kelompok alat tulis adalah …",
+   "choices": [
+    "piring",
+    "pensil",
+    "pulpen",
+    "penghapus"
+   ],
+   "answer": 0,
+   "explain": "Piring adalah alat makan."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cerita yang benar-benar terjadi disebut …",
+   "choices": [
+    "fakta",
+    "fiksi",
+    "dongeng",
+    "khayalan"
+   ],
+   "answer": 0,
+   "explain": "Fakta = kenyataan."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cerita khayalan yang tidak benar-benar terjadi disebut …",
+   "choices": [
+    "fiksi",
+    "fakta",
+    "berita",
+    "laporan"
+   ],
+   "answer": 0,
+   "explain": "Fiksi = khayalan / rekaan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Kancil berbicara dengan buaya.\" Kalimat ini termasuk …",
+   "choices": [
+    "fiksi",
+    "fakta",
+    "berita",
+    "pengumuman"
+   ],
+   "answer": 0,
+   "explain": "Hewan berbicara hanya ada dalam cerita khayalan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Matahari terbit di sebelah timur.\" Kalimat ini termasuk …",
+   "choices": [
+    "fakta",
+    "fiksi",
+    "dongeng",
+    "khayalan"
+   ],
+   "answer": 0,
+   "explain": "Itu kenyataan yang benar."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang merupakan FAKTA adalah …",
+   "choices": [
+    "Bali adalah sebuah pulau.",
+    "Ikan bisa terbang ke bulan.",
+    "Pohon itu bisa berjalan.",
+    "Kucing itu pandai menyanyi lagu."
+   ],
+   "answer": 0,
+   "explain": "Bali memang sebuah pulau."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat tunggal adalah kalimat yang memiliki … subjek dan predikat.",
+   "choices": [
+    "satu",
+    "dua",
+    "tiga",
+    "tidak ada"
+   ],
+   "answer": 0,
+   "explain": "Kalimat tunggal = satu subjek + satu predikat."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Yang termasuk kalimat tunggal adalah …",
+   "choices": [
+    "Adik menangis.",
+    "Adik menangis karena jatuh dari sepeda.",
+    "Ibu memasak dan ayah menyapu.",
+    "Kakak belajar, lalu tidur."
+   ],
+   "answer": 0,
+   "explain": "Adik (S) menangis (P) → satu S dan satu P."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Ayah membaca koran.\" Subjek kalimat ini adalah …",
+   "choices": [
+    "Ayah",
+    "membaca",
+    "koran",
+    "membaca koran"
+   ],
+   "answer": 0,
+   "explain": "Subjek = pelaku = Ayah."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Ayah membaca koran.\" Predikat kalimat ini adalah …",
+   "choices": [
+    "membaca",
+    "Ayah",
+    "koran",
+    "Ayah membaca"
+   ],
+   "answer": 0,
+   "explain": "Predikat = yang dilakukan = membaca."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Cerita khayalan disebut … (fakta/fiksi)",
+   "answer": "fiksi",
+   "accept": [],
+   "explain": "Fiksi = khayalan."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Kalimat yang hanya punya satu subjek dan satu predikat disebut kalimat …",
+   "answer": "tunggal",
+   "accept": [],
+   "explain": "Kalimat tunggal."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Tuliskan satu contoh kalimat fakta dan satu contoh kalimat fiksi!",
+   "answer": "Fakta: Ibu kota Indonesia adalah Jakarta. Fiksi: Kelinci itu berbicara kepada kura-kura.",
+   "keywords": [
+    "fakta",
+    "fiksi"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Berbicara kepada guru sebaiknya dengan …",
+   "choices": [
+    "bahasa yang sopan",
+    "berteriak",
+    "membentak",
+    "sambil makan"
+   ],
+   "answer": 0,
+   "explain": "Gunakan kata-kata sopan dan nada yang baik."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang sopan saat meminta tolong adalah …",
+   "choices": [
+    "tolong",
+    "cepat",
+    "awas",
+    "minggir"
+   ],
+   "answer": 0,
+   "explain": "Gunakan kata tolong, maaf, terima kasih."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gambar yang menjelaskan isi cerita disebut …",
+   "choices": [
+    "ilustrasi",
+    "judul",
+    "paragraf",
+    "kesimpulan"
+   ],
+   "answer": 0,
+   "explain": "Ilustrasi = gambar pendukung cerita."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ilustrasi pada buku cerita berguna untuk …",
+   "choices": [
+    "membantu memahami isi cerita",
+    "membuat buku berat",
+    "mengganti judul",
+    "menghapus tulisan"
+   ],
+   "answer": 0,
+   "explain": "Gambar membantu pembaca memahami cerita."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Puisi disusun dalam bentuk …",
+   "choices": [
+    "bait dan baris",
+    "paragraf panjang",
+    "tabel",
+    "daftar harga"
+   ],
+   "answer": 0,
+   "explain": "Puisi terdiri dari bait, setiap bait terdiri dari baris."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kumpulan baris dalam puisi disebut …",
+   "choices": [
+    "bait",
+    "paragraf",
+    "kalimat",
+    "judul"
+   ],
+   "answer": 0,
+   "explain": "Satu kelompok baris = satu bait."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Ibu, kasihmu sepanjang masa / engkau merawatku setiap hari\" Isi puisi ini tentang …",
+   "choices": [
+    "kasih sayang ibu",
+    "indahnya pantai",
+    "bermain bola",
+    "hewan peliharaan"
+   ],
+   "answer": 0,
+   "explain": "Puisi membicarakan kasih ibu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kesimpulan biasanya terdapat di bagian … bacaan.",
+   "choices": [
+    "akhir",
+    "awal",
+    "judul",
+    "tengah"
+   ],
+   "answer": 0,
+   "explain": "Kesimpulan = ringkasan di akhir."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Rina rajin belajar. Ia juga rajin membaca. Akhirnya Rina juara kelas.\" Kesimpulannya …",
+   "choices": [
+    "Rajin belajar membuat Rina berprestasi.",
+    "Rina suka bermain.",
+    "Rina malas membaca.",
+    "Rina tidak naik kelas."
+   ],
+   "answer": 0,
+   "explain": "Kesimpulan merangkum isi bacaan."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kalimat pendukung berfungsi untuk …",
+   "choices": [
+    "menjelaskan ide pokok",
+    "mengganti judul",
+    "menutup buku",
+    "menggambar ilustrasi"
+   ],
+   "answer": 0,
+   "explain": "Ide pendukung menjelaskan ide pokok."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Gambar yang mendukung isi cerita disebut …",
+   "answer": "ilustrasi",
+   "accept": [
+    "gambar ilustrasi"
+   ],
+   "explain": "Ilustrasi."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Kumpulan baris pada puisi disebut …",
+   "answer": "bait",
+   "accept": [],
+   "explain": "Bait."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Tuliskan tiga kata sopan yang sering kita ucapkan!",
+   "answer": "Tolong, maaf, terima kasih, permisi, silakan.",
+   "keywords": [
+    "tolong",
+    "maaf",
+    "terima kasih",
+    "permisi",
+    "silakan"
+   ]
+  }
+ ],
+ "pancasila": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tari Kecak dan Tari Pendet adalah budaya dari daerah …",
+   "choices": [
+    "Bali",
+    "Jawa Barat",
+    "Papua",
+    "Aceh"
+   ],
+   "answer": 0,
+   "explain": "Kecak dan Pendet berasal dari Bali."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Teman kita memiliki budaya yang berbeda. Sikap kita adalah …",
+   "choices": [
+    "menghargai dan tetap berteman",
+    "mengejek",
+    "menjauhi",
+    "memaksa ikut budaya kita"
+   ],
+   "answer": 0,
+   "explain": "Perbedaan budaya harus dihargai."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Pakaian adat, rumah adat, dan tarian daerah adalah contoh …",
+   "choices": [
+    "budaya",
+    "agama",
+    "cuaca",
+    "permainan modern"
+   ],
+   "answer": 0,
+   "explain": "Itu adalah keragaman budaya."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Penjor dipasang di depan rumah umat Hindu Bali saat hari raya …",
+   "choices": [
+    "Galungan",
+    "Lebaran",
+    "Natal",
+    "Imlek"
+   ],
+   "answer": 0,
+   "explain": "Penjor dipasang saat Galungan."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan dua contoh budaya di daerahmu!",
+   "answer": "Contoh di Bali: tari Pendet, tari Kecak, penjor, ngaben, ogoh-ogoh, pakaian adat Bali, gamelan.",
+   "keywords": [
+    "tari",
+    "pendet",
+    "kecak",
+    "penjor",
+    "ogoh",
+    "gamelan",
+    "pakaian adat"
+   ]
+  }
+ ],
+ "agama_hindu": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kitab Purana dibagi menjadi Mahapurana dan …",
+   "choices": [
+    "Upapurana",
+    "Itihasa",
+    "Ramayana",
+    "Weda Sruti"
+   ],
+   "answer": 0,
+   "explain": "Purana: Mahapurana dan Upapurana."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Mahapurana yang memuliakan Dewa Wisnu disebut …",
+   "choices": [
+    "Sattwika Purana",
+    "Rajasika Purana",
+    "Tamasika Purana",
+    "Upapurana"
+   ],
+   "answer": 0,
+   "explain": "Sattwika = Wisnu."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Jumlah kitab Upapurana ada …",
+   "choices": [
+    "18",
+    "6",
+    "10",
+    "100"
+   ],
+   "answer": 0,
+   "explain": "Mahapurana 18, Upapurana juga 18."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Contoh kitab Mahapurana adalah …",
+   "choices": [
+    "Wisnu Purana",
+    "Ramayana",
+    "Mahabharata",
+    "Bhagawad Gita"
+   ],
+   "answer": 0,
+   "explain": "Wisnu Purana termasuk Mahapurana."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan tiga kelompok Mahapurana dan dewa yang dimuliakan!",
+   "answer": "Sattwika Purana (Dewa Wisnu), Rajasika Purana (Dewa Brahma), Tamasika Purana (Dewa Siwa).",
+   "keywords": [
+    "sattwika",
+    "rajasika",
+    "tamasika",
+    "wisnu",
+    "brahma",
+    "siwa"
+   ]
+  }
+ ],
+ "bahasa_bali": [
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 11 dalam bahasa Bali adalah …",
+   "choices": [
+    "solas",
+    "roras",
+    "selikur",
+    "telung dasa"
+   ],
+   "answer": 0,
+   "explain": "11 = solas."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 12 dalam bahasa Bali adalah …",
+   "choices": [
+    "roras",
+    "limolas",
+    "selae",
+    "petang dasa"
+   ],
+   "answer": 0,
+   "explain": "12 = roras."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 15 dalam bahasa Bali adalah …",
+   "choices": [
+    "limolas",
+    "duang dasa",
+    "telung dasa",
+    "seket"
+   ],
+   "answer": 0,
+   "explain": "15 = limolas."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 20 dalam bahasa Bali adalah …",
+   "choices": [
+    "duang dasa",
+    "selikur",
+    "petang dasa",
+    "solas"
+   ],
+   "answer": 0,
+   "explain": "20 = duang dasa."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 21 dalam bahasa Bali adalah …",
+   "choices": [
+    "selikur",
+    "selae",
+    "seket",
+    "roras"
+   ],
+   "answer": 0,
+   "explain": "21 = selikur."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 25 dalam bahasa Bali adalah …",
+   "choices": [
+    "selae",
+    "telung dasa",
+    "solas",
+    "limolas"
+   ],
+   "answer": 0,
+   "explain": "25 = selae."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Angka 30 dalam bahasa Bali adalah …",
+   "choices": [
+    "telung dasa",
+    "petang dasa",
+    "roras",
+    "duang dasa"
+   ],
+   "answer": 0,
+   "explain": "30 = telung dasa."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 40 dalam bahasa Bali adalah …",
+   "choices": [
+    "petang dasa",
+    "seket",
+    "limolas",
+    "selikur"
+   ],
+   "answer": 0,
+   "explain": "40 = petang dasa."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 50 dalam bahasa Bali adalah …",
+   "choices": [
+    "seket",
+    "solas",
+    "duang dasa",
+    "selae"
+   ],
+   "answer": 0,
+   "explain": "50 = seket."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Seket\" adalah angka …",
+   "choices": [
+    "50",
+    "40",
+    "15",
+    "25"
+   ],
+   "answer": 0,
+   "explain": "Seket = 50.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Selae\" adalah angka …",
+   "choices": [
+    "25",
+    "20",
+    "15",
+    "52"
+   ],
+   "answer": 0,
+   "explain": "Selae = 25.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "duang dasa + dasa = …",
+   "choices": [
+    "telung dasa",
+    "petang dasa",
+    "selae",
+    "seket"
+   ],
+   "answer": 0,
+   "explain": "20 + 10 = 30 = telung dasa."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 50 dalam bahasa Bali adalah …",
+   "answer": "seket",
+   "accept": [],
+   "explain": "50 = seket."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 25 dalam bahasa Bali adalah …",
+   "answer": "selae",
+   "accept": [],
+   "explain": "25 = selae."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Buron\" artinya …",
+   "choices": [
+    "binatang / hewan",
+    "tumbuhan",
+    "rumah",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Buron = binatang.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bahasa Bali dari kucing adalah …",
+   "choices": [
+    "meong",
+    "cicing",
+    "siap",
+    "sampi"
+   ],
+   "answer": 0,
+   "explain": "Kucing = meong.",
+   "img": "🐈",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bahasa Bali dari anjing adalah …",
+   "choices": [
+    "cicing",
+    "meong",
+    "bikul",
+    "kedis"
+   ],
+   "answer": 0,
+   "explain": "Anjing = cicing.",
+   "img": "🐕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari ayam adalah …",
+   "choices": [
+    "siap",
+    "sampi",
+    "be",
+    "celeng"
+   ],
+   "answer": 0,
+   "explain": "Ayam = siap.",
+   "img": "🐔",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari burung adalah …",
+   "choices": [
+    "kedis",
+    "be",
+    "siap",
+    "bikul"
+   ],
+   "answer": 0,
+   "explain": "Burung = kedis.",
+   "img": "🐦",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Amah-amahan (makanan) sampi (sapi) adalah …",
+   "choices": [
+    "padang (rumput)",
+    "be (ikan)",
+    "balung (tulang)",
+    "nasi"
+   ],
+   "answer": 0,
+   "explain": "Sapi makan rumput = padang.",
+   "img": "🐄",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Meong demen ngamah (kucing suka makan) …",
+   "choices": [
+    "be (ikan)",
+    "padang (rumput)",
+    "jagung",
+    "don (daun)"
+   ],
+   "answer": 0,
+   "explain": "Kucing suka ikan.",
+   "img": "🐟",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Siap ngamah (ayam makan) …",
+   "choices": [
+    "jagung lan dedak",
+    "balung",
+    "padang",
+    "be"
+   ],
+   "answer": 0,
+   "explain": "Ayam diberi jagung dan dedak.",
+   "img": "🌽",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Cara ngubuh (memelihara) buron sane becik adalah …",
+   "choices": [
+    "maang amah lan yeh (memberi makan dan minum)",
+    "nyakitin (menyakiti)",
+    "ngutang (membuang)",
+    "tusing maang amah (tidak memberi makan)"
+   ],
+   "answer": 0,
+   "explain": "Hewan peliharaan diberi makan, minum, kandang bersih, dan disayangi."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bagian tumbuhan yang ada di dalam tanah disebut …",
+   "choices": [
+    "akah",
+    "don",
+    "bunga",
+    "buah"
+   ],
+   "answer": 0,
+   "explain": "Akah = akar.",
+   "img": "🌱",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Don\" artinya …",
+   "choices": [
+    "daun",
+    "akar",
+    "batang",
+    "buah"
+   ],
+   "answer": 0,
+   "explain": "Don = daun.",
+   "img": "🍃",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"bunga\" adalah …",
+   "choices": [
+    "bunga / bungan",
+    "don",
+    "akah",
+    "carang"
+   ],
+   "answer": 0,
+   "explain": "Bunga = bunga.",
+   "img": "🌺",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Carang\" artinya …",
+   "choices": [
+    "cabang / ranting",
+    "akar",
+    "daun",
+    "biji"
+   ],
+   "answer": 0,
+   "explain": "Carang = cabang.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Pahan entik-entikan (bagian tumbuhan) yang bisa dimakan, misalnya mangga, adalah …",
+   "choices": [
+    "buah",
+    "akah",
+    "carang",
+    "don kering"
+   ],
+   "answer": 0,
+   "explain": "Buah mangga bisa dimakan.",
+   "img": "🥭",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Urutan bagian tumbuhan dari bawah ke atas adalah …",
+   "choices": [
+    "akah – batang – carang – don",
+    "don – akah – batang – carang",
+    "carang – akah – don – batang",
+    "batang – don – akah – carang"
+   ],
+   "answer": 0,
+   "explain": "Akar di bawah, lalu batang, cabang, daun."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"akar\" adalah …",
+   "answer": "akah",
+   "accept": [],
+   "explain": "Akar = akah."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"daun\" adalah …",
+   "answer": "don",
+   "accept": [],
+   "explain": "Daun = don."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"kucing\" adalah …",
+   "answer": "meong",
+   "accept": [],
+   "explain": "Kucing = meong."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan tiga buron (hewan) dalam bahasa Bali beserta amah-amahannya!",
+   "answer": "Contoh: sampi ngamah padang, meong ngamah be, siap ngamah jagung, cicing ngamah balung.",
+   "keywords": [
+    "sampi",
+    "meong",
+    "siap",
+    "cicing",
+    "padang",
+    "be",
+    "jagung"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan pahan entik-entikan (bagian tumbuhan) dalam bahasa Bali!",
+   "answer": "Akah (akar), batang, carang (cabang), don (daun), bunga, buah.",
+   "keywords": [
+    "akah",
+    "batang",
+    "carang",
+    "don",
+    "bunga",
+    "buah"
+   ]
+  }
+ ],
+ "tik": [
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat mengetik 10 jari, jari telunjuk kiri diletakkan di huruf …",
+   "choices": [
+    "F",
+    "J",
+    "A",
+    "Spasi"
+   ],
+   "answer": 0,
+   "explain": "Telunjuk kiri di F, telunjuk kanan di J (ada tonjolan kecil)."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat mengetik 10 jari, jari telunjuk kanan diletakkan di huruf …",
+   "choices": [
+    "J",
+    "F",
+    "K",
+    "L"
+   ],
+   "answer": 0,
+   "explain": "Telunjuk kanan di J."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tombol spasi ditekan dengan …",
+   "choices": [
+    "ibu jari",
+    "kelingking",
+    "telunjuk",
+    "jari manis"
+   ],
+   "answer": 0,
+   "explain": "Ibu jari menekan spasi."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Baris huruf A S D F J K L disebut baris …",
+   "choices": [
+    "dasar (home row)",
+    "atas",
+    "angka",
+    "bawah"
+   ],
+   "answer": 0,
+   "explain": "Jari selalu kembali ke baris dasar."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Huruf F dan J memiliki tonjolan kecil agar …",
+   "choices": [
+    "jari bisa menemukan posisi tanpa melihat",
+    "keyboard lebih berat",
+    "huruf lebih besar",
+    "keyboard menyala"
+   ],
+   "answer": 0,
+   "explain": "Tonjolan membantu jari kembali ke posisi dasar."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Memecah masalah besar menjadi bagian-bagian kecil adalah bagian dari berpikir …",
+   "choices": [
+    "komputasional",
+    "malas",
+    "cepat",
+    "acak"
+   ],
+   "answer": 0,
+   "explain": "Berpikir komputasional: memecah masalah, mengenali pola, membuat langkah (algoritma)."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "2, 4, 6, 8, … Bilangan berikutnya adalah …",
+   "choices": [
+    "10",
+    "9",
+    "12",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "Polanya ditambah 2 (mengenali pola)."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Urutan langkah yang jelas untuk menyelesaikan masalah disebut …",
+   "choices": [
+    "algoritma",
+    "pola",
+    "data",
+    "monitor"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Langkah membuat teh: (1) aduk (2) tuang air panas (3) masukkan teh dan gula ke gelas. Urutan yang benar …",
+   "choices": [
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "2 – 1 – 3"
+   ],
+   "answer": 0,
+   "explain": "Masukkan teh & gula, tuang air panas, lalu aduk.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Jari telunjuk kiri pada mengetik 10 jari diletakkan di huruf …",
+   "answer": "F",
+   "accept": [],
+   "explain": "Telunjuk kiri di F."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Apa saja langkah berpikir komputasional? Sebutkan dua!",
+   "answer": "Memecah masalah menjadi bagian kecil (dekomposisi), mengenali pola, membuat langkah-langkah/algoritma, fokus pada hal penting (abstraksi).",
+   "keywords": [
+    "memecah",
+    "pola",
+    "algoritma",
+    "langkah"
+   ]
+  }
+ ]
+}

@@ -5,7 +5,9 @@
  "chapters": [
   "Bab 1 Pangastungkara & Kulawarga",
   "Bab 2 Wilangan (Angka)",
-  "Bab 3 Anggan Awak, Warna & Wewalungan"
+  "Bab 3 Anggan Awak, Warna & Wewalungan",
+  "Bab 4 Adan-adan Dina (Nama Hari)",
+  "Bab 5 Piranti Sekolah & Liang lan Sebet"
  ],
  "questions": [
   {
@@ -773,13 +775,620 @@
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
    "id": "k1-bahasa_bali-051"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Wastan tiang Komang\" artinya …",
+   "choices": [
+    "Nama saya Komang",
+    "Rumah saya Komang",
+    "Kakak saya Komang",
+    "Teman saya Komang"
+   ],
+   "answer": 0,
+   "explain": "Wastan tiang = nama saya.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-052"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Untuk menanyakan nama dengan sopan, kita bertanya …",
+   "choices": [
+    "Sira wastan ragane?",
+    "Dija umah ragane?",
+    "Kenken kabare?",
+    "Suksma"
+   ],
+   "answer": 0,
+   "explain": "Sira wastan ragane? = Siapa namamu?",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-053"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Teman bertanya \"Sira wastan ragane?\" Jawaban yang tepat adalah …",
+   "choices": [
+    "Wastan tiang Putu.",
+    "Tiang becik.",
+    "Suksma.",
+    "Om Swastyastu."
+   ],
+   "answer": 0,
+   "explain": "Jawab dengan: Wastan tiang …",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-054"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Saat makenalan, pertama kita mengucapkan salam …",
+   "choices": [
+    "Om Swastyastu",
+    "Om Shanti Shanti Shanti Om",
+    "Suksma",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Mulai dengan salam Om Swastyastu, lalu sebut nama.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-055"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Tiang mumah ring Gianyar\" artinya …",
+   "choices": [
+    "Saya tinggal di Gianyar",
+    "Saya sekolah di Gianyar",
+    "Nama saya Gianyar",
+    "Saya suka Gianyar"
+   ],
+   "answer": 0,
+   "explain": "Mumah ring = tinggal di.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-056"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Lengkapi: \"… tiang Komang.\" (nama saya Komang)",
+   "answer": "Wastan",
+   "accept": [
+    "wastane"
+   ],
+   "explain": "Wastan tiang Komang.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-057"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Perkenalkan dirimu dalam bahasa Bali!",
+   "answer": "Om Swastyastu. Wastan tiang … . Tiang mumah ring … . Suksma.",
+   "keywords": [
+    "swastyastu",
+    "wastan tiang",
+    "mumah",
+    "suksma"
+   ],
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-058"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Redite\" artinya hari …",
+   "choices": [
+    "Minggu",
+    "Selasa",
+    "Kamis",
+    "Sabtu"
+   ],
+   "answer": 0,
+   "explain": "Redite = Minggu.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-059"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Soma\" artinya hari …",
+   "choices": [
+    "Senin",
+    "Rabu",
+    "Jumat",
+    "Minggu"
+   ],
+   "answer": 0,
+   "explain": "Soma = Senin.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-060"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "\"Anggara\" artinya hari …",
+   "choices": [
+    "Selasa",
+    "Kamis",
+    "Sabtu",
+    "Senin"
+   ],
+   "answer": 0,
+   "explain": "Anggara = Selasa.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-061"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Buda\" artinya hari …",
+   "choices": [
+    "Rabu",
+    "Jumat",
+    "Minggu",
+    "Selasa"
+   ],
+   "answer": 0,
+   "explain": "Buda = Rabu.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-062"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Wraspati\" artinya hari …",
+   "choices": [
+    "Kamis",
+    "Sabtu",
+    "Senin",
+    "Rabu"
+   ],
+   "answer": 0,
+   "explain": "Wraspati = Kamis.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-063"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "\"Sukra\" artinya hari …",
+   "choices": [
+    "Jumat",
+    "Minggu",
+    "Selasa",
+    "Kamis"
+   ],
+   "answer": 0,
+   "explain": "Sukra = Jumat.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-064"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Saniscara\" artinya hari …",
+   "choices": [
+    "Sabtu",
+    "Senin",
+    "Rabu",
+    "Jumat"
+   ],
+   "answer": 0,
+   "explain": "Saniscara = Sabtu.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-065"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahasa Bali dari hari Senin adalah …",
+   "choices": [
+    "Soma",
+    "Redite",
+    "Buda",
+    "Sukra"
+   ],
+   "answer": 0,
+   "explain": "Senin = Soma.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-066"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahasa Bali dari hari Minggu adalah …",
+   "choices": [
+    "Redite",
+    "Soma",
+    "Saniscara",
+    "Anggara"
+   ],
+   "answer": 0,
+   "explain": "Minggu = Redite.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-067"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Hari setelah Soma adalah …",
+   "choices": [
+    "Anggara",
+    "Redite",
+    "Buda",
+    "Wraspati"
+   ],
+   "answer": 0,
+   "explain": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-068"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Hari sebelum Redite adalah …",
+   "choices": [
+    "Saniscara",
+    "Soma",
+    "Sukra",
+    "Buda"
+   ],
+   "answer": 0,
+   "explain": "Saniscara (Sabtu) → Redite (Minggu).",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-069"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Dalam satu minggu ada … hari.",
+   "choices": [
+    "7 (pitu)",
+    "5 (lima)",
+    "6 (nem)",
+    "10 (dasa)"
+   ],
+   "answer": 0,
+   "explain": "Sapta Wara = 7 hari.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-070"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Rabu adalah …",
+   "answer": "Buda",
+   "accept": [],
+   "explain": "Rabu = Buda.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-071"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Jumat adalah …",
+   "answer": "Sukra",
+   "accept": [],
+   "explain": "Jumat = Sukra.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-072"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahasa Bali dari hari Kamis adalah …",
+   "answer": "Wraspati",
+   "accept": [
+    "Wrespati"
+   ],
+   "explain": "Kamis = Wraspati.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-073"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "uraian",
+   "q": "Tuliskan nama-nama hari dalam bahasa Bali secara berurutan!",
+   "answer": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
+   "keywords": [
+    "redite",
+    "soma",
+    "anggara",
+    "buda",
+    "wraspati",
+    "sukra",
+    "saniscara"
+   ],
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-074"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sekolah anggen nulis (untuk menulis) adalah …",
+   "choices": [
+    "pensil",
+    "meja",
+    "tas",
+    "jam"
+   ],
+   "answer": 0,
+   "explain": "Pensil dipakai untuk menulis.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-075"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sekolah anggen ngapus (untuk menghapus) adalah …",
+   "choices": [
+    "pangapus (penghapus)",
+    "penggaris",
+    "buku",
+    "tas"
+   ],
+   "answer": 0,
+   "explain": "Pangapus = penghapus.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-076"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Piranti anggen ngaris (menggaris lurus) adalah …",
+   "choices": [
+    "penggaris",
+    "pensil warna",
+    "tas",
+    "pangapus"
+   ],
+   "answer": 0,
+   "explain": "Penggaris untuk menggaris lurus.",
+   "img": "📏",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-077"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Genah (tempat) ngadutin buku lan pensil adalah …",
+   "choices": [
+    "tas",
+    "meja",
+    "papan tulis",
+    "jam"
+   ],
+   "answer": 0,
+   "explain": "Buku dan pensil dibawa dengan tas.",
+   "img": "🎒",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-078"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Yang BUKAN piranti sekolah adalah …",
+   "choices": [
+    "piring",
+    "buku",
+    "pensil",
+    "penggaris"
+   ],
+   "answer": 0,
+   "explain": "Piring adalah alat makan, bukan piranti sekolah.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-079"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Liang\" artinya …",
+   "choices": [
+    "senang / gembira",
+    "sedih",
+    "marah",
+    "takut"
+   ],
+   "answer": 0,
+   "explain": "Liang = senang.",
+   "img": "😄",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-080"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "\"Sebet\" artinya …",
+   "choices": [
+    "sedih",
+    "senang",
+    "lapar",
+    "ngantuk"
+   ],
+   "answer": 0,
+   "explain": "Sebet = sedih.",
+   "img": "😢",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-081"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Komang maan hadiah (dapat hadiah). Keneh Komang (perasaan Komang) …",
+   "choices": [
+    "liang",
+    "sebet",
+    "jejeh",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Dapat hadiah → liang (senang).",
+   "img": "🎁",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-082"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Meong Made ilang (kucing Made hilang). Keneh Made …",
+   "choices": [
+    "sebet",
+    "liang",
+    "kedek",
+    "becik"
+   ],
+   "answer": 0,
+   "explain": "Kucing hilang → sebet (sedih).",
+   "img": "🐈",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-083"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"senang\" adalah …",
+   "choices": [
+    "liang",
+    "sebet",
+    "jejeh",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Senang = liang.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-084"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bahasa Bali dari \"sedih\" adalah …",
+   "choices": [
+    "sebet",
+    "liang",
+    "becik",
+    "kedek"
+   ],
+   "answer": 0,
+   "explain": "Sedih = sebet.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-085"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"senang\" adalah …",
+   "answer": "liang",
+   "accept": [
+    "demen"
+   ],
+   "explain": "Senang = liang.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-086"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "input",
+   "q": "Bahasa Bali dari \"sedih\" adalah …",
+   "answer": "sebet",
+   "accept": [],
+   "explain": "Sedih = sebet.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-087"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan tiga piranti sekolah!",
+   "answer": "Pensil, buku, pangapus (penghapus), penggaris, tas, krayon.",
+   "keywords": [
+    "pensil",
+    "buku",
+    "pangapus",
+    "penghapus",
+    "penggaris",
+    "tas"
+   ],
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-088"
   }
  ],
  "semesters": {
   "1": [
    1,
    2,
-   3
+   3,
+   4,
+   5
   ],
   "2": []
  }
