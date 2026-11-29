@@ -66,7 +66,7 @@ Menu di layar semester/bab Bahasa Inggris kelas 1 untuk anak yang belum lancar m
 → ③ **Dengar & pilih** gambar → ④ **Mini kuis** 5 soal (bintang tersimpan di progres akun dan terlihat di Pojok Orang Tua).
 
 Topik Bahasa Inggris: Salam · Bentuk · Ukuran (big/small) · Warna · Benda di Kelas · My & Your · How many & I have · I am / You are / He is / She is.
-Topik Informatika (`data/kelas1/belajar_tik.json`, `"lang": "id"`): Pola · Algoritma (permainan 🔢 urutkan langkah, isi di `"orders"`) · Data sederhana.
+Topik Informatika (`data/kelas1/belajar_tik.json`, `"lang": "id"`): Pola · Algoritma (permainan 🔢 urutkan langkah: seret kartu naik/turun lalu tekan Cek, isi di `"orders"`) · Data sederhana.
 Langkah tiap topik bisa diatur dengan `"steps"` (cards, match, listen, order, quiz).
 Isi materi ada di `data/kelas1/belajar_bahasa_inggris.json` (ubah langsung, tidak perlu menjalankan skrip). Kode: `js/belajar.js`.
 Untuk menambah Belajar Dulu ke pelajaran lain, buat file materi serupa lalu isi `"lessons": "<nama file>"` di JSON pelajarannya.

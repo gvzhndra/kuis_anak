@@ -43,11 +43,12 @@
       { id: "cards", ic: "📖", name: "Kartu materi", desc: "Ketuk kartu untuk mendengar" },
       { id: "match", ic: "🔗", name: "Cocokkan", desc: "Ketuk gambar, lalu ketuk katanya" },
       { id: "listen", ic: "👂", name: "Dengar & pilih", desc: "Dengarkan, lalu ketuk gambarnya" },
-      { id: "order", ic: "🔢", name: "Urutkan langkah", desc: "Ketuk langkah dari yang pertama" },
+      { id: "order", ic: "🔢", name: "Urutkan langkah", desc: "Seret kartu sampai urutannya benar" },
       { id: "quiz", ic: "⭐", name: "Mini kuis", desc: "5 soal, kumpulkan bintang!" }
     ];
     // langkah tiap topik bisa diatur lewat "steps" di file materi; bawaan: kartu, cocokkan, dengar, kuis
-    const stepsOf = t => STEPS.filter(s => (t.steps || ["cards", "match", "listen", "quiz"]).includes(s.id));
+    const stepsOf = t => STEPS.filter(s => (t.steps || ["cards", "match", "listen", "quiz"]).includes(s.id)
+      && !((s.id === "match" || s.id === "listen") && words(t).length < 4)); // tanpa kata bergambar → langkah ini disembunyikan
     const RUN = () => ({ cards, match, listen, quiz, order });
     const pkey = t => `${subj.key}#learn-${t.id}`;
     const words = t => t.cards.filter(c => c.type !== "rule" && c.en);
@@ -262,31 +263,65 @@
     }
 
     // ---------------------------------------------------------------- 🔢 urutkan langkah (algoritma)
-    // t.orders = [{ title, icon, steps: [{ pic, t }] }] — langkah ditulis berurutan, ditampilkan acak
+    // t.orders = [{ title, icon, steps: [{ pic, t }] }] — langkah ditulis berurutan, ditampilkan acak.
+    // Anak menggeser (seret) baris kartu naik/turun sampai urutannya benar, lalu menekan "Cek urutan".
     function order(t) {
       clean();
       const list = shuffle(t.orders || []);
       let r = 0, mistakes = 0;
       const play = () => {
-        const o = list[r], idx = shuffle(o.steps.map((_, k) => k));
-        let next = 0;
+        const o = list[r], n = o.steps.length;
+        let idx; do { idx = shuffle(o.steps.map((_, k) => k)); } while (n > 1 && idx.every((k, i) => k === i));
         view(`${topbar(`🔢 Urutkan · ${r + 1}/${list.length}`)}
           <div class="lsay" style="cursor:default"><span>${esc(o.icon || "🔢")}</span><b>${esc(o.title)}</b></div>
-          <p class="lhint">Ketuk langkah dari yang <b>pertama</b> sampai yang <b>terakhir</b>.</p>
-          <div class="oslots">${o.steps.map((_, k) => `<div class="oslot" id="os${k}"><b>${k + 1}</b><span></span></div>`).join("")}</div>
-          <div class="ocards">${idx.map(k => `<button class="ocard press" data-o="${k}">${vis({ pic: o.steps[k].pic })}<span>${esc(o.steps[k].t)}</span></button>`).join("")}</div>`, "wide");
+          <p class="lhint">Seret kartu ke <b>atas</b> atau <b>bawah</b> sampai urutannya benar, lalu tekan <b>Cek</b>.</p>
+          <div class="orows"><div class="onums">${o.steps.map((_, k) => `<b>${k + 1}</b>`).join("")}</div>
+            <div class="olist">${idx.map(k => `<div class="orow" data-o="${k}"><span class="ograb">☰</span>${vis({ pic: o.steps[k].pic })}<span class="ot">${esc(o.steps[k].t)}</span></div>`).join("")}</div></div>
+          <button class="btn big press" id="ocheck">✅ Cek urutan</button>`, "wide");
         on("#back", () => topic(t));
         speak([{ text: o.title, lang: "id" }]);
-        on("[data-o]", e => {
-          const b = e.currentTarget, k = +b.dataset.o;
-          if (b.classList.contains("done")) return;
-          if (k === next) {
-            b.classList.add("done"); beep(true); speak([{ text: o.steps[k].t, lang: "id" }]);
-            const slot = document.getElementById("os" + k);
-            slot.classList.add("ok"); slot.querySelector("span").innerHTML = `${vis({ pic: o.steps[k].pic })} ${esc(o.steps[k].t)}`;
-            next++;
-            if (next === o.steps.length) setTimeout(() => { if (++r < list.length) play(); else doneScreen(t, "order", "🔢", "Urutannya benar semua!", mistakes ? `Salah ${mistakes} kali — tidak apa-apa!` : "Tanpa salah! Kamu paham algoritma 🌟"); }, 1300);
-          } else { mistakes++; beep(false); shake(b); }
+        const box = document.querySelector(".olist");
+        const rows = () => [...box.children];
+        const clearMarks = () => rows().forEach(x => x.classList.remove("ok", "bad", "shake"));
+        // seret dengan jari/mouse (pointer events) — baris lain pindah otomatis
+        box.querySelectorAll(".orow").forEach(el => {
+          el.addEventListener("pointerdown", e => {
+            if (box.classList.contains("solved")) return;
+            e.preventDefault(); clearMarks();
+            const grab = e.clientY - el.getBoundingClientRect().top;
+            el.classList.add("drag");
+            // posisi dihitung dari tata letak (offsetTop), bukan dari posisi animasi, supaya seret cepat tetap tepat
+            const move = ev => {
+              const y = ev.clientY - box.getBoundingClientRect().top, others = rows().filter(x => x !== el);
+              const after = others.find(x => y < x.offsetTop + x.offsetHeight / 2);
+              if ((after || null) !== el.nextElementSibling) {
+                const before = new Map(others.map(x => [x, x.offsetTop]));
+                box.insertBefore(el, after || null);
+                others.forEach(x => { const d = before.get(x) - x.offsetTop; if (d) { x.style.transition = "none"; x.style.transform = `translateY(${d}px)`; requestAnimationFrame(() => requestAnimationFrame(() => { x.style.transition = ""; x.style.transform = ""; })); } });
+              }
+              el.style.transform = `translateY(${y - grab - el.offsetTop}px)`;
+            };
+            const up = () => {
+              el.classList.remove("drag"); el.style.transform = "";
+              window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up);
+              speak([{ text: o.steps[+el.dataset.o].t, lang: "id" }]);
+            };
+            // dipasang di window: kartu yang dipindah di DOM kehilangan pointer capture, jadi jangan bergantung padanya
+            window.addEventListener("pointermove", move); window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up);
+          });
+        });
+        on("#ocheck", () => {
+          if (box.classList.contains("solved")) return;
+          let good = 0;
+          rows().forEach((x, i) => { const ok = +x.dataset.o === i; x.classList.add(ok ? "ok" : "bad"); if (ok) good++; else shake(x); });
+          if (good === n) {
+            box.classList.add("solved"); beep(true); confetti && confetti();
+            speak([{ text: "Hebat! " + o.steps.map(s => s.t).join(", "), lang: "id" }]);
+            setTimeout(() => { if (++r < list.length) play(); else doneScreen(t, "order", "🔢", "Urutannya benar semua!", mistakes ? `Perlu ${mistakes} kali coba lagi — tidak apa-apa!` : "Langsung benar! Kamu paham algoritma 🌟"); }, 2200);
+          } else {
+            mistakes++; beep(false);
+            speak([{ text: `${good} langkah sudah benar. Geser yang merah, ya.`, lang: "id" }]);
+          }
         });
       };
       if (!list.length) return topic(t);

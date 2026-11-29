@@ -345,12 +345,16 @@ h2.sub small{font-size:13px;color:var(--muted);font-weight:600}
 .vis.sizebox.sz-big .emo{font-size:1em}
 .vis.sizebox.sz-small .emo{font-size:.38em}
 /* 🔢 urutkan langkah */
-.oslots{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
-.oslot{display:flex;align-items:center;gap:12px;min-height:58px;border:3px dashed var(--line);border-radius:18px;padding:6px 12px;background:var(--card)}
-.oslot b{width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;font-size:20px}
-.oslot span{font-size:22px;font-weight:700} .oslot .vis{font-size:34px}
-.oslot.ok{border:3px solid var(--ok);background:var(--ok-bg)} .oslot.ok b{background:var(--ok);color:#fff}
-.ocards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ocard{background:var(--card);border:4px solid var(--line);border-radius:20px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:20px;font-weight:700;text-align:center}
-.ocard .vis{font-size:56px}
-.ocard.done{opacity:.25;pointer-events:none}
+/* urutkan langkah: baris kartu yang diseret */
+.orows{display:flex;gap:10px;margin-bottom:16px}
+.onums{display:flex;flex-direction:column;gap:10px}
+.onums b{height:72px;width:44px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:22px}
+.olist{position:relative;flex:1;display:flex;flex-direction:column;gap:10px;touch-action:none;user-select:none;-webkit-user-select:none}
+.orow{height:72px;box-sizing:border-box;display:flex;align-items:center;gap:12px;background:var(--card);border:4px solid var(--line);border-radius:18px;padding:0 14px;cursor:grab;transition:transform .18s ease,border-color .2s,background .2s;touch-action:none}
+.orow .vis{font-size:40px}
+.orow .ot{font-size:22px;font-weight:700;flex:1}
+.ograb{font-size:22px;opacity:.4}
+.orow.drag{transition:none;z-index:5;position:relative;cursor:grabbing;box-shadow:0 10px 24px rgba(0,0,0,.18);border-color:var(--c3)}
+.orow.ok{border-color:var(--ok);background:var(--ok-bg)}
+.orow.bad{border-color:var(--bad,#e5484d)}
+
