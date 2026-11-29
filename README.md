@@ -70,6 +70,10 @@ Topik Bahasa Bali (`data/kelas1/belajar_bahasa_bali.json`, dibuat `tools/gen_bel
 
 Topik Pendidikan Pancasila (`data/kelas1/belajar_pancasila.json`, dibuat `tools/gen_belajar_pancasila_k1.py`, diringkas dari LKS): 11 topik Bab 1 (berkenalan, anggota tubuh, keragaman, suku, permainan tradisional, aturan bermain, tata tertib) dan Bab 2 (aturan, pagi–malam, alat kebersihan, merawat lingkungan).
 
+Matematika, Bahasa Indonesia, Agama Hindu, dan PJOK kelas 1 juga punya Belajar Dulu (`data/kelas1/belajar_<mapel>.json`, dibuat `tools/gen_belajar_k1_lain.py`).
+
+Ikon mapel bergambar (pulau Bali, candi bentar, Garuda) ada di `js/ikon.js`; pakai `"iconArt": "bali" | "pura" | "garuda"` di file mapel.
+
 Topik Informatika (`data/kelas1/belajar_tik.json`, `"lang": "id"`): Pola · Algoritma (permainan 🔢 urutkan langkah: seret kartu naik/turun lalu tekan Cek, isi di `"orders"`) · Data sederhana.
 Langkah tiap topik bisa diatur dengan `"steps"` (cards, match, listen, order, quiz).
 Isi materi ada di `data/kelas1/belajar_bahasa_inggris.json` (ubah langsung, tidak perlu menjalankan skrip). Kode: `js/belajar.js`.
@@ -139,7 +143,7 @@ Jika sudah diajarkan: buka `tools/build_bank.py`, hapus baris `(3, "bahasa_bali"
 
 Soal Bahasa Inggris dibuat oleh `tools/gen_inggris_k1.py` dan `tools/gen_inggris_k3.py` (dari buku *My Next Words* Grade 1 & 3), soal IPAS kelas 3 oleh `tools/gen_ipas_k3.py`, dan soal tambahan sesuai Rincian TP Semester 1 sekolah oleh `tools/gen_tp.py` (termasuk soal Matematika kelas 1 yang ditempel langsung ke `data/kelas1/matematika.json`). Soal aksara Bali dibuat oleh `tools/gen_aksara.py` (daftar kata ada di dalamnya). Setelah mengubahnya, jalankan:
 ```bash
-python3 tools/gen_aksara.py && python3 tools/gen_inggris_k1.py && python3 tools/gen_inggris_k3.py && python3 tools/gen_ipas_k3.py && python3 tools/gen_tp.py && python3 tools/gen_belajar_bali_k1.py && python3 tools/gen_belajar_pancasila_k1.py && python3 tools/build_bank.py
+python3 tools/gen_aksara.py && python3 tools/gen_inggris_k1.py && python3 tools/gen_inggris_k3.py && python3 tools/gen_ipas_k3.py && python3 tools/gen_tp.py && python3 tools/gen_belajar_bali_k1.py && python3 tools/gen_belajar_pancasila_k1.py && python3 tools/gen_belajar_k1_lain.py && python3 tools/build_bank.py
 ```
 
 ## Menjalankan di laptop

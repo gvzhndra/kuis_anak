@@ -1265,6 +1265,670 @@
     "bunga",
     "buah"
    ]
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "sampi",
+    "kambing",
+    "meong",
+    "celeng"
+   ],
+   "answer": 0,
+   "explain": "Ené sampi. Ia memanak, amahanne padang.",
+   "img": "🐄",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "kambing",
+    "kedis",
+    "siap",
+    "bojog"
+   ],
+   "answer": 0,
+   "explain": "Ené kambing. Ia memanak, amahanne don-donan.",
+   "img": "🐐",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "kedis",
+    "cicing",
+    "bikul",
+    "bebek"
+   ],
+   "answer": 0,
+   "explain": "Ené kedis. Ia mataluh, amahanne biu / padi.",
+   "img": "🐦",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "cicing",
+    "meong",
+    "celeng",
+    "sampi"
+   ],
+   "answer": 0,
+   "explain": "Ené cicing. Ia memanak, amahanne tulang.",
+   "img": "🐕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "meong",
+    "siap",
+    "bojog",
+    "kambing"
+   ],
+   "answer": 0,
+   "explain": "Ené meong. Ia memanak, amahanne be (ikan).",
+   "img": "🐈",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "siap",
+    "bikul",
+    "bebek",
+    "kedis"
+   ],
+   "answer": 0,
+   "explain": "Ené siap. Ia mataluh, amahanne jagung.",
+   "img": "🐓",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "bikul",
+    "celeng",
+    "sampi",
+    "cicing"
+   ],
+   "answer": 0,
+   "explain": "Ené bikul. Ia memanak, amahanne padi.",
+   "img": "🐀",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "celeng",
+    "bojog",
+    "kambing",
+    "meong"
+   ],
+   "answer": 0,
+   "explain": "Ené celeng. Ia memanak, amahanne sentrat / dagdag.",
+   "img": "🐖",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "bojog",
+    "bebek",
+    "kedis",
+    "siap"
+   ],
+   "answer": 0,
+   "explain": "Ené bojog. Ia memanak, amahanne woh-wohan.",
+   "img": "🐒",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Adan buron ane di gambar …",
+   "choices": [
+    "bebek",
+    "sampi",
+    "cicing",
+    "bikul"
+   ],
+   "answer": 0,
+   "explain": "Ené bebek. Ia mataluh, amahanne dagdag / bangsu.",
+   "img": "🦆",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Amah-amahan siape …",
+   "choices": [
+    "jagung",
+    "don-donan",
+    "padang",
+    "oot"
+   ],
+   "answer": 0,
+   "explain": "Siap ngamah jagung.",
+   "img": "🐓",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Amah-amahan sampine …",
+   "choices": [
+    "padang",
+    "jagung",
+    "sentrat",
+    "tulang"
+   ],
+   "answer": 0,
+   "explain": "Sampi ngamah padang (rumput).",
+   "img": "🐄",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Amah-amahan kuluke (cicinge) …",
+   "choices": [
+    "tulang",
+    "dagdag",
+    "jagung",
+    "sentrat"
+   ],
+   "answer": 0,
+   "explain": "Kuluk ngamah tulang.",
+   "img": "🐕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Amah-amahan mionge …",
+   "choices": [
+    "be",
+    "biu",
+    "tulang",
+    "oot"
+   ],
+   "answer": 0,
+   "explain": "Meong ngamah be (ikan).",
+   "img": "🐈",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buron ane bisa manakan (melahirkan) …",
+   "choices": [
+    "sampi",
+    "kedis",
+    "siap",
+    "bebek"
+   ],
+   "answer": 0,
+   "explain": "Sampi memanak."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Soroh buron ane bisa mataluh (bertelur) …",
+   "choices": [
+    "siap",
+    "cicing",
+    "jaran",
+    "kambing"
+   ],
+   "answer": 0,
+   "explain": "Siap mataluh."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Tongos celeng manakan madan …",
+   "choices": [
+    "kandang",
+    "sebun",
+    "glogor",
+    "bada"
+   ],
+   "answer": 0,
+   "explain": "Celeng di kandang."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Tongos kedis mataluh madan …",
+   "choices": [
+    "sebun",
+    "glogor",
+    "kandang",
+    "bada"
+   ],
+   "answer": 0,
+   "explain": "Sebun = sarang burung."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Celeng ane bisa manakan madan …",
+   "choices": [
+    "bangkung",
+    "kucit",
+    "kuluk",
+    "kaung"
+   ],
+   "answer": 0,
+   "explain": "Bangkung = babi betina yang beranak. Kucit = anak babi."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Siap ane bisa mataluh madan …",
+   "choices": [
+    "pangina",
+    "manuk",
+    "pitik",
+    "memeri"
+   ],
+   "answer": 0,
+   "explain": "Pangina = ayam betina yang bertelur."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Siap ane muani madan …",
+   "choices": [
+    "manuk",
+    "pitik",
+    "pangina",
+    "memeri"
+   ],
+   "answer": 0,
+   "explain": "Manuk = ayam jantan. Pitik = anak ayam."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Panak sampi madan …",
+   "choices": [
+    "godel",
+    "kucit",
+    "pitik",
+    "kuluk"
+   ],
+   "answer": 0,
+   "explain": "Godel = anak sapi.",
+   "img": "🐄",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buron ane ngamah biu …",
+   "choices": [
+    "bojog",
+    "meong",
+    "jaran",
+    "siap"
+   ],
+   "answer": 0,
+   "explain": "Bojog demen biu.",
+   "img": "🐒",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buron ane mabatis papat beten ene …",
+   "choices": [
+    "celeng",
+    "siap",
+    "kedis",
+    "bebek"
+   ],
+   "answer": 0,
+   "explain": "Celeng batisne papat."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Meonge manakan, yening bebeke …",
+   "choices": [
+    "mataluh",
+    "memanak",
+    "ngamah",
+    "makeber"
+   ],
+   "answer": 0,
+   "explain": "Bebek bertelur = mataluh.",
+   "img": "🦆",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Buron ane demen ngamah padi …",
+   "choices": [
+    "kedis",
+    "sampi",
+    "meong",
+    "cicing"
+   ],
+   "answer": 0,
+   "explain": "Kedis ngamah padi.",
+   "img": "🐦",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Tongos siape mataluh madan …",
+   "choices": [
+    "bada",
+    "sebun",
+    "glogor",
+    "kandang"
+   ],
+   "answer": 0,
+   "explain": "Bada = tempat ayam bertelur."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Don biu ane tuh (kering) madan …",
+   "choices": [
+    "kraras",
+    "kakap",
+    "plosor",
+    "ron"
+   ],
+   "answer": 0,
+   "explain": "Kraras = daun pisang kering."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Don biu ane muda madan …",
+   "choices": [
+    "plosor",
+    "ambu",
+    "kraras",
+    "kakap"
+   ],
+   "answer": 0,
+   "explain": "Plosor = daun pisang muda."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Don nyuh ane muda kaadanin …",
+   "choices": [
+    "busung",
+    "ambu",
+    "slepan",
+    "jaka"
+   ],
+   "answer": 0,
+   "explain": "Busung = janur (daun kelapa muda).",
+   "img": "🥥",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Ambu tuah don jaka (enau) ane …",
+   "choices": [
+    "muda",
+    "wayah",
+    "tuh",
+    "gadang"
+   ],
+   "answer": 0,
+   "explain": "Ambu = daun enau muda."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Slepan, danyuh, busung soroh entikan punyan …",
+   "choices": [
+    "nyuh",
+    "jaka",
+    "biu",
+    "nangka"
+   ],
+   "answer": 0,
+   "explain": "Semua bagian pohon kelapa (nyuh).",
+   "img": "🌴",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Apang entik-entikanne subur patut …",
+   "choices": [
+    "siam (disiram)",
+    "tunjel",
+    "abut",
+    "tugel"
+   ],
+   "answer": 0,
+   "explain": "Tanaman disiram supaya subur.",
+   "img": "💧🌱",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Beten ene soroh woh-wohan (buah-buahan) …",
+   "choices": [
+    "buluan",
+    "timun",
+    "bayem",
+    "kangkung"
+   ],
+   "answer": 0,
+   "explain": "Buluan = rambutan."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Sela lan kladi ngranjing soroh pala …",
+   "choices": [
+    "bungkah",
+    "gantung",
+    "wija",
+    "rambat"
+   ],
+   "answer": 0,
+   "explain": "Umbi-umbian = pala bungkah.",
+   "img": "🍠",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Jagung soroh entikan pala …",
+   "choices": [
+    "wija",
+    "bungkah",
+    "rambat",
+    "gantung"
+   ],
+   "answer": 0,
+   "explain": "Biji-bijian = pala wija.",
+   "img": "🌽",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buah poh (mangga) soroh entikan pala …",
+   "choices": [
+    "gantung",
+    "bungkah",
+    "wija",
+    "rambat"
+   ],
+   "answer": 0,
+   "explain": "Buah yang menggantung = pala gantung.",
+   "img": "🥭",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Beten ene soroh entikan pala gantung, sejabaning (kecuali) …",
+   "choices": [
+    "padi",
+    "sukun",
+    "nyuh",
+    "buluan"
+   ],
+   "answer": 0,
+   "explain": "Padi termasuk pala wija."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Beten ene soroh entikan pala wija …",
+   "choices": [
+    "jagung",
+    "keladi",
+    "duren",
+    "ceroring"
+   ],
+   "answer": 0,
+   "explain": "Jagung = biji-bijian."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Beten ene sarwa biji-bijian …",
+   "choices": [
+    "kacang",
+    "juuk",
+    "anggur",
+    "kepundung"
+   ],
+   "answer": 0,
+   "explain": "Kacang = biji-bijian.",
+   "img": "🥜",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Pala gantung soroh taneman sane …",
+   "choices": [
+    "magantung",
+    "mabunga",
+    "maumbi",
+    "marambat"
+   ],
+   "answer": 0,
+   "explain": "Buahnya menggantung."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Buah gedang (pepaya) soroh entikan pala …",
+   "choices": [
+    "gantung",
+    "bungkah",
+    "wija",
+    "rambat"
+   ],
+   "answer": 0,
+   "explain": "Pepaya menggantung."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Akuda liune soroh entik-entikan (pala)?",
+   "choices": [
+    "4 (bungkah, gantung, wija, rambat)",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Pala bungkah, pala gantung, pala wija, pala rambat."
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "type": "input",
+   "q": "Panak sampi madan …",
+   "answer": "godel",
+   "accept": [],
+   "explain": "Godel = anak sapi."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Siap ane muani madan …",
+   "answer": "manuk",
+   "accept": [],
+   "explain": "Manuk = ayam jantan."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Don nyuh ane muda madan …",
+   "answer": "busung",
+   "accept": [
+    "janur"
+   ],
+   "explain": "Busung."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "input",
+   "q": "Umbi-umbian soroh entikan pala …",
+   "answer": "bungkah",
+   "accept": [],
+   "explain": "Pala bungkah."
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Tulis soroh entikan pala gantung!",
+   "answer": "Nyuh, poh, buluan, gedang, sukun, nangka, duren.",
+   "keywords": [
+    "nyuh",
+    "poh",
+    "buluan",
+    "gedang",
+    "sukun",
+    "nangka",
+    "duren",
+    "biu"
+   ]
   }
  ],
  "tik": [

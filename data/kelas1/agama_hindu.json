@@ -1,6 +1,8 @@
 {
  "subject": "Agama Hindu",
  "icon": "🙏",
+ "lessons": "belajar_agama_hindu",
+ "iconArt": "pura",
  "source": "Buku Siswa Pendidikan Agama Hindu dan Budi Pekerti untuk SD Kelas I (Kemendikdasmen) · Bab 1–2",
  "chapters": [
   "Bab 1 Cerita Ramayana",

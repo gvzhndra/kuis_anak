@@ -450,7 +450,7 @@
       if (d.error) return `<div class="tile" style="background:#C9CDD8"><div class="ic">⚠️</div><div class="t">${esc(d.key)}</div><div class="s">Data belum ada</div></div>`;
       const sum = subjectSummary(u, d);
       return `<button class="tile press" data-s="${esc(d.key)}" style="background:${TILE_COLORS[i % TILE_COLORS.length]}">
-        <div class="ic">${esc(d.icon)}</div><div class="t">${esc(d.subject)}</div>
+        <div class="ic">${subjIcon(d)}</div><div class="t">${esc(d.subject)}</div>
         <div class="s">${sum ? esc(sum) : "Belum dicoba"}</div></button>`;
     }).join("");
     on("[data-s]", e => {
@@ -473,7 +473,7 @@
         <span>${l.length} bab · lulus ${passed}/${l.length}${boss ? ` · 🐉 ${boss.best}` : ""}</span>
         <small>${esc(l.map(ch => chName(d, ch).replace(/^(Bab|Unit|Chapter) [\d–-]+ ?/, "")).join(" · "))}</small></div></button>`;
     };
-    view(`${topbar(`${esc(d.icon)} ${esc(d.subject)}`)}
+    view(`${topbar(`${subjIcon(d)} ${esc(d.subject)}`)}
       <h1 class="title">Pilih semester</h1>
       ${learnBtn(d)}
       <div class="sems">${card(1)}${card(2)}</div>
@@ -495,7 +495,7 @@
     }).join("");
     const passed = chList(d).filter(ch => chapterPassed(u, d, ch)).length, total = chList(d).length;
     const open = bossUnlocked(u, d), boss = bossProg(u, d);
-    view(`${topbar(`${esc(d.icon)} ${esc(d.subject)} · Smt ${S.sem || 1}`)}
+    view(`${topbar(`${subjIcon(d)} ${esc(d.subject)} · Smt ${S.sem || 1}`)}
       <h1 class="title">Pilih bab</h1>
       ${learnBtn(d)}
       <div class="chaps">${cards}</div>
@@ -523,7 +523,7 @@
         ${p ? `<div class="best">🏆 ${p.best}</div>` : ""}</button>`;
     }).join("");
     const chap = S.ch ? `<p class="note" style="margin:-8px 0 12px;font-size:17px"><b>${S.ch === "all" ? "🎲" : "Bab " + S.ch}</b> · ${esc(chName(d, S.ch))}</p>` : "";
-    view(`${topbar(`${esc(d.icon)} ${esc(d.subject)}`)}
+    view(`${topbar(`${subjIcon(d)} ${esc(d.subject)}`)}
       <h1 class="title">Pilih level</h1>${chap}
       <div class="levels">${cards}</div>
       ${S.ch ? "" : `<div class="chapters"><b>Materi:</b> ${esc((d.chapters || []).join(" · "))}${d.source ? `<br><b>Sumber:</b> ${esc(d.source)}` : ""}</div>`}`);
@@ -647,7 +647,7 @@
     const u = S.user, d = S.subject, mins = (CFG.bossMinutes || {})[u.grade] || 0;
     const qs = buildBoss(d);
     const cnt = s => qs.filter(q => q.section === s).length;
-    view(`${topbar(`${esc(d.icon)} ${esc(d.subject)}`)}
+    view(`${topbar(`${subjIcon(d)} ${esc(d.subject)}`)}
       <div class="result bossintro">
         <div style="font-size:84px">🐉</div>
         <div class="big">Bos Final!</div>
@@ -682,6 +682,8 @@
   function stopTimer() { if (S.timer) clearInterval(S.timer); S.timer = null; }
   const fmtTime = s => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, "0")}`;
 
+  // ikon mapel: ilustrasi SVG (js/ikon.js) bila file mapel punya "iconArt", selain itu emoji "icon"
+  const subjIcon = d => (d && d.iconArt && window.SUBJ_ART && window.SUBJ_ART[d.iconArt]) || esc(d && d.icon || "");
   function imgBlock(q) {
     if (q.body && window.BODY_SVG) return `<div class="qimg body">${window.BODY_SVG(q.body)}</div>`; // gambar tubuh + panah (js/tubuh.js)
     if (!q.img) return "";
@@ -706,7 +708,7 @@
       opts = `<div class="opts3 ${q.choiceAksara ? "aksara" : ""}">${q.choices.map((c, i) => `<button class="opt3" data-i="${i}"><span class="l">${LETTERS[i]}</span><span>${esc(c)}</span></button>`).join("")}</div>`;
     }
     const tagType = q.type === "input" ? "✏️ Isian" : q.type === "uraian" ? "📝 Uraian" : "";
-    const pill = z.boss ? `🐉 Bagian ${q.section} · ${z.i + 1}/${z.qs.length}` : `${esc(S.subject.icon)} Soal ${z.i + 1} dari ${z.qs.length} <small>${q.level ? "⭐".repeat(q.level) : ""}</small>`;
+    const pill = z.boss ? `🐉 Bagian ${q.section} · ${z.i + 1}/${z.qs.length}` : `${subjIcon(S.subject)} Soal ${z.i + 1} dari ${z.qs.length} <small>${q.level ? "⭐".repeat(q.level) : ""}</small>`;
     view(`
       <div class="top"><button class="iconbtn" id="quit" aria-label="Keluar">✕</button>
         <div class="pill">${pill}</div>

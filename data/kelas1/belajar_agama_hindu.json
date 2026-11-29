@@ -1,0 +1,715 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Agama Hindu kelas 1, diringkas dari ulangan dan LKPD sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "ramayana",
+   "icon": "🏹",
+   "color": "var(--c1)",
+   "title": "Cerita Ramayana",
+   "sub": "Walmiki, Sapta Kanda, Ayodya",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Kitab Ramayana",
+     "rows": [
+      {
+       "pic": "📜",
+       "a": "bahasa Sanskerta",
+       "b": "bahasa kitab Ramayana"
+      },
+      {
+       "pic": "✍️",
+       "a": "Maharsi Walmiki",
+       "b": "penulis Ramayana"
+      },
+      {
+       "pic": "🚶",
+       "a": "Rama + Ayana",
+       "b": "perjalanan Sang Rama"
+      },
+      {
+       "pic": "7️⃣",
+       "a": "Sapta Kanda",
+       "b": "tujuh bagian kitab Ramayana"
+      }
+     ],
+     "say": [
+      {
+       "text": "Kitab Ramayana. bahasa Sanskerta, bahasa kitab Ramayana. Maharsi Walmiki, penulis Ramayana. Rama + Ayana, perjalanan Sang Rama. Sapta Kanda, tujuh bagian kitab Ramayana",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tempat",
+     "rows": [
+      {
+       "pic": "🏰",
+       "a": "Ayodya",
+       "b": "kerajaan Sang Rama"
+      },
+      {
+       "pic": "🏯",
+       "a": "Alengka",
+       "b": "kerajaan Rahwana"
+      },
+      {
+       "pic": "🌉",
+       "a": "Situbanda",
+       "b": "jembatan buatan Rama dan pasukan kera"
+      },
+      {
+       "pic": "🌳",
+       "a": "hutan",
+       "b": "Rama dan Laksmana di hutan 14 tahun"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tempat. Ayodya, kerajaan Sang Rama. Alengka, kerajaan Rahwana. Situbanda, jembatan buatan Rama dan pasukan kera. hutan, Rama dan Laksmana di hutan 14 tahun",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "Rama",
+     "id": "putra mahkota Ayodya, berkulit biru, baik hati",
+     "pic": "🏹"
+    },
+    {
+     "en": "Sita",
+     "id": "istri Rama yang setia dan sabar",
+     "pic": "👸"
+    },
+    {
+     "en": "Laksmana",
+     "id": "adik Rama yang menemani ke hutan",
+     "pic": "🤴"
+    },
+    {
+     "en": "Hanoman",
+     "id": "kera putih yang setia membantu Rama",
+     "pic": "🐒"
+    },
+    {
+     "en": "Jatayu",
+     "id": "burung baik hati yang menolong Sita",
+     "pic": "🦅"
+    },
+    {
+     "en": "Rahwana",
+     "id": "raja Alengka yang jahat, berkepala sepuluh",
+     "pic": "👹"
+    },
+    {
+     "en": "Dewi Kosalya",
+     "id": "ibu Sang Rama",
+     "pic": "👩‍👦"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Kitab Ramayana ditulis oleh …",
+     "choices": [
+      "Maharsi Walmiki",
+      "Maharsi Vyasa",
+      "Hanoman",
+      "Dewi Sita"
+     ],
+     "answer": 0,
+     "explain": "Walmiki."
+    },
+    {
+     "q": "Tujuh bagian kitab Ramayana disebut …",
+     "choices": [
+      "Sapta Kanda",
+      "Sapta Wara",
+      "Sapta Rsi",
+      "Tri Murti"
+     ],
+     "answer": 0,
+     "explain": "Sapta Kanda."
+    },
+    {
+     "q": "Jembatan yang dibangun Rama dan pasukan kera adalah …",
+     "choices": [
+      "Situbanda",
+      "Suramadu",
+      "Ampera",
+      "Alengka"
+     ],
+     "answer": 0,
+     "explain": "Situbanda."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "dharma",
+   "icon": "😇",
+   "color": "var(--c2)",
+   "title": "Dharma & Adharma",
+   "sub": "sifat baik dan tidak baik",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Dharma = kebaikan",
+     "rows": [
+      {
+       "pic": "😊",
+       "a": "Rama, Sita, Laksmana",
+       "b": "sifat baik"
+      },
+      {
+       "pic": "🐒",
+       "a": "Hanoman, Jatayu",
+       "b": "setia dan penolong"
+      },
+      {
+       "pic": "🤝",
+       "a": "jujur dan baik hati",
+       "b": "sikap Dharma yang patut ditiru"
+      }
+     ],
+     "say": [
+      {
+       "text": "Dharma = kebaikan. Rama, Sita, Laksmana, sifat baik. Hanoman, Jatayu, setia dan penolong. jujur dan baik hati, sikap Dharma yang patut ditiru",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Adharma = kejahatan",
+     "rows": [
+      {
+       "pic": "👹",
+       "a": "Rahwana",
+       "b": "jahat, menculik Sita"
+      },
+      {
+       "pic": "😴",
+       "a": "Kumbhakarna",
+       "b": "raksasa adik Rahwana"
+      },
+      {
+       "pic": "💥",
+       "a": "adharma",
+       "b": "membawa kehancuran"
+      }
+     ],
+     "tip": "Dharma membawa kebaikan, adharma membawa kehancuran.",
+     "say": [
+      {
+       "text": "Adharma = kejahatan. Rahwana, jahat, menculik Sita. Kumbhakarna, raksasa adik Rahwana. adharma, membawa kehancuran",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Contoh sikap Dharma adalah …",
+     "choices": [
+      "jujur dan baik hati",
+      "sombong dan jahat",
+      "rakus dan pemalas",
+      "suka berbohong"
+     ],
+     "answer": 0,
+     "explain": "Dharma = baik."
+    },
+    {
+     "q": "Tokoh berperilaku Adharma adalah …",
+     "choices": [
+      "Rahwana",
+      "Rama",
+      "Jatayu",
+      "Hanoman"
+     ],
+     "answer": 0,
+     "explain": "Rahwana jahat."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "trimurti",
+   "icon": "🕉️",
+   "color": "var(--c3)",
+   "title": "Tri Murti",
+   "sub": "Brahma, Wisnu, Siwa",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Tri Murti = tiga perwujudan Sang Hyang Widhi",
+     "rows": [
+      {
+       "pic": "🌱",
+       "a": "Dewa Brahma",
+       "b": "pencipta"
+      },
+      {
+       "pic": "🛡️",
+       "a": "Dewa Wisnu",
+       "b": "pemelihara"
+      },
+      {
+       "pic": "🔥",
+       "a": "Dewa Siwa",
+       "b": "pelebur"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tri Murti. Dewa Brahma, pencipta. Dewa Wisnu, pemelihara. Dewa Siwa, pelebur.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sang Hyang Widhi sebagai pencipta diwujudkan oleh …",
+     "choices": [
+      "Dewa Brahma",
+      "Dewa Wisnu",
+      "Dewa Siwa",
+      "Dewa Indra"
+     ],
+     "answer": 0,
+     "explain": "Brahma = pencipta."
+    },
+    {
+     "q": "Sang Hyang Widhi sebagai pemelihara diwujudkan oleh …",
+     "choices": [
+      "Dewa Wisnu",
+      "Dewa Brahma",
+      "Dewa Siwa",
+      "Dewa Indra"
+     ],
+     "answer": 0,
+     "explain": "Wisnu = pemelihara."
+    },
+    {
+     "q": "Sang Hyang Widhi sebagai pelebur diwujudkan oleh …",
+     "choices": [
+      "Dewa Siwa",
+      "Dewa Brahma",
+      "Dewa Wisnu",
+      "Dewa Indra"
+     ],
+     "answer": 0,
+     "explain": "Siwa = pelebur."
+    },
+    {
+     "q": "Tiga perwujudan Sang Hyang Widhi disebut …",
+     "choices": [
+      "Tri Murti",
+      "Tri Mala",
+      "Tri Kona",
+      "Tri Kaya"
+     ],
+     "answer": 0,
+     "explain": "Tri Murti."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 4
+  },
+  {
+   "id": "ciptaan",
+   "icon": "🌏",
+   "color": "var(--c6)",
+   "title": "Ciptaan Sang Hyang Widhi",
+   "sub": "makhluk hidup & benda mati",
+   "cards": [
+    {
+     "en": "manusia",
+     "id": "makhluk hidup, punya akal budhi",
+     "pic": "🧒"
+    },
+    {
+     "en": "hewan",
+     "id": "makhluk hidup",
+     "pic": "🐄"
+    },
+    {
+     "en": "tumbuhan",
+     "id": "makhluk hidup",
+     "pic": "🌳"
+    },
+    {
+     "en": "benda mati",
+     "id": "batu, gunung, bulan, matahari, awan",
+     "pic": "🪨"
+    },
+    {
+     "type": "rule",
+     "title": "Ciptaan dan buatan",
+     "rows": [
+      {
+       "pic": "🌏",
+       "a": "ciptaan Sang Hyang Widhi",
+       "b": "alam semesta dan isinya"
+      },
+      {
+       "pic": "🏔️",
+       "a": "benda mati ciptaan",
+       "b": "gunung, batu, pasir, bulan"
+      },
+      {
+       "pic": "🪑",
+       "a": "karya manusia",
+       "b": "meja, lemari, sepeda, rumah"
+      }
+     ],
+     "say": [
+      {
+       "text": "Ciptaan dan buatan. ciptaan Sang Hyang Widhi, alam semesta dan isinya. benda mati ciptaan, gunung, batu, pasir, bulan. karya manusia, meja, lemari, sepeda, rumah",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tempat hidup hewan",
+     "rows": [
+      {
+       "pic": "🐟",
+       "a": "di air",
+       "b": "ikan, buaya, udang"
+      },
+      {
+       "pic": "🐄",
+       "a": "di darat",
+       "b": "sapi, kambing, kerbau"
+      },
+      {
+       "pic": "🦋",
+       "a": "di udara",
+       "b": "burung, kupu-kupu, capung"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tempat hidup hewan. di air, ikan, buaya, udang. di darat, sapi, kambing, kerbau. di udara, burung, kupu-kupu, capung",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Makhluk hidup paling sempurna karena memiliki akal budhi adalah …",
+     "choices": [
+      "manusia",
+      "hewan",
+      "tumbuhan",
+      "batu"
+     ],
+     "answer": 0,
+     "explain": "Manusia."
+    },
+    {
+     "q": "Benda mati karya manusia adalah …",
+     "choices": [
+      "lemari",
+      "matahari",
+      "bulan",
+      "gunung"
+     ],
+     "answer": 0,
+     "explain": "Lemari dibuat manusia."
+    },
+    {
+     "q": "Ciptaan Sang Hyang Widhi yang hidup di air …",
+     "choices": [
+      "ikan, buaya, udang",
+      "sapi, kambing, kerbau",
+      "burung, kupu-kupu",
+      "ayam, bebek"
+     ],
+     "answer": 0,
+     "explain": "Hidup di air."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "sayang",
+   "icon": "💚",
+   "color": "var(--c3)",
+   "title": "Menyayangi Ciptaan-Nya",
+   "sub": "tumbuhan, hewan, sesama",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Menyayangi",
+     "rows": [
+      {
+       "pic": "💧🌱",
+       "a": "tumbuhan",
+       "b": "menyiram tanaman"
+      },
+      {
+       "pic": "🍚🐈",
+       "a": "hewan",
+       "b": "memberi makan hewan"
+      },
+      {
+       "pic": "🤝",
+       "a": "sesama manusia",
+       "b": "rukun, saling menghormati"
+      },
+      {
+       "pic": "🧹",
+       "a": "lingkungan",
+       "b": "menjaga kebersihan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Menyayangi. tumbuhan, menyiram tanaman. hewan, memberi makan hewan. sesama manusia, rukun, saling menghormati. lingkungan, menjaga kebersihan",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tidak menyayangi",
+     "rows": [
+      {
+       "pic": "🦶🌱",
+       "a": "menginjak tanaman",
+       "b": "menginjak tanaman"
+      },
+      {
+       "pic": "🪓🌳",
+       "a": "merusak pohon",
+       "b": "merusak pohon"
+      },
+      {
+       "pic": "🗑️🏞️",
+       "a": "buang sampah ke sungai",
+       "b": "buang sampah ke sungai"
+      },
+      {
+       "pic": "👊",
+       "a": "berkelahi",
+       "b": "berkelahi"
+      },
+      {
+       "pic": "🌺✋",
+       "a": "memetik bunga sembarangan",
+       "b": "memetik bunga sembarangan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tidak menyayangi. menginjak tanaman. merusak pohon. buang sampah ke sungai. berkelahi. memetik bunga sembarangan",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Menyiram bunga adalah sikap menyayangi …",
+     "choices": [
+      "tumbuhan",
+      "hewan",
+      "manusia",
+      "batu"
+     ],
+     "answer": 0,
+     "explain": "Menyiram = tumbuhan."
+    },
+    {
+     "q": "Cara menyayangi hewan adalah …",
+     "choices": [
+      "memberi makan hewan",
+      "memukul hewan",
+      "menendang hewan",
+      "menangkap kupu-kupu"
+     ],
+     "answer": 0,
+     "explain": "Beri makan."
+    },
+    {
+     "q": "Yang TIDAK menyayangi ciptaan Sang Hyang Widhi adalah …",
+     "choices": [
+      "berkelahi",
+      "menyiram tanaman",
+      "memberi makan kucing",
+      "membersihkan lingkungan"
+     ],
+     "answer": 0,
+     "explain": "Berkelahi tidak baik."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "karma",
+   "icon": "🙏",
+   "color": "var(--c4)",
+   "title": "Subha & Asubha Karma",
+   "sub": "Tri Kaya Parisudha, Tri Mala",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Karma = perbuatan",
+     "rows": [
+      {
+       "pic": "😊",
+       "a": "Subha Karma",
+       "b": "perbuatan baik"
+      },
+      {
+       "pic": "😠",
+       "a": "Asubha Karma",
+       "b": "perbuatan tidak baik"
+      }
+     ],
+     "say": [
+      {
+       "text": "Karma = perbuatan. Subha Karma, perbuatan baik. Asubha Karma, perbuatan tidak baik",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tri Kaya Parisudha (harus disucikan)",
+     "rows": [
+      {
+       "pic": "💭",
+       "a": "Manacika",
+       "b": "pikiran yang baik, contoh: berdoa sungguh-sungguh"
+      },
+      {
+       "pic": "💬",
+       "a": "Wacika",
+       "b": "ucapan yang baik, contoh: Om Swastyastu, terima kasih"
+      },
+      {
+       "pic": "🤝",
+       "a": "Kayika",
+       "b": "perbuatan yang baik, contoh: menolong teman, belajar rajin"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tri Kaya Parisudha (harus disucikan). Manacika, pikiran yang baik, contoh: berdoa sungguh-sungguh. Wacika, ucapan yang baik, contoh: Om Swastyastu, terima kasih. Kayika, perbuatan yang baik, contoh: menolong teman, belajar rajin",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tri Mala (harus dihindari)",
+     "rows": [
+      {
+       "pic": "😤",
+       "a": "Moha",
+       "b": "pikiran kotor: iri hati, sombong"
+      },
+      {
+       "pic": "🗯️",
+       "a": "Mada",
+       "b": "perkataan kotor"
+      },
+      {
+       "pic": "👎",
+       "a": "Kasmala",
+       "b": "perbuatan kotor"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tri Mala (harus dihindari). Moha, pikiran kotor: iri hati, sombong. Mada, perkataan kotor. Kasmala, perbuatan kotor",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pikiran yang baik disebut … Parisudha.",
+     "choices": [
+      "Manacika",
+      "Wacika",
+      "Kayika",
+      "Moha"
+     ],
+     "answer": 0,
+     "explain": "Manacika."
+    },
+    {
+     "q": "Mengucapkan \"Om Swastyastu\" contoh … Parisudha.",
+     "choices": [
+      "Wacika",
+      "Manacika",
+      "Kayika",
+      "Mada"
+     ],
+     "answer": 0,
+     "explain": "Ucapan baik."
+    },
+    {
+     "q": "Menolong teman yang jatuh contoh … Parisudha.",
+     "choices": [
+      "Kayika",
+      "Manacika",
+      "Wacika",
+      "Kasmala"
+     ],
+     "answer": 0,
+     "explain": "Perbuatan baik."
+    },
+    {
+     "q": "Tiga perilaku kotor yang harus dihindari disebut …",
+     "choices": [
+      "Tri Mala",
+      "Tri Murti",
+      "Tri Kaya Parisudha",
+      "Tri Kona"
+     ],
+     "answer": 0,
+     "explain": "Tri Mala."
+    },
+    {
+     "q": "Iri hati dan sombong adalah contoh …",
+     "choices": [
+      "Moha",
+      "Mada",
+      "Kasmala",
+      "Wacika"
+     ],
+     "answer": 0,
+     "explain": "Moha."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  }
+ ]
+}

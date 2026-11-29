@@ -1,0 +1,704 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Matematika kelas 1, diringkas dari ulangan sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "angka",
+   "icon": "🔢",
+   "color": "var(--c1)",
+   "title": "Membilang 1–10",
+   "sub": "satu, dua, tiga … sepuluh",
+   "cards": [
+    {
+     "en": "satu",
+     "id": "angka 1",
+     "pic": "🍎"
+    },
+    {
+     "en": "dua",
+     "id": "angka 2",
+     "pic": "🐤🐤"
+    },
+    {
+     "en": "tiga",
+     "id": "angka 3",
+     "pic": "⭐⭐⭐"
+    },
+    {
+     "en": "empat",
+     "id": "angka 4",
+     "pic": "🍌🍌🍌🍌"
+    },
+    {
+     "en": "lima",
+     "id": "angka 5",
+     "pic": "🎈🎈🎈🎈🎈"
+    },
+    {
+     "en": "enam",
+     "id": "angka 6",
+     "pic": "🐟🐟🐟🐟🐟🐟"
+    },
+    {
+     "en": "tujuh",
+     "id": "angka 7",
+     "pic": "🍓🍓🍓🍓🍓🍓🍓"
+    },
+    {
+     "en": "delapan",
+     "id": "angka 8",
+     "pic": "🚗🚗🚗🚗🚗🚗🚗🚗"
+    },
+    {
+     "en": "sembilan",
+     "id": "angka 9",
+     "pic": "🌸🌸🌸🌸🌸🌸🌸🌸🌸"
+    },
+    {
+     "en": "sepuluh",
+     "id": "angka 10",
+     "pic": "🍪🍪🍪🍪🍪🍪🍪🍪🍪🍪"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Lambang bilangan enam adalah …",
+     "choices": [
+      "6",
+      "3",
+      "5",
+      "9"
+     ],
+     "answer": 0,
+     "explain": "Enam = 6."
+    },
+    {
+     "q": "Bilangan sebelum 8 adalah …",
+     "choices": [
+      "7",
+      "9",
+      "6",
+      "10"
+     ],
+     "answer": 0,
+     "explain": "… 7, 8 → sebelum 8 adalah 7."
+    },
+    {
+     "q": "Bilangan sesudah 4 adalah …",
+     "choices": [
+      "5",
+      "3",
+      "6",
+      "7"
+     ],
+     "answer": 0,
+     "explain": "4, 5 → sesudah 4 adalah 5."
+    },
+    {
+     "q": "Aku di angka 9, mundur 3 langkah ke kiri. Sekarang di angka …",
+     "choices": [
+      "6",
+      "8",
+      "7",
+      "12"
+     ],
+     "answer": 0,
+     "explain": "9 − 3 = 6."
+    },
+    {
+     "q": "Jumlah jari pada kedua tangan kita adalah …",
+     "choices": [
+      "10",
+      "5",
+      "15",
+      "8"
+     ],
+     "answer": 0,
+     "explain": "5 + 5 = 10.",
+     "img": "🖐️🖐️"
+    }
+   ],
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "order",
+    "quiz"
+   ],
+   "orders": [
+    {
+     "title": "Hitung maju 1 sampai 5",
+     "icon": "➡️",
+     "steps": [
+      {
+       "pic": "1️⃣",
+       "t": "satu"
+      },
+      {
+       "pic": "2️⃣",
+       "t": "dua"
+      },
+      {
+       "pic": "3️⃣",
+       "t": "tiga"
+      },
+      {
+       "pic": "4️⃣",
+       "t": "empat"
+      },
+      {
+       "pic": "5️⃣",
+       "t": "lima"
+      }
+     ]
+    },
+    {
+     "title": "Hitung mundur dari 10",
+     "icon": "⬅️",
+     "steps": [
+      {
+       "pic": "🔟",
+       "t": "sepuluh"
+      },
+      {
+       "pic": "9️⃣",
+       "t": "sembilan"
+      },
+      {
+       "pic": "8️⃣",
+       "t": "delapan"
+      },
+      {
+       "pic": "7️⃣",
+       "t": "tujuh"
+      },
+      {
+       "pic": "6️⃣",
+       "t": "enam"
+      }
+     ]
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "banding",
+   "icon": "⚖️",
+   "color": "var(--c2)",
+   "title": "Lebih Banyak, Lebih Sedikit",
+   "sub": "membandingkan banyak benda",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Membandingkan",
+     "rows": [
+      {
+       "pic": "🍎🍎🍎🍎 · 🍌🍌",
+       "a": "lebih banyak",
+       "b": "4 apel lebih banyak dari 2 pisang"
+      },
+      {
+       "pic": "🍌🍌 · 🍎🍎🍎🍎",
+       "a": "lebih sedikit",
+       "b": "2 pisang lebih sedikit dari 4 apel"
+      },
+      {
+       "pic": "⚽⚽⚽ · 📕📕📕",
+       "a": "sama banyak",
+       "b": "3 bola sama banyak dengan 3 buku"
+      }
+     ],
+     "say": [
+      {
+       "text": "Membandingkan. lebih banyak, 4 apel lebih banyak dari 2 pisang. lebih sedikit, 2 pisang lebih sedikit dari 4 apel. sama banyak, 3 bola sama banyak dengan 3 buku",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Lebih dari, kurang dari",
+     "rows": [
+      {
+       "pic": "10 · 8",
+       "a": "10 lebih dari 8",
+       "b": "10 lebih besar"
+      },
+      {
+       "pic": "5 · 7",
+       "a": "5 kurang dari 7",
+       "b": "5 lebih kecil"
+      },
+      {
+       "pic": "6 · 6",
+       "a": "6 sama dengan 6",
+       "b": "6 sama dengan 6"
+      }
+     ],
+     "tip": "Hitung mundur dimulai dari angka yang paling besar.",
+     "say": [
+      {
+       "text": "Lebih dari, kurang dari. 10 lebih dari 8, 10 lebih besar. 5 kurang dari 7, 5 lebih kecil. 6 sama dengan 6",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "🧁🧁🧁🧁🧁 dan 🍬🍬🍬. Kue … daripada permen.",
+     "choices": [
+      "lebih banyak",
+      "lebih sedikit",
+      "sama banyak",
+      "kurang"
+     ],
+     "answer": 0,
+     "explain": "5 lebih banyak dari 3."
+    },
+    {
+     "q": "Bilangan 10 … 8",
+     "choices": [
+      "lebih dari",
+      "kurang dari",
+      "sama dengan",
+      "sebelum"
+     ],
+     "answer": 0,
+     "explain": "10 lebih besar dari 8."
+    },
+    {
+     "q": "Putu punya 6 kelereng, Made punya 6 kelereng. Kelereng Putu … kelereng Made.",
+     "choices": [
+      "sama banyak dengan",
+      "lebih banyak dari",
+      "lebih sedikit dari",
+      "kurang dari"
+     ],
+     "answer": 0,
+     "explain": "6 dan 6 sama banyak."
+    },
+    {
+     "q": "Menghitung mundur dimulai dari angka yang paling …",
+     "choices": [
+      "besar",
+      "kecil",
+      "tengah",
+      "sedikit"
+     ],
+     "answer": 0,
+     "explain": "10, 9, 8, … dari yang besar."
+    },
+    {
+     "q": "🐦🐦🐦 dan 🐇🐇🐇🐇🐇. Jumlah burung lebih … dari kelinci.",
+     "choices": [
+      "sedikit",
+      "banyak",
+      "besar",
+      "sama"
+     ],
+     "answer": 0,
+     "explain": "3 lebih sedikit dari 5."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "tambah",
+   "icon": "➕",
+   "color": "var(--c3)",
+   "title": "Penjumlahan",
+   "sub": "ditambah, digabung, maju",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Penjumlahan = digabung",
+     "rows": [
+      {
+       "pic": "🦆 + 🦆🦆",
+       "a": "1 + 2 = 3",
+       "b": "satu ditambah dua sama dengan tiga"
+      },
+      {
+       "pic": "🍎🍎🍎 + 🍎🍎",
+       "a": "3 + 2 = 5",
+       "b": "tiga ditambah dua"
+      },
+      {
+       "pic": "➕",
+       "a": "simbol tambah",
+       "b": "dibaca ditambah"
+      }
+     ],
+     "tip": "3 + 6 dibaca: tiga ditambah enam.",
+     "say": [
+      {
+       "text": "Penjumlahan = digabung. 1 + 2 = 3, satu ditambah dua sama dengan tiga. 3 + 2 = 5, tiga ditambah dua. simbol tambah, dibaca ditambah",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Penjumlahan di garis bilangan",
+     "rows": [
+      {
+       "pic": "➡️",
+       "a": "maju ke kanan",
+       "b": "4 + 2: mulai di 4, maju 2 langkah → 6"
+      },
+      {
+       "pic": "🔁",
+       "a": "penjumlahan berulang",
+       "b": "🦋🦋 + 🦋🦋 = 2 + 2"
+      }
+     ],
+     "say": [
+      {
+       "text": "Penjumlahan di garis bilangan. maju ke kanan, 4 + 2: mulai di 4, maju 2 langkah → 6. penjumlahan berulang, 🦋🦋 + 🦋🦋 = 2 + 2",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Pasangan bilangan",
+     "rows": [
+      {
+       "pic": "⚪",
+       "a": "4 dan 3",
+       "b": "jika digabung menjadi 7"
+      },
+      {
+       "pic": "⚪",
+       "a": "5 dan 3",
+       "b": "jika digabung menjadi 8"
+      }
+     ],
+     "tip": "Soal cerita: tulis dulu kalimat matematikanya, misalnya 3 + 2 = 5.",
+     "say": [
+      {
+       "text": "Pasangan bilangan. 4 dan 3, jika digabung menjadi 7. 5 dan 3, jika digabung menjadi 8",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Operasi 3 + 6 dibaca …",
+     "choices": [
+      "tiga ditambah enam",
+      "tiga dikurangi enam",
+      "enam ditambah lima",
+      "tiga kali enam"
+     ],
+     "answer": 0,
+     "explain": "+ dibaca ditambah."
+    },
+    {
+     "q": "Aku di angka 6, maju 4 langkah ke kanan. Sekarang di angka …",
+     "choices": [
+      "10",
+      "9",
+      "8",
+      "2"
+     ],
+     "answer": 0,
+     "explain": "6 + 4 = 10."
+    },
+    {
+     "q": "Ada 4 mobil merah dan 4 mobil putih. Jumlah semua mobil …",
+     "choices": [
+      "4 + 4 = 8",
+      "4 + 3 = 8",
+      "4 + 5 = 8",
+      "4 − 4 = 0"
+     ],
+     "answer": 0,
+     "explain": "4 + 4 = 8.",
+     "img": "🚗🚗🚗🚗🚙🚙🚙🚙"
+    },
+    {
+     "q": "Robin punya 3 mangga, ibu memberi 2 lagi. Mangga Robin sekarang …",
+     "choices": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": 0,
+     "explain": "3 + 2 = 5.",
+     "img": "🥭🥭🥭 + 🥭🥭"
+    },
+    {
+     "q": "🦋🦋 dan 🦋🦋. Penjumlahan berulangnya …",
+     "choices": [
+      "2 + 2",
+      "3 + 3",
+      "4 + 4",
+      "2 − 2"
+     ],
+     "answer": 0,
+     "explain": "Dua kelompok berisi 2."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "kurang",
+   "icon": "➖",
+   "color": "var(--c4)",
+   "title": "Pengurangan",
+   "sub": "diambil, berkurang, mundur",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Pengurangan = diambil",
+     "rows": [
+      {
+       "pic": "🍊🍊🍊🍊🍊🍊🍊 − 🍊",
+       "a": "7 − 1 = 6",
+       "b": "dimakan ibu 1, sisa 6"
+      },
+      {
+       "pic": "➖",
+       "a": "simbol kurang",
+       "b": "jumlahnya menjadi berkurang"
+      },
+      {
+       "pic": "⬅️",
+       "a": "garis bilangan",
+       "b": "10 − 2: mulai di 10, mundur 2 → 8"
+      }
+     ],
+     "say": [
+      {
+       "text": "Pengurangan = diambil. 7 − 1 = 6, dimakan ibu 1, sisa 6. simbol kurang, jumlahnya menjadi berkurang. garis bilangan, 10 − 2: mulai di 10, mundur 2 → 8",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Pengurangan kebalikan penjumlahan",
+     "rows": [
+      {
+       "pic": "🔄",
+       "a": "6 + 3 = 9",
+       "b": "maka 9 − 3 = 6"
+      },
+      {
+       "pic": "🔄",
+       "a": "8 + 2 = 10",
+       "b": "maka 10 − 2 = 8"
+      },
+      {
+       "pic": "⚪",
+       "a": "9 = 5 + …",
+       "b": "9 − 5 = 4"
+      }
+     ],
+     "tip": "Selisih 8 dan 4 adalah 8 − 4 = 4.",
+     "say": [
+      {
+       "text": "Pengurangan kebalikan penjumlahan. 6 + 3 = 9, maka 9 − 3 = 6. 8 + 2 = 10, maka 10 − 2 = 8. 9 = 5 + …, 9 − 5 = 4",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Simbol pengurangan adalah …",
+     "choices": [
+      "−",
+      "+",
+      "=",
+      "×"
+     ],
+     "answer": 0,
+     "explain": "Kurang = −."
+    },
+    {
+     "q": "Lima dikurangi tiga sama dengan dua ditulis …",
+     "choices": [
+      "5 − 3 = 2",
+      "5 − 2 = 3",
+      "5 + 3 = 8",
+      "3 − 5 = 2"
+     ],
+     "answer": 0,
+     "explain": "5 − 3 = 2."
+    },
+    {
+     "q": "Jika 6 + 3 = 9, maka 9 − 3 = …",
+     "choices": [
+      "6",
+      "4",
+      "5",
+      "3"
+     ],
+     "answer": 0,
+     "explain": "Kebalikan penjumlahan."
+    },
+    {
+     "q": "Aku di angka 10, mundur 2 langkah ke kiri. Sekarang di angka …",
+     "choices": [
+      "8",
+      "12",
+      "7",
+      "6"
+     ],
+     "answer": 0,
+     "explain": "10 − 2 = 8."
+    },
+    {
+     "q": "Nesya punya 7 jeruk, dimakan ibu 1. Sisa jeruk …",
+     "choices": [
+      "6",
+      "8",
+      "7",
+      "5"
+     ],
+     "answer": 0,
+     "explain": "7 − 1 = 6.",
+     "img": "🍊"
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "bentuk",
+   "icon": "🔺",
+   "color": "var(--c6)",
+   "title": "Bangun Datar",
+   "sub": "lingkaran, segitiga, segi empat",
+   "cards": [
+    {
+     "en": "lingkaran",
+     "id": "tidak punya sudut, garisnya lengkung",
+     "shape": "circle",
+     "note": "contoh: roda, bola, jam"
+    },
+    {
+     "en": "segitiga",
+     "id": "3 sisi lurus dan 3 sudut",
+     "shape": "triangle",
+     "note": "contoh: atap rumah, potongan pizza"
+    },
+    {
+     "en": "segi empat",
+     "id": "4 sisi sama panjang (persegi)",
+     "shape": "square",
+     "note": "contoh: dadu, jendela"
+    },
+    {
+     "en": "persegi panjang",
+     "id": "4 sisi, dua panjang dua pendek",
+     "shape": "rectangle",
+     "note": "contoh: pintu, buku, papan tulis"
+    },
+    {
+     "type": "rule",
+     "title": "Menyusun & mengurai bentuk",
+     "rows": [
+      {
+       "pic": "🔺🔺",
+       "a": "menyusun bentuk",
+       "b": "2 segitiga disatukan jadi gambar rumah"
+      },
+      {
+       "pic": "⬛✂️",
+       "a": "mengurai bentuk",
+       "b": "segi empat dipotong jadi 2 segitiga"
+      },
+      {
+       "pic": "🍎🍅",
+       "a": "mengelompokkan",
+       "b": "apel merah dan tomat merah sama warnanya"
+      }
+     ],
+     "say": [
+      {
+       "text": "Menyusun & mengurai bentuk. menyusun bentuk, 2 segitiga disatukan jadi gambar rumah. mengurai bentuk, segi empat dipotong jadi 2 segitiga. mengelompokkan, apel merah dan tomat merah sama warnanya",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Benda berbentuk segi empat adalah …",
+     "choices": [
+      "pintu",
+      "roda",
+      "tenda",
+      "bola"
+     ],
+     "answer": 0,
+     "explain": "Pintu berbentuk segi empat.",
+     "img": "🚪"
+    },
+    {
+     "q": "Segitiga memiliki … sisi lurus.",
+     "choices": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "answer": 0,
+     "explain": "Segitiga: 3 sisi, 3 sudut."
+    },
+    {
+     "q": "Bentuk yang garisnya lengkung dan tidak bersudut adalah …",
+     "choices": [
+      "lingkaran",
+      "segitiga",
+      "segi empat",
+      "persegi panjang"
+     ],
+     "answer": 0,
+     "explain": "Lingkaran tidak bersudut."
+    },
+    {
+     "q": "Rina menyatukan 2 segitiga menjadi rumah. Kegiatan Rina disebut …",
+     "choices": [
+      "menyusun bentuk",
+      "mengurai bentuk",
+      "mengelompokkan",
+      "menghitung"
+     ],
+     "answer": 0,
+     "explain": "Disatukan = menyusun."
+    },
+    {
+     "q": "Bangunan 🏠 terbentuk dari …",
+     "choices": [
+      "segitiga dan segi empat",
+      "segitiga dan lingkaran",
+      "segi empat dan lingkaran",
+      "lingkaran saja"
+     ],
+     "answer": 0,
+     "explain": "Atap segitiga, badan segi empat."
+    }
+   ],
+   "quizMix": 3
+  }
+ ]
+}

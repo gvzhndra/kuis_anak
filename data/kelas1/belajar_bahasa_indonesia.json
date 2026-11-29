@@ -1,0 +1,857 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Bahasa Indonesia kelas 1, diringkas dari ulangan sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "vokal",
+   "icon": "🔤",
+   "color": "var(--c1)",
+   "title": "Huruf Vokal & Kapital",
+   "sub": "a i u e o, huruf besar",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Huruf vokal",
+     "rows": [
+      {
+       "pic": "🅰️",
+       "a": "a  i  u  e  o",
+       "b": "ada 5 huruf vokal"
+      },
+      {
+       "pic": "🐴",
+       "a": "keledai",
+       "b": "huruf vokalnya e, a, i"
+      },
+      {
+       "pic": "🔡",
+       "a": "huruf lainnya",
+       "b": "disebut konsonan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Huruf vokal. a  i  u  e  o, ada 5 huruf vokal. keledai, huruf vokalnya e, a, i. huruf lainnya, disebut konsonan",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Huruf kapital = huruf besar",
+     "rows": [
+      {
+       "pic": "🅱️",
+       "a": "b → B",
+       "b": "huruf kapital b adalah B"
+      },
+      {
+       "pic": "📝",
+       "a": "awal kalimat",
+       "b": "Anak-anak bermain."
+      },
+      {
+       "pic": "👦",
+       "a": "nama orang",
+       "b": "Beni, Siti, Wayan"
+      }
+     ],
+     "tip": "Huruf kedua dalam abjad adalah b.",
+     "say": [
+      {
+       "text": "Huruf kapital = huruf besar. b → B, huruf kapital b adalah B. awal kalimat, Anak-anak bermain.. nama orang, Beni, Siti, Wayan",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Huruf vokal ada … buah.",
+     "choices": [
+      "5",
+      "3",
+      "4",
+      "26"
+     ],
+     "answer": 0,
+     "explain": "a, i, u, e, o."
+    },
+    {
+     "q": "Huruf vokal pada kata \"keledai\" adalah …",
+     "choices": [
+      "e, a, i",
+      "k, l, d",
+      "l, d, i",
+      "a, u, o"
+     ],
+     "answer": 0,
+     "explain": "k-e-l-e-d-a-i."
+    },
+    {
+     "q": "Huruf besar disebut juga huruf …",
+     "choices": [
+      "kapital",
+      "vokal",
+      "konsonan",
+      "kecil"
+     ],
+     "answer": 0,
+     "explain": "Huruf besar = kapital."
+    },
+    {
+     "q": "Huruf kapital dari \"l\" adalah …",
+     "choices": [
+      "L",
+      "I",
+      "K",
+      "J"
+     ],
+     "answer": 0,
+     "explain": "l → L."
+    },
+    {
+     "q": "Huruf kedua dalam abjad adalah …",
+     "choices": [
+      "b",
+      "d",
+      "c",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "a, b, c, …"
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "awal",
+   "icon": "🅰️",
+   "color": "var(--c2)",
+   "title": "Huruf Awal",
+   "sub": "bola diawali huruf b",
+   "cards": [
+    {
+     "en": "bola",
+     "id": "diawali huruf b",
+     "pic": "⚽"
+    },
+    {
+     "en": "apel",
+     "id": "diawali huruf a",
+     "pic": "🍎"
+    },
+    {
+     "en": "ikan",
+     "id": "diawali huruf i",
+     "pic": "🐟"
+    },
+    {
+     "en": "ular",
+     "id": "diawali huruf u",
+     "pic": "🐍"
+    },
+    {
+     "en": "ember",
+     "id": "diawali huruf e",
+     "pic": "🪣"
+    },
+    {
+     "en": "lalat",
+     "id": "diawali huruf l",
+     "pic": "🪰"
+    },
+    {
+     "en": "cicak",
+     "id": "diawali huruf c",
+     "pic": "🦎"
+    },
+    {
+     "en": "bintang",
+     "id": "diawali huruf b",
+     "pic": "⭐"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Hewan yang diawali huruf l adalah …",
+     "choices": [
+      "lalat",
+      "ular",
+      "cicak",
+      "kodok"
+     ],
+     "answer": 0,
+     "explain": "l-a-l-a-t.",
+     "img": "🪰"
+    },
+    {
+     "q": "Rangkaian huruf b-a-l-o-n membentuk kata …",
+     "choices": [
+      "balon",
+      "bola",
+      "bolu",
+      "botol"
+     ],
+     "answer": 0,
+     "explain": "b-a-l-o-n = balon."
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "suku",
+   "icon": "🧩",
+   "color": "var(--c3)",
+   "title": "Suku Kata",
+   "sub": "bo-la, ha-ri-mau, ca-cing",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Suku kata",
+     "rows": [
+      {
+       "pic": "⚽",
+       "a": "bo – la",
+       "b": "2 suku kata"
+      },
+      {
+       "pic": "🪆",
+       "a": "bo – ne – ka",
+       "b": "3 suku kata"
+      },
+      {
+       "pic": "🐯",
+       "a": "ha – ri – mau",
+       "b": "3 suku kata"
+      },
+      {
+       "pic": "🌙",
+       "a": "bu – lan",
+       "b": "bukan bul-an"
+      }
+     ],
+     "tip": "Suku kata dirangkai menjadi kata. Kata dirangkai menjadi kalimat.",
+     "say": [
+      {
+       "text": "Suku kata. bo – la, 2 suku kata. bo – ne – ka, 3 suku kata. ha – ri – mau, 3 suku kata. bu – lan, bukan bul-an",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Suku kata ha hi hu he ho",
+     "rows": [
+      {
+       "pic": "📅",
+       "a": "ha – ri",
+       "b": "hari"
+      },
+      {
+       "pic": "👃",
+       "a": "hi – dung",
+       "b": "hidung"
+      },
+      {
+       "pic": "🌧️",
+       "a": "hu – jan",
+       "b": "hujan"
+      },
+      {
+       "pic": "🐾",
+       "a": "he – wan",
+       "b": "hewan"
+      },
+      {
+       "pic": "🎨",
+       "a": "ho – bi",
+       "b": "hobi"
+      }
+     ],
+     "say": [
+      {
+       "text": "Suku kata ha hi hu he ho. ha – ri, hari. hi – dung, hidung. hu – jan, hujan. he – wan, hewan. ho – bi, hobi",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Suku kata ca ci cu ce co",
+     "rows": [
+      {
+       "pic": "🌶️",
+       "a": "ca – bai",
+       "b": "cabai"
+      },
+      {
+       "pic": "🦎",
+       "a": "ci – cak",
+       "b": "cicak"
+      },
+      {
+       "pic": "🧼",
+       "a": "cu – ci",
+       "b": "cuci"
+      },
+      {
+       "pic": "👖",
+       "a": "ce – la – na",
+       "b": "celana"
+      },
+      {
+       "pic": "✅",
+       "a": "co – ba",
+       "b": "coba"
+      }
+     ],
+     "say": [
+      {
+       "text": "Suku kata ca ci cu ce co. ca – bai, cabai. ci – cak, cicak. cu – ci, cuci. ce – la – na, celana. co – ba, coba",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Suku kata dari kata boneka adalah …",
+     "choices": [
+      "bo-ne-ka",
+      "bon-e-ka",
+      "bone-ka",
+      "b-o-n-e-k-a"
+     ],
+     "answer": 0,
+     "explain": "bo-ne-ka."
+    },
+    {
+     "q": "Kata \"ha-ri-mau\" memiliki … suku kata.",
+     "choices": [
+      "3",
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "ha, ri, mau."
+    },
+    {
+     "q": "Suku kata awal kata cicak adalah …",
+     "choices": [
+      "ci",
+      "ca",
+      "ce",
+      "co"
+     ],
+     "answer": 0,
+     "explain": "ci-cak."
+    },
+    {
+     "q": "Cara membaca suku kata \"katak\" adalah …",
+     "choices": [
+      "ka-tak",
+      "k-atak",
+      "kat-ak",
+      "kata-k"
+     ],
+     "answer": 0,
+     "explain": "ka-tak."
+    },
+    {
+     "q": "Suku kata dirangkai menjadi …",
+     "choices": [
+      "kata",
+      "huruf",
+      "kalimat",
+      "angka"
+     ],
+     "answer": 0,
+     "explain": "Suku kata → kata."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "tanda",
+   "icon": "❓",
+   "color": "var(--c4)",
+   "title": "Tanda Baca",
+   "sub": "titik, tanya, seru",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Tanda baca",
+     "rows": [
+      {
+       "pic": ".",
+       "a": "titik ( . )",
+       "b": "akhir kalimat berita: Aku makan."
+      },
+      {
+       "pic": "?",
+       "a": "tanya ( ? )",
+       "b": "kalimat tanya: Siapa nama ibumu?"
+      },
+      {
+       "pic": "!",
+       "a": "seru ( ! )",
+       "b": "kalimat perintah atau perasaan: Tolong tutup pintu!"
+      },
+      {
+       "pic": ",",
+       "a": "koma ( , )",
+       "b": "jeda: Ibu membeli apel, jeruk, dan pisang."
+      }
+     ],
+     "say": [
+      {
+       "text": "Tanda baca. titik ( . ), akhir kalimat berita: Aku makan.. tanya ( ? ), kalimat tanya: Siapa nama ibumu?. seru ( ! ), kalimat perintah atau perasaan: Tolong tutup pintu!. koma ( , ), jeda: Ibu membeli apel, jeruk, dan pisang.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Siapa nama ibumu (…) Tanda yang tepat adalah …",
+     "choices": [
+      "tanda tanya (?)",
+      "titik (.)",
+      "koma (,)",
+      "seru (!)"
+     ],
+     "answer": 0,
+     "explain": "Kalimat tanya pakai ?."
+    },
+    {
+     "q": "\"Tolong tutup pintu itu ….\" Tanda yang tepat adalah …",
+     "choices": [
+      "tanda seru (!)",
+      "tanda tanya (?)",
+      "koma (,)",
+      "titik dua (:)"
+     ],
+     "answer": 0,
+     "explain": "Perintah pakai !."
+    },
+    {
+     "q": "Tanda titik dipakai di akhir kalimat …",
+     "choices": [
+      "berita",
+      "tanya",
+      "seru",
+      "panggilan"
+     ],
+     "answer": 0,
+     "explain": "Kalimat berita diakhiri titik."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "bunyi",
+   "icon": "🔊",
+   "color": "var(--c5)",
+   "title": "Bunyi di Sekitar",
+   "sub": "kukuruyuk, petok, kwek",
+   "cards": [
+    {
+     "en": "kukuruyuk",
+     "id": "suara ayam jantan",
+     "pic": "🐓"
+    },
+    {
+     "en": "petok petok",
+     "id": "suara ayam betina",
+     "pic": "🐔"
+    },
+    {
+     "en": "kwek kwek",
+     "id": "suara bebek",
+     "pic": "🦆"
+    },
+    {
+     "en": "krok krok",
+     "id": "suara katak",
+     "pic": "🐸"
+    },
+    {
+     "en": "meong",
+     "id": "suara kucing",
+     "pic": "🐈"
+    },
+    {
+     "en": "mooh",
+     "id": "suara sapi",
+     "pic": "🐄"
+    },
+    {
+     "en": "byur byur",
+     "id": "bunyi ombak",
+     "pic": "🌊"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Kukuruyuk termasuk suara …",
+     "choices": [
+      "ayam jantan",
+      "ayam betina",
+      "bebek",
+      "sapi"
+     ],
+     "answer": 0,
+     "explain": "Kukuruyuk = ayam jantan."
+    },
+    {
+     "q": "Byur byur byur adalah bunyi …",
+     "choices": [
+      "ombak",
+      "angin",
+      "hujan",
+      "kodok"
+     ],
+     "answer": 0,
+     "explain": "Bunyi ombak.",
+     "img": "🌊"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "gerak",
+   "icon": "🐸",
+   "color": "var(--c6)",
+   "title": "Gerak Hewan",
+   "sub": "melompat, melata, merayap",
+   "cards": [
+    {
+     "en": "melompat",
+     "id": "seperti kodok",
+     "pic": "🐸"
+    },
+    {
+     "en": "melata",
+     "id": "seperti ular",
+     "pic": "🐍"
+    },
+    {
+     "en": "merayap",
+     "id": "seperti cicak",
+     "pic": "🦎"
+    },
+    {
+     "en": "terbang",
+     "id": "seperti burung",
+     "pic": "🐦"
+    },
+    {
+     "en": "berenang",
+     "id": "seperti ikan",
+     "pic": "🐟"
+    },
+    {
+     "en": "berlari",
+     "id": "seperti kuda",
+     "pic": "🐎"
+    },
+    {
+     "type": "rule",
+     "title": "Gerakan yang bisa kita lakukan",
+     "rows": [
+      {
+       "pic": "🚶",
+       "a": "berjalan",
+       "b": "berpindah tempat"
+      },
+      {
+       "pic": "🏃",
+       "a": "berlari",
+       "b": "berlari"
+      },
+      {
+       "pic": "🦘",
+       "a": "melompat",
+       "b": "seperti main engklek"
+      },
+      {
+       "pic": "🪣",
+       "a": "menimba",
+       "b": "gerakan menimba air"
+      }
+     ],
+     "say": [
+      {
+       "text": "Gerakan yang bisa kita lakukan. berjalan, berpindah tempat. berlari. melompat, seperti main engklek. menimba, gerakan menimba air",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Gerakan saat bermain engklek adalah …",
+     "choices": [
+      "melompat",
+      "berlari",
+      "berjalan",
+      "melata"
+     ],
+     "answer": 0,
+     "explain": "Engklek = melompat pada kotak."
+    },
+    {
+     "q": "Cara cicak bergerak adalah …",
+     "choices": [
+      "merayap",
+      "melata",
+      "berjalan",
+      "terbang"
+     ],
+     "answer": 0,
+     "explain": "Cicak merayap."
+    },
+    {
+     "q": "Kata \"melompat\" terdiri dari … suku kata.",
+     "choices": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "answer": 0,
+     "explain": "me-lom-pat."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "bersih",
+   "icon": "🧼",
+   "color": "var(--c3)",
+   "title": "Awas Kuman!",
+   "sub": "mandi, cuci tangan, gosok gigi",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Kuman",
+     "rows": [
+      {
+       "pic": "🦠",
+       "a": "kuman",
+       "b": "makhluk kecil yang tidak dapat dilihat mata"
+      },
+      {
+       "pic": "🛁",
+       "a": "mandi",
+       "b": "sehari 2 kali"
+      },
+      {
+       "pic": "🪥",
+       "a": "gosok gigi",
+       "b": "sebelum tidur, agar gigi tidak berlubang"
+      },
+      {
+       "pic": "🧼",
+       "a": "cuci tangan",
+       "b": "sebelum makan dan sesudah bermain"
+      },
+      {
+       "pic": "🏞️",
+       "a": "sungai kotor",
+       "b": "tegur dan bersihkan, jangan buang sampah"
+      }
+     ],
+     "say": [
+      {
+       "text": "Kuman. kuman, makhluk kecil yang tidak dapat dilihat mata. mandi, sehari 2 kali. gosok gigi, sebelum tidur, agar gigi tidak berlubang. cuci tangan, sebelum makan dan sesudah bermain. sungai kotor, tegur dan bersihkan, jangan buang sampah",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Makhluk hidup kecil yang tidak dapat dilihat mata disebut …",
+     "choices": [
+      "kuman",
+      "kuku",
+      "kuda",
+      "kumbang"
+     ],
+     "answer": 0,
+     "explain": "Kuman sangat kecil."
+    },
+    {
+     "q": "Malas menggosok gigi membuat gigi …",
+     "choices": [
+      "berlubang",
+      "kuat",
+      "bersih",
+      "putih"
+     ],
+     "answer": 0,
+     "explain": "Gigi bisa berlubang."
+    },
+    {
+     "q": "Aldo terjatuh di kubangan dan tubuhnya kotor. Aldo sebaiknya …",
+     "choices": [
+      "mandi",
+      "makan",
+      "tidur",
+      "belajar"
+     ],
+     "answer": 0,
+     "explain": "Tubuh kotor → mandi."
+    }
+   ],
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "orders": [
+    {
+     "title": "Urutan mencuci tangan",
+     "icon": "🧼",
+     "steps": [
+      {
+       "pic": "💧",
+       "t": "basahi tangan"
+      },
+      {
+       "pic": "🧴",
+       "t": "beri sabun"
+      },
+      {
+       "pic": "👐",
+       "t": "gosok sela-sela jari"
+      },
+      {
+       "pic": "🚿",
+       "t": "bilas dengan air bersih"
+      },
+      {
+       "pic": "🧻",
+       "t": "keringkan dengan handuk"
+      }
+     ]
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "tradisional",
+   "icon": "🪀",
+   "color": "var(--c2)",
+   "title": "Permainan Tradisional",
+   "sub": "engklek, congklak, egrang",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Permainan tradisional",
+     "rows": [
+      {
+       "pic": "🏛️",
+       "a": "dari daerah",
+       "b": "diwariskan turun-temurun"
+      },
+      {
+       "pic": "🦶",
+       "a": "engklek",
+       "b": "melompat pada kotak dengan satu kaki"
+      },
+      {
+       "pic": "🥥",
+       "a": "congklak",
+       "b": "biji dan papan berlubang"
+      },
+      {
+       "pic": "🎋",
+       "a": "egrang",
+       "b": "berjalan dengan bambu"
+      },
+      {
+       "pic": "🪢",
+       "a": "lompat tali",
+       "b": "melompati tali"
+      }
+     ],
+     "tip": "Bermain bersama melatih kerja sama. Harus adil dan menaati aturan. Setelah selesai, rapikan alat permainan.",
+     "say": [
+      {
+       "text": "Permainan tradisional. dari daerah, diwariskan turun-temurun. engklek, melompat pada kotak dengan satu kaki. congklak, biji dan papan berlubang. egrang, berjalan dengan bambu. lompat tali, melompati tali",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Permainan yang sudah ada sejak dahulu disebut permainan …",
+     "choices": [
+      "tradisional",
+      "modern",
+      "baru",
+      "digital"
+     ],
+     "answer": 0,
+     "explain": "Tradisional = sejak dahulu."
+    },
+    {
+     "q": "Permainan yang menggunakan biji dan papan yaitu …",
+     "choices": [
+      "congklak",
+      "egrang",
+      "lompat tali",
+      "engklek"
+     ],
+     "answer": 0,
+     "explain": "Congklak."
+    },
+    {
+     "q": "Permainan melompat dengan satu kaki disebut …",
+     "choices": [
+      "engklek",
+      "congklak",
+      "gobak sodor",
+      "egrang"
+     ],
+     "answer": 0,
+     "explain": "Engklek."
+    },
+    {
+     "q": "Setelah selesai bermain, alat permainan sebaiknya …",
+     "choices": [
+      "dirapikan",
+      "dibuang",
+      "dibiarkan",
+      "dirusak"
+     ],
+     "answer": 0,
+     "explain": "Rapikan kembali."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 4
+  }
+ ]
+}

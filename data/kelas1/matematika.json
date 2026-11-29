@@ -1,6 +1,7 @@
 {
  "subject": "Matematika",
  "icon": "🔢",
+ "lessons": "belajar_matematika",
  "source": "Buku Siswa Matematika untuk SD/MI Kelas I (Kemendikdasmen) · Bab 1–4",
  "chapters": [
   "Bab 1 Membilang sampai 10",

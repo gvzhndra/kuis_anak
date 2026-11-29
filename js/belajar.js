@@ -51,7 +51,7 @@
     if (o.body && window.BODY_SVG) return `<span class="vis bodyvis">${window.BODY_SVG(o.body)}</span>`; // gambar tubuh + panah (js/tubuh.js)
     if (o.pic || o.img) {
       const e = o.pic || o.img, n = (e.match(/\p{Extended_Pictographic}/gu) || []).length;
-      const em = `<span class="vis emo${n > 1 ? " multi" : ""}">${e}</span>`;
+      const em = `<span class="vis emo${n > 1 ? " multi" : ""}${n > 5 ? " many" : ""}">${e}</span>`; // > 5 gambar: 5 per baris
       // ukuran: gambar yang sama ditampilkan besar / kecil di kotak yang sama
       return o.size ? `<span class="vis sizebox sz-${o.size}">${em}</span>` : em;
     }

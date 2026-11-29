@@ -1,0 +1,379 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi PJOK kelas 1, diringkas dari ulangan sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "ditempat",
+   "icon": "🙆",
+   "color": "var(--c1)",
+   "title": "Gerak di Tempat",
+   "sub": "non-lokomotor",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Gerak non-lokomotor = di tempat",
+     "rows": [
+      {
+       "pic": "🙆",
+       "a": "mengayun tangan",
+       "b": "tidak berpindah tempat"
+      },
+      {
+       "pic": "🙇",
+       "a": "membungkuk",
+       "b": "menekuk badan ke depan"
+      },
+      {
+       "pic": "🔄",
+       "a": "memutar badan / kepala",
+       "b": "ke kanan dan ke kiri"
+      },
+      {
+       "pic": "🤸",
+       "a": "peregangan",
+       "b": "sambil menghitung 1 sampai 8"
+      }
+     ],
+     "say": [
+      {
+       "text": "Gerak non-lokomotor = di tempat. mengayun tangan, tidak berpindah tempat. membungkuk, menekuk badan ke depan. memutar badan / kepala, ke kanan dan ke kiri. peregangan, sambil menghitung 1 sampai 8",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Gerak yang dilakukan tanpa berpindah tempat disebut gerak …",
+     "choices": [
+      "non-lokomotor",
+      "lokomotor",
+      "manipulatif",
+      "berlari"
+     ],
+     "answer": 0,
+     "explain": "Di tempat = non-lokomotor."
+    },
+    {
+     "q": "Mengayunkan tangan termasuk gerak …",
+     "choices": [
+      "non-lokomotor",
+      "lokomotor",
+      "manipulatif",
+      "berpindah"
+     ],
+     "answer": 0,
+     "explain": "Dilakukan di tempat."
+    },
+    {
+     "q": "Memutar kepala termasuk gerak …",
+     "choices": [
+      "non-lokomotor",
+      "lokomotor",
+      "manipulatif",
+      "berjalan"
+     ],
+     "answer": 0,
+     "explain": "Di tempat."
+    }
+   ],
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "berpindah",
+   "icon": "🏃",
+   "color": "var(--c2)",
+   "title": "Gerak Berpindah Tempat",
+   "sub": "lokomotor",
+   "cards": [
+    {
+     "en": "berjalan",
+     "id": "berpindah tempat dengan langkah perlahan",
+     "pic": "🚶"
+    },
+    {
+     "en": "berlari",
+     "id": "berpindah tempat dengan langkah cepat",
+     "pic": "🏃"
+    },
+    {
+     "en": "melompat",
+     "id": "bertolak dengan dua kaki",
+     "pic": "🦘"
+    },
+    {
+     "en": "meloncat",
+     "id": "bertolak dengan satu kaki bergantian",
+     "pic": "🦵"
+    },
+    {
+     "type": "rule",
+     "title": "Gerak lokomotor = berpindah tempat",
+     "rows": [
+      {
+       "pic": "🏫",
+       "a": "berjalan ke sekolah",
+       "b": "termasuk gerak lokomotor"
+      },
+      {
+       "pic": "➖",
+       "a": "berjalan di garis lurus",
+       "b": "melatih keseimbangan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Gerak lokomotor = berpindah tempat. berjalan ke sekolah, termasuk gerak lokomotor. berjalan di garis lurus, melatih keseimbangan",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Gerak berpindah tempat disebut gerak …",
+     "choices": [
+      "lokomotor",
+      "non-lokomotor",
+      "manipulatif",
+      "diam"
+     ],
+     "answer": 0,
+     "explain": "Lokomotor."
+    },
+    {
+     "q": "Melompat dilakukan menggunakan … saat bertolak.",
+     "choices": [
+      "dua kaki",
+      "satu kaki",
+      "dua tangan",
+      "kepala"
+     ],
+     "answer": 0,
+     "explain": "Dua kaki."
+    },
+    {
+     "q": "Meloncat dilakukan menggunakan … secara bergantian.",
+     "choices": [
+      "satu kaki",
+      "dua kaki",
+      "dua tangan",
+      "badan"
+     ],
+     "answer": 0,
+     "explain": "Satu kaki bergantian."
+    },
+    {
+     "q": "Berjalan di garis lurus melatih …",
+     "choices": [
+      "keseimbangan",
+      "kecepatan",
+      "suara",
+      "kekuatan tangan"
+     ],
+     "answer": 0,
+     "explain": "Keseimbangan."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "benda",
+   "icon": "⚽",
+   "color": "var(--c3)",
+   "title": "Gerak dengan Benda",
+   "sub": "manipulatif",
+   "cards": [
+    {
+     "en": "menendang",
+     "id": "bola dengan kaki",
+     "pic": "⚽"
+    },
+    {
+     "en": "melempar",
+     "id": "bola dengan tangan",
+     "pic": "🤾"
+    },
+    {
+     "en": "menangkap",
+     "id": "bola dengan kedua tangan",
+     "pic": "🧤"
+    },
+    {
+     "en": "memantulkan",
+     "id": "bola ke lantai",
+     "pic": "🏀"
+    },
+    {
+     "type": "rule",
+     "title": "Gerak manipulatif",
+     "rows": [
+      {
+       "pic": "🪢",
+       "a": "memakai alat",
+       "b": "bola, tali, simpai (hula hoop)"
+      },
+      {
+       "pic": "🎈",
+       "a": "memukul balon",
+       "b": "ke atas dengan tangan"
+      }
+     ],
+     "say": [
+      {
+       "text": "Gerak manipulatif. memakai alat, bola, tali, simpai (hula hoop). memukul balon, ke atas dengan tangan",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Gerak yang menggunakan alat seperti bola, tali, dan simpai disebut gerak …",
+     "choices": [
+      "manipulatif",
+      "lokomotor",
+      "non-lokomotor",
+      "berpindah"
+     ],
+     "answer": 0,
+     "explain": "Manipulatif."
+    },
+    {
+     "q": "Untuk bermain sepak bola kita perlu … bola.",
+     "choices": [
+      "menendang",
+      "memeluk",
+      "menyimpan",
+      "menggigit"
+     ],
+     "answer": 0,
+     "explain": "Menendang."
+    },
+    {
+     "q": "Menangkap dan … adalah contoh gerak manipulatif dengan bola.",
+     "choices": [
+      "melempar",
+      "berjalan",
+      "tidur",
+      "memutar kepala"
+     ],
+     "answer": 0,
+     "explain": "Melempar."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "aman",
+   "icon": "🦺",
+   "color": "var(--c5)",
+   "title": "Berolahraga dengan Aman",
+   "sub": "pemanasan & pendinginan",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Olahraga yang aman",
+     "rows": [
+      {
+       "pic": "🤸",
+       "a": "pemanasan",
+       "b": "sebelum berolahraga"
+      },
+      {
+       "pic": "🧘",
+       "a": "pendinginan",
+       "b": "setelah berolahraga"
+      },
+      {
+       "pic": "↔️",
+       "a": "menjaga jarak",
+       "b": "agar tidak bertabrakan"
+      },
+      {
+       "pic": "💪",
+       "a": "tubuh lebih kuat",
+       "b": "bermain sambil bergerak membuat sehat"
+      }
+     ],
+     "say": [
+      {
+       "text": "Olahraga yang aman. pemanasan, sebelum berolahraga. pendinginan, setelah berolahraga. menjaga jarak, agar tidak bertabrakan. tubuh lebih kuat, bermain sambil bergerak membuat sehat",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sebelum berolahraga kita melakukan …",
+     "choices": [
+      "pemanasan",
+      "pendinginan",
+      "tidur",
+      "makan banyak"
+     ],
+     "answer": 0,
+     "explain": "Pemanasan."
+    },
+    {
+     "q": "Setelah berolahraga kita melakukan …",
+     "choices": [
+      "pendinginan",
+      "pemanasan",
+      "lomba lari",
+      "berteriak"
+     ],
+     "answer": 0,
+     "explain": "Pendinginan."
+    },
+    {
+     "q": "Saat bergerak kita menjaga jarak agar tidak …",
+     "choices": [
+      "bertabrakan",
+      "berkeringat",
+      "senang",
+      "lapar"
+     ],
+     "answer": 0,
+     "explain": "Bertabrakan."
+    }
+   ],
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "orders": [
+    {
+     "title": "Urutan berolahraga",
+     "icon": "🏅",
+     "steps": [
+      {
+       "pic": "🤸",
+       "t": "pemanasan"
+      },
+      {
+       "pic": "🏃",
+       "t": "latihan inti (bermain, berlari)"
+      },
+      {
+       "pic": "🧘",
+       "t": "pendinginan"
+      },
+      {
+       "pic": "💧",
+       "t": "minum air dan istirahat"
+      }
+     ]
+    }
+   ],
+   "quizMix": 3
+  }
+ ]
+}

@@ -369,3 +369,8 @@ h2.sub small{font-size:13px;color:var(--muted);font-weight:600}
 .lpo .vis.bodyvis{width:1.6em;height:1.9em}
 .qimg.body .bodysvg{width:min(300px,70vw)}
 .mpic svg.vis,.lpo svg.vis{width:1.6em;height:1.6em} /* ilustrasi SVG setara besar emoji */
+/* ikon mapel bergambar (js/ikon.js) */
+.subjart{width:1.15em;height:1.15em;vertical-align:-.2em;display:inline-block}
+.tile .ic .subjart{width:1.1em;height:1.1em}
+.vis.emo.many{white-space:normal;display:inline-block;max-width:5.4em;font-size:.32em;line-height:1.15;text-align:center;word-break:break-all}
+.mpic .vis.emo.many,.lpo .vis.emo.many{font-size:.44em}
