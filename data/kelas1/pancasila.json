@@ -3792,6 +3792,313 @@
    "id": "k1-pancasila-232"
   },
   {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita bermain di tempat yang …",
+   "choices": [
+    "aman",
+    "berbahaya",
+    "kotor",
+    "ramai kendaraan"
+   ],
+   "answer": 0,
+   "explain": "Bermain di tempat yang aman.",
+   "img": "🛝",
+   "imgSpeak": "",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-233"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Tempat bermain harus selalu …",
+   "choices": [
+    "bersih",
+    "kotor",
+    "gelap",
+    "berantakan"
+   ],
+   "answer": 0,
+   "explain": "Tempat bermain harus bersih.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-234"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita tidak boleh bermain di tengah …",
+   "choices": [
+    "jalan raya",
+    "taman",
+    "halaman rumah",
+    "lapangan sekolah"
+   ],
+   "answer": 0,
+   "explain": "Bermain di jalan raya berbahaya.",
+   "img": "🚗",
+   "imgSpeak": "",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-235"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Taman adalah tempat yang cocok untuk …",
+   "choices": [
+    "bermain",
+    "tidur",
+    "mandi",
+    "memasak"
+   ],
+   "answer": 0,
+   "explain": "Taman cocok untuk bermain.",
+   "img": "🌳",
+   "imgSpeak": "",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-236"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Saat bermain, kita harus berhati- …",
+   "choices": [
+    "hati",
+    "hati sedih",
+    "senang saja",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Bermain dengan berhati-hati.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-237"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sebelum bermain, kita harus melihat keadaan di sekitar agar tetap …",
+   "choices": [
+    "aman",
+    "kotor",
+    "basah",
+    "gelap"
+   ],
+   "answer": 0,
+   "explain": "Perhatikan sekitar supaya aman.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-238"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kita tidak boleh bermain di tempat yang …",
+   "choices": [
+    "berbahaya / tidak aman",
+    "bersih",
+    "aman",
+    "luas"
+   ],
+   "answer": 0,
+   "explain": "Jauhi tempat berbahaya, misalnya jalan raya, sungai, dan dekat kabel listrik.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-239"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tempat bermain yang bersih membuat kita merasa …",
+   "choices": [
+    "senang dan nyaman",
+    "sedih",
+    "takut",
+    "jijik"
+   ],
+   "answer": 0,
+   "explain": "Tempat bersih → senang.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-240"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain bersama teman harus saling …",
+   "choices": [
+    "menghormati / menjaga",
+    "mengejek",
+    "merebut mainan",
+    "memukul"
+   ],
+   "answer": 0,
+   "explain": "Saling menghormati saat bermain.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-241"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pohon menjadi penghasil …",
+   "choices": [
+    "oksigen (udara bersih)",
+    "sampah",
+    "asap",
+    "debu"
+   ],
+   "answer": 0,
+   "explain": "Pohon menghasilkan oksigen.",
+   "img": "🌳",
+   "imgSpeak": "",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-242"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Air dari rumah mengalir melalui …",
+   "choices": [
+    "selokan",
+    "jendela",
+    "atap",
+    "kasur"
+   ],
+   "answer": 0,
+   "explain": "Air dari rumah mengalir lewat selokan.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-243"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Alat yang digunakan untuk menyapu halaman rumah adalah …",
+   "choices": [
+    "sapu lidi",
+    "kemoceng",
+    "ember",
+    "kain lap"
+   ],
+   "answer": 0,
+   "explain": "Halaman disapu dengan sapu lidi.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-244"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Membakar sampah dapat mencemari …",
+   "choices": [
+    "lingkungan (udara)",
+    "sesak nafas",
+    "selokan",
+    "pakaian"
+   ],
+   "answer": 0,
+   "explain": "Asap sampah mencemari lingkungan.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-245"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ibu sedang membersihkan rumah. Rani ingin bermain. Sikap Rani sebaiknya …",
+   "choices": [
+    "membantu Ibu terlebih dahulu",
+    "membiarkan Ibu bekerja sendiri",
+    "pergi bermain tanpa izin",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Bantu Ibu dulu, baru bermain.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-246"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Air selokan depan rumah Budi meluap karena tersumbat sampah. Agar tidak terulang, keluarga Budi sebaiknya …",
+   "choices": [
+    "membersihkan selokan secara rutin",
+    "membuang sampah ke selokan",
+    "membiarkan sampah menumpuk",
+    "menutup selokan"
+   ],
+   "answer": 0,
+   "explain": "Bersihkan selokan secara rutin.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-247"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kegiatan membersihkan lingkungan yang dilakukan bersama-sama disebut …",
+   "choices": [
+    "kerja bakti / gotong royong",
+    "lomba",
+    "upacara",
+    "piket sendiri"
+   ],
+   "answer": 0,
+   "explain": "Bersama-sama = gotong royong / kerja bakti.",
+   "img": "🧹👫",
+   "imgSpeak": "",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-248"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita bermain di tempat yang …",
+   "answer": "aman",
+   "accept": [],
+   "explain": "Bermain di tempat yang aman.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-249"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Pohon menjadi penghasil …",
+   "answer": "oksigen",
+   "accept": [
+    "udara bersih",
+    "udara"
+   ],
+   "explain": "Pohon menghasilkan oksigen.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-250"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Air dari rumah mengalir melalui …",
+   "answer": "selokan",
+   "accept": [
+    "got"
+   ],
+   "explain": "Selokan.",
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-251"
+  },
+  {
    "level": 3,
    "ch": 2,
    "type": "uraian",
@@ -3808,7 +4115,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-233"
+   "id": "k1-pancasila-252"
   },
   {
    "level": 3,
@@ -3827,7 +4134,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-234"
+   "id": "k1-pancasila-253"
   },
   {
    "level": 3,
@@ -3845,7 +4152,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-235"
+   "id": "k1-pancasila-254"
   }
  ],
  "semesters": {

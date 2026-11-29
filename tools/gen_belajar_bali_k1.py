@@ -163,8 +163,8 @@ T.append({"id": "rahajeng", "icon": "🌅", "color": "var(--c5)", "title": "Sala
   "quizMix": 2})
 # 9 ---------------------------------------------------------------- piranti masekolah (LKS Bab 4)
 T.append({"id": "piranti", "icon": "✏️", "color": "var(--c3)", "title": "Piranti Masekolah", "sub": "potlot, pengapus, pengaris …",
-  "cards": [W("potlot", "pensil", pic="✏️", note="anggon nulis (menulis)"), W("pengapus", "penghapus", svg="eraser", note="anggon ngapus (menghapus)"),
-            W("pengaris", "penggaris", pic="📏", note="anggon ngaris (menggaris)"), W("tas", "tas", pic="🎒", note="anggon ngaba buku"),
+  "cards": [W("potlot", "pensil", pic="✏️", note="anggon nulis (menulis)"), W("pengapus", "penghapus", svg="eraser", note="anggon ngapus · disebut juga pengosok"),
+            W("pengaris", "penggaris", pic="📏", note="anggon ngaris · disebut juga garisan"), W("tas", "tas", pic="🎒", note="anggon ngaba buku"),
             W("krayon", "krayon", pic="🖍️", note="anggon ngwarnin gambar"), W("gunting", "gunting", pic="✂️", note="anggon ngunting"),
             W("klip kertas", "penjepit kertas", pic="📎", note="anggon nyepit kertas"), W("buku gambar", "buku gambar", pic="🎨", note="anggon ngambar"),
             {"type": "rule", "title": "Piranti lianan (lainnya)", "rows": [
@@ -180,7 +180,8 @@ T.append({"id": "piranti", "icon": "✏️", "color": "var(--c3)", "title": "Pir
 # 10 ---------------------------------------------------------------- liang lan sebet (LKS Bab 4)
 T.append({"id": "keneh", "icon": "😊", "color": "var(--c2)", "title": "Liang lan Sebet", "sub": "senang dan sedih",
   "cards": [W("liang", "senang", pic="😄", ex="Tiang liang melali ka kebun binatang."), W("sebet", "sedih", pic="😢", ex="Made sebet meongné ilang."),
-            W("gedeg", "marah", pic="😠"), W("jejeh", "takut", pic="😨")],
+            W("gedeg", "marah", pic="😠", ex="Mang Yusa gedeg ejekne teken timpalne."), W("jejeh", "takut", pic="😨", ex="Lampu kamar mandi mati, tiang jejeh."),
+            W("demen", "senang / suka", pic="🥰", ex="Sari demen maan juara.")],
   "quiz": [Q("Maan hadiah (dapat hadiah) 🎁, kenehné …", "liang", ["sebet", "gedeg", "jejeh"], "Dapat hadiah → liang (senang).", "🎁"),
            Q("Meongné ilang (kucingnya hilang), kenehné …", "sebet", ["liang", "gedeg", "jejeh"], "Kucing hilang → sebet (sedih).", "🐈")],
   "quizMix": 2})

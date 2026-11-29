@@ -782,6 +782,442 @@
    "bab": "Bab 3 Bergerak Menggunakan Benda",
    "fromSource": true,
    "id": "k1-pjok-051"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Gerak yang dilakukan tanpa berpindah tempat disebut gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Gerak di tempat = non-lokomotor.",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-052"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Mengayunkan tangan termasuk gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "berpindah tempat"
+   ],
+   "answer": 0,
+   "explain": "Mengayun tangan dilakukan di tempat.",
+   "img": "🙆",
+   "imgSpeak": "",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-053"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Memutar kepala termasuk contoh gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "melompat"
+   ],
+   "answer": 0,
+   "explain": "Memutar kepala = gerak di tempat.",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-054"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Saat senam, kita menggerakkan / memutar badan ke …",
+   "choices": [
+    "kanan dan ke kiri",
+    "atas dan bawah saja",
+    "depan rumah",
+    "sekolah"
+   ],
+   "answer": 0,
+   "explain": "Senam: badan ke kanan dan ke kiri.",
+   "img": "🤸",
+   "imgSpeak": "",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-055"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang termasuk gerak non-lokomotor adalah …",
+   "choices": [
+    "membungkuk dan memutar badan",
+    "berjalan ke sekolah",
+    "berlari",
+    "menendang bola"
+   ],
+   "answer": 0,
+   "explain": "Membungkuk, memutar, mengayun = di tempat.",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-056"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gerak berpindah tempat disebut gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "diam"
+   ],
+   "answer": 0,
+   "explain": "Berpindah tempat = lokomotor.",
+   "img": "🚶",
+   "imgSpeak": "",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-057"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Contoh gerak lokomotor adalah …",
+   "choices": [
+    "berjalan",
+    "memutar kepala",
+    "mengayun tangan",
+    "membungkuk"
+   ],
+   "answer": 0,
+   "explain": "Berjalan = berpindah tempat.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-058"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat kita berjalan dari rumah ke sekolah, kita melakukan gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "senam"
+   ],
+   "answer": 0,
+   "explain": "Berpindah tempat = lokomotor.",
+   "img": "🏫",
+   "imgSpeak": "",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-059"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "… adalah gerakan berpindah tempat dengan langkah perlahan.",
+   "choices": [
+    "Berjalan",
+    "Berlari",
+    "Melompat",
+    "Meloncat"
+   ],
+   "answer": 0,
+   "explain": "Langkah perlahan = berjalan.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-060"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "… adalah gerakan berpindah tempat dengan langkah lebih cepat.",
+   "choices": [
+    "Berlari",
+    "Berjalan",
+    "Merangkak",
+    "Duduk"
+   ],
+   "answer": 0,
+   "explain": "Langkah cepat = berlari.",
+   "img": "🏃",
+   "imgSpeak": "",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-061"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Melompat dilakukan menggunakan … saat bertolak.",
+   "choices": [
+    "dua kaki",
+    "satu kaki",
+    "dua tangan",
+    "kepala"
+   ],
+   "answer": 0,
+   "explain": "Melompat = bertolak dengan dua kaki.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-062"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Meloncat dilakukan menggunakan … secara bergantian.",
+   "choices": [
+    "satu kaki",
+    "dua kaki",
+    "dua tangan",
+    "badan"
+   ],
+   "answer": 0,
+   "explain": "Meloncat = satu kaki bergantian.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-063"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Melompat dan berlari adalah contoh gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "diam"
+   ],
+   "answer": 0,
+   "explain": "Keduanya berpindah tempat.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-064"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Berjalan di garis lurus melatih …",
+   "choices": [
+    "keseimbangan",
+    "kecepatan",
+    "kekuatan tangan",
+    "suara"
+   ],
+   "answer": 0,
+   "explain": "Berjalan di garis lurus = latihan keseimbangan.",
+   "img": "➖🚶",
+   "imgSpeak": "",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-065"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sebelum berolahraga, kita harus melakukan …",
+   "choices": [
+    "pemanasan",
+    "pendinginan",
+    "tidur",
+    "makan banyak"
+   ],
+   "answer": 0,
+   "explain": "Pemanasan dulu agar tidak cedera.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-066"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Setelah berolahraga, kita perlu melakukan …",
+   "choices": [
+    "pendinginan",
+    "pemanasan",
+    "berlari lagi",
+    "lomba"
+   ],
+   "answer": 0,
+   "explain": "Pendinginan setelah olahraga.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-067"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Saat bergerak, kita harus menjaga jarak agar tidak …",
+   "choices": [
+    "bertabrakan",
+    "berkeringat",
+    "senang",
+    "cepat"
+   ],
+   "answer": 0,
+   "explain": "Jaga jarak supaya tidak bertabrakan dengan teman.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-068"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Bermain sambil bergerak membuat tubuh lebih …",
+   "choices": [
+    "kuat dan sehat",
+    "lemah",
+    "sakit",
+    "malas"
+   ],
+   "answer": 0,
+   "explain": "Bergerak membuat tubuh sehat dan kuat.",
+   "img": "💪",
+   "imgSpeak": "",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-069"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Menendang bola adalah contoh gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor",
+    "non-lokomotor",
+    "berjalan"
+   ],
+   "answer": 0,
+   "explain": "Gerak dengan alat (bola) = manipulatif.",
+   "img": "⚽",
+   "imgSpeak": "",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-070"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Untuk bermain sepak bola, kita perlu … bola.",
+   "choices": [
+    "menendang",
+    "memeluk",
+    "menyimpan",
+    "melempar ke atap"
+   ],
+   "answer": 0,
+   "explain": "Sepak bola = menendang bola.",
+   "img": "⚽",
+   "imgSpeak": "",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-071"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Menangkap dan … adalah contoh gerak manipulatif dengan bola.",
+   "choices": [
+    "melempar",
+    "berjalan",
+    "tidur",
+    "memutar kepala"
+   ],
+   "answer": 0,
+   "explain": "Menangkap dan melempar bola = manipulatif.",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-072"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Gerak yang menggunakan alat seperti bola, tali, dan simpai disebut gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor",
+    "non-lokomotor",
+    "berpindah tempat"
+   ],
+   "answer": 0,
+   "explain": "Menggunakan alat = manipulatif.",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-073"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Simpai (hula hoop) dipakai untuk gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor saja",
+    "tidur",
+    "non-lokomotor saja"
+   ],
+   "answer": 0,
+   "explain": "Simpai adalah alat → gerak manipulatif.",
+   "img": "⭕",
+   "imgSpeak": "",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-074"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Gerak berpindah tempat disebut gerak …",
+   "answer": "lokomotor",
+   "accept": [],
+   "explain": "Lokomotor.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-075"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Berjalan di garis lurus melatih …",
+   "answer": "keseimbangan",
+   "accept": [],
+   "explain": "Keseimbangan.",
+   "bab": "Bab 2 Asyiknya Gerak Berpindah Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-076"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Gerak menggunakan alat seperti bola disebut gerak …",
+   "answer": "manipulatif",
+   "accept": [],
+   "explain": "Manipulatif.",
+   "bab": "Bab 3 Bergerak Menggunakan Benda",
+   "fromSource": true,
+   "id": "k1-pjok-077"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Gerak di tempat disebut gerak non …",
+   "answer": "lokomotor",
+   "accept": [],
+   "explain": "Non-lokomotor.",
+   "bab": "Bab 1 Serunya Gerak di Tempat",
+   "fromSource": true,
+   "id": "k1-pjok-078"
   }
  ],
  "semesters": {

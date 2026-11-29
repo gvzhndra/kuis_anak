@@ -4414,6 +4414,271 @@
    "id": "k1-bahasa_bali-266"
   },
   {
+   "level": 1,
+   "ch": 5,
+   "q": "Ane anggon nulis madan …",
+   "choices": [
+    "potlot",
+    "kotak bekel",
+    "garisan",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Untuk menulis = potlot.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-267"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sane kaanggen ngukur garis madan …",
+   "choices": [
+    "garisan",
+    "pengerot",
+    "potlot",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Garisan = penggaris (pengaris).",
+   "img": "📏",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-268"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Pengosok\" artinya …",
+   "choices": [
+    "penghapus",
+    "rautan",
+    "penggaris",
+    "pensil"
+   ],
+   "answer": 0,
+   "explain": "Pengosok = penghapus (pengapus).",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-269"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Garisan\" artinya …",
+   "choices": [
+    "penggaris",
+    "penghapus",
+    "pensil",
+    "tas"
+   ],
+   "answer": 0,
+   "explain": "Garisan = penggaris.",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-270"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ane anggon ngelanyingin potlot madan …",
+   "choices": [
+    "pengerot",
+    "garisan",
+    "kotak pensil",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Rautan pensil = pengerot.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-271"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ane ada di kotak pensil …",
+   "choices": [
+    "pengosok lan potlot",
+    "tas",
+    "jam weker",
+    "sepatu"
+   ],
+   "answer": 0,
+   "explain": "Di kotak pensil ada penghapus dan pensil.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-272"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adi maan hadiah 🎁 rikala ulang tahun, adi merasa …",
+   "choices": [
+    "liang",
+    "sebet",
+    "gedeg",
+    "jejeh"
+   ],
+   "answer": 0,
+   "explain": "Dapat hadiah → liang.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-273"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Yening iraga ulung malaib-laiban, iraga merasa …",
+   "choices": [
+    "sebet",
+    "liang",
+    "demen",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Jatuh saat berlari → sebet (sedih).",
+   "img": "🤕",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-274"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Rikala manjus lampu kamar mandi mati, tiang merasa …",
+   "choices": [
+    "jejeh",
+    "gedeg",
+    "demen",
+    "liang"
+   ],
+   "answer": 0,
+   "explain": "Lampu mati saat mandi → jejeh (takut).",
+   "img": "🚿🌑",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-275"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Sari maan juara rikala lomba, Sari merasa …",
+   "choices": [
+    "demen",
+    "jejeh",
+    "gedeg",
+    "sebet"
+   ],
+   "answer": 0,
+   "explain": "Juara lomba → demen / liang (senang).",
+   "img": "🏆",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-276"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Mang Yusa ejekne teken timpalne, orahanga bokne cara mie. Mang Yusa merasa …",
+   "choices": [
+    "gedeg",
+    "demen",
+    "liang",
+    "jejeh"
+   ],
+   "answer": 0,
+   "explain": "Diejek teman → gedeg (marah).",
+   "img": "😠",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-277"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Jejeh\" artinya …",
+   "choices": [
+    "takut",
+    "senang",
+    "marah",
+    "sedih"
+   ],
+   "answer": 0,
+   "explain": "Jejeh = takut.",
+   "img": "😨",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-278"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Gedeg\" artinya …",
+   "choices": [
+    "marah",
+    "takut",
+    "senang",
+    "malu"
+   ],
+   "answer": 0,
+   "explain": "Gedeg = marah.",
+   "img": "😠",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-279"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Demen\" artinya …",
+   "choices": [
+    "senang / suka",
+    "sedih",
+    "takut",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Demen = senang (sama dengan liang).",
+   "img": "😄",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-280"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Bahasa Bali dari \"paha\" adalah …",
+   "choices": [
+    "pupu",
+    "entud",
+    "batis",
+    "pala"
+   ],
+   "answer": 0,
+   "explain": "Paha = pupu.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-281"
+  },
+  {
    "level": 2,
    "ch": 5,
    "q": "Baca wacana! Dina apa ané sambatanga?",
@@ -4430,7 +4695,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-267"
+   "id": "k1-bahasa_bali-282"
   },
   {
    "level": 2,
@@ -4449,7 +4714,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-268"
+   "id": "k1-bahasa_bali-283"
   },
   {
    "level": 2,
@@ -4468,7 +4733,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-269"
+   "id": "k1-bahasa_bali-284"
   },
   {
    "level": 3,
@@ -4487,7 +4752,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-270"
+   "id": "k1-bahasa_bali-285"
   },
   {
    "level": 3,
@@ -4505,7 +4770,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-271"
+   "id": "k1-bahasa_bali-286"
   }
  ],
  "semesters": {

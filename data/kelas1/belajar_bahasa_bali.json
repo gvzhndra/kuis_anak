@@ -1434,13 +1434,13 @@
      "en": "pengapus",
      "id": "penghapus",
      "svg": "eraser",
-     "note": "anggon ngapus (menghapus)"
+     "note": "anggon ngapus · disebut juga pengosok"
     },
     {
      "en": "pengaris",
      "id": "penggaris",
      "pic": "📏",
-     "note": "anggon ngaris (menggaris)"
+     "note": "anggon ngaris · disebut juga garisan"
     },
     {
      "en": "tas",
@@ -1568,12 +1568,20 @@
     {
      "en": "gedeg",
      "id": "marah",
-     "pic": "😠"
+     "pic": "😠",
+     "ex": "Mang Yusa gedeg ejekne teken timpalne."
     },
     {
      "en": "jejeh",
      "id": "takut",
-     "pic": "😨"
+     "pic": "😨",
+     "ex": "Lampu kamar mandi mati, tiang jejeh."
+    },
+    {
+     "en": "demen",
+     "id": "senang / suka",
+     "pic": "🥰",
+     "ex": "Sari demen maan juara."
     }
    ],
    "quiz": [

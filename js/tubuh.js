@@ -61,4 +61,5 @@
     </svg>`;
   };
   window.BODY_PARTS = Object.keys(PARTS);
+  window.BODY_FIGURE = figure; // gambar anak tanpa penanda (dipakai lembar cetak di buku/_sumber_soal)
 })();

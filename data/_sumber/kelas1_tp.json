@@ -264,6 +264,854 @@
     "mengejek",
     "menyakiti"
    ]
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kitab Ramayana ditulis menggunakan bahasa …",
+   "choices": [
+    "Sanskerta",
+    "Bali",
+    "Inggris",
+    "Jepang"
+   ],
+   "answer": 0,
+   "explain": "Ramayana ditulis dalam bahasa Sanskerta.",
+   "img": "📜",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kitab Ramayana ditulis oleh …",
+   "choices": [
+    "Maharsi Walmiki",
+    "Maharsi Vyasa",
+    "Maharsi Atri",
+    "Dewi Sita"
+   ],
+   "answer": 0,
+   "explain": "Penulis Ramayana adalah Maharsi Walmiki."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Ramayana berasal dari kata \"Rama\" (Sang Rama) dan \"Ayana\" yang berarti …",
+   "choices": [
+    "perjalanan",
+    "persembahan",
+    "perjuangan",
+    "peliharaan"
+   ],
+   "answer": 0,
+   "explain": "Ramayana = perjalanan Sang Rama."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tujuh bagian (bab) dalam kitab Ramayana disebut …",
+   "choices": [
+    "Sapta Kanda",
+    "Sapta Rsi",
+    "Sapta Wara",
+    "Tri Murti"
+   ],
+   "answer": 0,
+   "explain": "Sapta = tujuh, Kanda = bagian."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sang Rama merupakan putra mahkota kerajaan …",
+   "choices": [
+    "Ayodya",
+    "Alengka",
+    "Majapahit",
+    "Astina"
+   ],
+   "answer": 0,
+   "explain": "Rama dari kerajaan Ayodya."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Rahwana menjadi raja di kerajaan …",
+   "choices": [
+    "Alengka",
+    "Ayodya",
+    "Astina",
+    "Kediri"
+   ],
+   "answer": 0,
+   "explain": "Rahwana raja Alengka."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Istri Sang Rama yang setia dan sabar bernama …",
+   "choices": [
+    "Dewi Sita",
+    "Dewi Saraswati",
+    "Dewi Kosalya",
+    "Dewi Kekayi"
+   ],
+   "answer": 0,
+   "explain": "Istri Rama = Dewi Sita."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Ibu Sang Rama bernama …",
+   "choices": [
+    "Dewi Kosalya",
+    "Dewi Kekayi",
+    "Dewi Sumitra",
+    "Dewi Sita"
+   ],
+   "answer": 0,
+   "explain": "Ibu Rama = Dewi Kosalya."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kera putih yang setia membantu Rama bernama …",
+   "choices": [
+    "Hanoman",
+    "Sugriwa",
+    "Subali",
+    "Jatayu"
+   ],
+   "answer": 0,
+   "explain": "Hanoman, si kera putih.",
+   "img": "🐒",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nama jembatan yang dibangun Rama bersama pasukan kera adalah …",
+   "choices": [
+    "Situbanda",
+    "Suramadu",
+    "Ampera",
+    "Barelang"
+   ],
+   "answer": 0,
+   "explain": "Jembatan ke Alengka = Situbanda.",
+   "img": "🌉",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Burung baik hati yang menolong Sita saat dibawa Rahwana bernama …",
+   "choices": [
+    "Jatayu",
+    "Wibhisana",
+    "Hanoman",
+    "Garuda"
+   ],
+   "answer": 0,
+   "explain": "Burung Jatayu menolong Sita.",
+   "img": "🦅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Raja Alengka yang jahat, berkepala banyak, dan menculik Sita yaitu …",
+   "choices": [
+    "Rahwana",
+    "Kumbhakarna",
+    "Wibhisana",
+    "Rama"
+   ],
+   "answer": 0,
+   "explain": "Rahwana menculik Sita.",
+   "img": "👹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Adik Sang Rama yang menemani ke hutan selama 14 tahun bernama …",
+   "choices": [
+    "Laksmana",
+    "Sugriwa",
+    "Bharata",
+    "Hanoman"
+   ],
+   "answer": 0,
+   "explain": "Laksmana menemani Rama ke hutan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Rahwana adalah raja raksasa yang memiliki sifat …",
+   "choices": [
+    "jahat",
+    "baik",
+    "penolong",
+    "jujur"
+   ],
+   "answer": 0,
+   "explain": "Rahwana bersifat jahat (adharma)."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Tokoh Ramayana yang berperilaku Adharma (jahat), kecuali …",
+   "choices": [
+    "Jatayu",
+    "Rahwana",
+    "Kumbhakarna",
+    "Rahwana dan Kumbhakarna"
+   ],
+   "answer": 0,
+   "explain": "Jatayu baik hati (dharma)."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Contoh sikap Dharma yang patut kita teladani yaitu …",
+   "choices": [
+    "jujur dan baik hati",
+    "sombong dan jahat",
+    "rakus dan pemalas",
+    "suka berbohong"
+   ],
+   "answer": 0,
+   "explain": "Dharma = kebaikan."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Tokoh Ramayana yang memiliki sifat baik adalah …",
+   "choices": [
+    "Rama, Sita, Laksmana, Hanoman",
+    "Rahwana",
+    "Rahwana dan Kumbhakarna",
+    "semua raksasa"
+   ],
+   "answer": 0,
+   "explain": "Rama, Sita, Laksmana, dan Hanoman bersifat baik."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Dharma membawa kebaikan, adharma membawa …\"",
+   "choices": [
+    "kehancuran",
+    "kebahagiaan",
+    "hadiah",
+    "kemenangan"
+   ],
+   "answer": 0,
+   "explain": "Adharma membawa kehancuran."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Tujuh bagian kitab Ramayana disebut Sapta …",
+   "answer": "Kanda",
+   "accept": [],
+   "explain": "Sapta Kanda."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Jembatan yang dibangun Rama bersama pasukan kera bernama …",
+   "answer": "Situbanda",
+   "accept": [],
+   "explain": "Situbanda."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Alam semesta beserta isinya diciptakan oleh …",
+   "choices": [
+    "Sang Hyang Widhi",
+    "manusia",
+    "hewan",
+    "dewa"
+   ],
+   "answer": 0,
+   "explain": "Semua diciptakan Sang Hyang Widhi."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Tiga perwujudan Ida Sang Hyang Widhi disebut …",
+   "choices": [
+    "Tri Murti",
+    "Tri Mala",
+    "Tri Kona",
+    "Tri Kaya"
+   ],
+   "answer": 0,
+   "explain": "Tri Murti: Brahma, Wisnu, Siwa."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sang Hyang Widhi sebagai pencipta diwujudkan oleh …",
+   "choices": [
+    "Dewa Brahma",
+    "Dewa Wisnu",
+    "Dewa Siwa",
+    "Dewa Indra"
+   ],
+   "answer": 0,
+   "explain": "Brahma = pencipta."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sang Hyang Widhi sebagai pemelihara diwujudkan oleh …",
+   "choices": [
+    "Dewa Wisnu",
+    "Dewa Brahma",
+    "Dewa Siwa",
+    "Dewa Indra"
+   ],
+   "answer": 0,
+   "explain": "Wisnu = pemelihara."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sang Hyang Widhi sebagai pelebur diwujudkan oleh …",
+   "choices": [
+    "Dewa Siwa",
+    "Dewa Brahma",
+    "Dewa Wisnu",
+    "Dewa Indra"
+   ],
+   "answer": 0,
+   "explain": "Siwa = pelebur."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ciptaan Sang Hyang Widhi dikelompokkan menjadi 2, yaitu …",
+   "choices": [
+    "makhluk hidup dan benda mati",
+    "meja dan kursi",
+    "motor dan mobil",
+    "siang dan malam"
+   ],
+   "answer": 0,
+   "explain": "Makhluk hidup dan benda mati."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Makhluk hidup ciptaan Sang Hyang Widhi adalah …",
+   "choices": [
+    "manusia, hewan, tumbuhan",
+    "manusia, matahari, planet",
+    "batu, tanah, pasir",
+    "hewan, awan, rumah"
+   ],
+   "answer": 0,
+   "explain": "Makhluk hidup: manusia, hewan, tumbuhan."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Makhluk hidup yang paling sempurna karena memiliki akal budhi adalah …",
+   "choices": [
+    "manusia",
+    "hewan",
+    "tumbuhan",
+    "batu"
+   ],
+   "answer": 0,
+   "explain": "Manusia punya akal budhi (idep)."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ciptaan Sang Hyang Widhi yang hidup di air di antaranya …",
+   "choices": [
+    "ikan, buaya, udang",
+    "burung, kupu-kupu, capung",
+    "sapi, kambing, kerbau",
+    "ayam, bebek, angsa"
+   ],
+   "answer": 0,
+   "explain": "Hidup di air: ikan, buaya, udang.",
+   "img": "🐟",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Makhluk hidup ciptaan Sang Hyang Widhi yang hidup di darat adalah …",
+   "choices": [
+    "sapi",
+    "ikan",
+    "udang",
+    "kepiting"
+   ],
+   "answer": 0,
+   "explain": "Sapi hidup di darat.",
+   "img": "🐄",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Benda mati ciptaan Sang Hyang Widhi yaitu …",
+   "choices": [
+    "bulan, batu dan pasir",
+    "meja, pohon dan buku",
+    "motor, mobil dan sepeda",
+    "kursi dan lemari"
+   ],
+   "answer": 0,
+   "explain": "Bulan, batu, pasir = benda mati ciptaan Tuhan."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Benda mati ciptaan Sang Hyang Widhi adalah …",
+   "choices": [
+    "gunung",
+    "meja",
+    "sepeda",
+    "lemari"
+   ],
+   "answer": 0,
+   "explain": "Gunung diciptakan Sang Hyang Widhi; meja dan sepeda buatan manusia.",
+   "img": "🏔️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Benda mati karya (buatan) manusia adalah …",
+   "choices": [
+    "lemari",
+    "matahari",
+    "bulan",
+    "gunung"
+   ],
+   "answer": 0,
+   "explain": "Lemari dibuat manusia."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kelompok tumbuhan berbuah, kecuali …",
+   "choices": [
+    "pohon cemara",
+    "pohon mangga",
+    "pohon rambutan",
+    "pohon jeruk"
+   ],
+   "answer": 0,
+   "explain": "Cemara tidak berbuah untuk dimakan."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kelompok tumbuhan yang menghasilkan buah yaitu …",
+   "choices": [
+    "pohon mangga",
+    "pohon beringin",
+    "pohon cemara",
+    "rumput"
+   ],
+   "answer": 0,
+   "explain": "Mangga berbuah.",
+   "img": "🥭",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Menyiram bunga adalah sikap menyayangi …",
+   "choices": [
+    "tumbuhan",
+    "hewan",
+    "manusia",
+    "batu"
+   ],
+   "answer": 0,
+   "explain": "Menyiram = menyayangi tumbuhan.",
+   "img": "🌸",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Cara menyayangi hewan adalah …",
+   "choices": [
+    "memberi makan hewan",
+    "memukul hewan",
+    "menendang hewan",
+    "menangkap kupu-kupu"
+   ],
+   "answer": 0,
+   "explain": "Sayangi hewan dengan memberi makan.",
+   "img": "🐈",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Cara menyayangi manusia dan diri sendiri yaitu …",
+   "choices": [
+    "saling menghormati / rukun dengan teman",
+    "saling mengejek",
+    "berkelahi",
+    "merusak pohon"
+   ],
+   "answer": 0,
+   "explain": "Rukun dan saling menghormati."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Gambar berikut menyayangi ciptaan Sang Hyang Widhi, kecuali …",
+   "choices": [
+    "anak berkelahi",
+    "anak memberi makan kucing",
+    "anak menyiram pohon",
+    "anak menjaga kebersihan pura"
+   ],
+   "answer": 0,
+   "explain": "Berkelahi tidak menyayangi sesama.",
+   "img": "👦🤜👦",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Sikap yang tidak menyayangi ciptaan Sang Hyang Widhi adalah …",
+   "choices": [
+    "memetik bunga sembarangan",
+    "menyiram tanaman",
+    "memberi makan hewan",
+    "membersihkan lingkungan"
+   ],
+   "answer": 0,
+   "explain": "Memetik bunga sembarangan = tidak menyayangi."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Membuang sampah ke sungai termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "menjaga lingkungan",
+    "Subha Karma"
+   ],
+   "answer": 0,
+   "explain": "Sungai jadi kotor.",
+   "img": "🗑️🏞️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Tiga perwujudan Ida Sang Hyang Widhi disebut Tri …",
+   "answer": "Murti",
+   "accept": [],
+   "explain": "Tri Murti."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Sang Hyang Widhi sebagai pencipta diwujudkan oleh Dewa …",
+   "answer": "Brahma",
+   "accept": [],
+   "explain": "Brahma = pencipta."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Sang Hyang Widhi sebagai pelebur diwujudkan oleh Dewa …",
+   "answer": "Siwa",
+   "accept": [
+    "Syiwa"
+   ],
+   "explain": "Siwa = pelebur."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Sebutkan Tri Murti dan tugasnya!",
+   "answer": "Brahma pencipta, Wisnu pemelihara, Siwa pelebur.",
+   "keywords": [
+    "brahma",
+    "wisnu",
+    "siwa",
+    "pencipta",
+    "pemelihara",
+    "pelebur"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Tiga perilaku yang harus disucikan disebut …",
+   "choices": [
+    "Tri Kaya Parisudha",
+    "Tri Murti",
+    "Tri Mala",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Tri Kaya Parisudha: pikiran, perkataan, perbuatan yang baik."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Pikiran yang baik dan suci disebut … Parisudha.",
+   "choices": [
+    "Manacika",
+    "Wacika",
+    "Kayika",
+    "Moha"
+   ],
+   "answer": 0,
+   "explain": "Manacika = pikiran yang baik.",
+   "img": "💭",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ucapan / perkataan yang baik disebut … Parisudha.",
+   "choices": [
+    "Wacika",
+    "Manacika",
+    "Kayika",
+    "Mada"
+   ],
+   "answer": 0,
+   "explain": "Wacika = ucapan yang baik.",
+   "img": "💬",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Perbuatan yang baik disebut … Parisudha.",
+   "choices": [
+    "Kayika",
+    "Manacika",
+    "Wacika",
+    "Kasmala"
+   ],
+   "answer": 0,
+   "explain": "Kayika = perbuatan yang baik.",
+   "img": "🤝",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Menolong teman yang terjatuh merupakan contoh … Parisudha.",
+   "choices": [
+    "Kayika",
+    "Manacika",
+    "Wacika",
+    "Moha"
+   ],
+   "answer": 0,
+   "explain": "Menolong = perbuatan baik (Kayika)."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengucapkan salam \"Om Swastyastu\" merupakan contoh … Parisudha.",
+   "choices": [
+    "Wacika",
+    "Manacika",
+    "Kayika",
+    "Mada"
+   ],
+   "answer": 0,
+   "explain": "Salam = ucapan baik (Wacika).",
+   "img": "🙏",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Berdoa dengan sungguh-sungguh / memikirkan hal-hal baik termasuk …",
+   "choices": [
+    "Manacika",
+    "Wacika",
+    "Kayika",
+    "Kasmala"
+   ],
+   "answer": 0,
+   "explain": "Pikiran baik = Manacika."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengucapkan kata terima kasih termasuk …",
+   "choices": [
+    "Wacika",
+    "Manacika",
+    "Kayika",
+    "Moha"
+   ],
+   "answer": 0,
+   "explain": "Ucapan baik = Wacika."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Belajar dengan rajin termasuk …",
+   "choices": [
+    "Kayika",
+    "Manacika",
+    "Wacika",
+    "Mada"
+   ],
+   "answer": 0,
+   "explain": "Perbuatan baik = Kayika.",
+   "img": "📖",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Tiga perilaku kotor yang harus dihindari disebut …",
+   "choices": [
+    "Tri Mala",
+    "Tri Murti",
+    "Tri Kaya Parisudha",
+    "Tri Kona"
+   ],
+   "answer": 0,
+   "explain": "Tri Mala: Moha, Mada, Kasmala."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Memiliki sifat iri hati dan sombong adalah contoh perilaku …",
+   "choices": [
+    "Moha",
+    "Mada",
+    "Kasmala",
+    "Wacika"
+   ],
+   "answer": 0,
+   "explain": "Moha = pikiran kotor (iri, sombong)."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Perkataan yang kotor disebut …",
+   "choices": [
+    "Mada",
+    "Moha",
+    "Kasmala",
+    "Manacika"
+   ],
+   "answer": 0,
+   "explain": "Mada = perkataan kotor."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Kasmala adalah … yang kotor atau tidak baik.",
+   "choices": [
+    "perbuatan",
+    "pikiran",
+    "perkataan",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Kasmala = perbuatan kotor."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Contoh yang termasuk Tri Kaya Parisudha adalah …",
+   "choices": [
+    "berbicara dengan sopan",
+    "berteriak dan bertengkar",
+    "menonton TV sepanjang hari",
+    "berbicara kasar"
+   ],
+   "answer": 0,
+   "explain": "Sopan = Wacika."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Contoh yang tidak termasuk Tri Kaya Parisudha adalah …",
+   "choices": [
+    "berteriak dan bertengkar",
+    "sembahyang dengan tulus",
+    "memikirkan hal-hal baik",
+    "berbicara dengan sopan"
+   ],
+   "answer": 0,
+   "explain": "Bertengkar bukan perilaku baik."
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Pikiran yang baik disebut … Parisudha.",
+   "answer": "Manacika",
+   "accept": [],
+   "explain": "Manacika."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Ucapan yang baik disebut … Parisudha.",
+   "answer": "Wacika",
+   "accept": [],
+   "explain": "Wacika."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Perbuatan yang baik disebut … Parisudha.",
+   "answer": "Kayika",
+   "accept": [],
+   "explain": "Kayika."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Tiga perilaku kotor disebut Tri …",
+   "answer": "Mala",
+   "accept": [],
+   "explain": "Tri Mala."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan bagian-bagian Tri Kaya Parisudha!",
+   "answer": "Manacika (pikiran baik), Wacika (ucapan baik), Kayika (perbuatan baik).",
+   "keywords": [
+    "manacika",
+    "wacika",
+    "kayika"
+   ]
   }
  ],
  "bahasa_bali": [
@@ -3256,6 +4104,226 @@
    "explain": "Sedih = sebet."
   },
   {
+   "level": 1,
+   "ch": 5,
+   "q": "Ane anggon nulis madan …",
+   "choices": [
+    "potlot",
+    "kotak bekel",
+    "garisan",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Untuk menulis = potlot.",
+   "img": "✏️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Piranti sane kaanggen ngukur garis madan …",
+   "choices": [
+    "garisan",
+    "pengerot",
+    "potlot",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Garisan = penggaris (pengaris).",
+   "img": "📏",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Pengosok\" artinya …",
+   "choices": [
+    "penghapus",
+    "rautan",
+    "penggaris",
+    "pensil"
+   ],
+   "answer": 0,
+   "explain": "Pengosok = penghapus (pengapus).",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "\"Garisan\" artinya …",
+   "choices": [
+    "penggaris",
+    "penghapus",
+    "pensil",
+    "tas"
+   ],
+   "answer": 0,
+   "explain": "Garisan = penggaris.",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ane anggon ngelanyingin potlot madan …",
+   "choices": [
+    "pengerot",
+    "garisan",
+    "kotak pensil",
+    "pengosok"
+   ],
+   "answer": 0,
+   "explain": "Rautan pensil = pengerot."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ane ada di kotak pensil …",
+   "choices": [
+    "pengosok lan potlot",
+    "tas",
+    "jam weker",
+    "sepatu"
+   ],
+   "answer": 0,
+   "explain": "Di kotak pensil ada penghapus dan pensil.",
+   "img": "✏️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adi maan hadiah 🎁 rikala ulang tahun, adi merasa …",
+   "choices": [
+    "liang",
+    "sebet",
+    "gedeg",
+    "jejeh"
+   ],
+   "answer": 0,
+   "explain": "Dapat hadiah → liang."
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Yening iraga ulung malaib-laiban, iraga merasa …",
+   "choices": [
+    "sebet",
+    "liang",
+    "demen",
+    "gedeg"
+   ],
+   "answer": 0,
+   "explain": "Jatuh saat berlari → sebet (sedih).",
+   "img": "🤕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Rikala manjus lampu kamar mandi mati, tiang merasa …",
+   "choices": [
+    "jejeh",
+    "gedeg",
+    "demen",
+    "liang"
+   ],
+   "answer": 0,
+   "explain": "Lampu mati saat mandi → jejeh (takut).",
+   "img": "🚿🌑",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Sari maan juara rikala lomba, Sari merasa …",
+   "choices": [
+    "demen",
+    "jejeh",
+    "gedeg",
+    "sebet"
+   ],
+   "answer": 0,
+   "explain": "Juara lomba → demen / liang (senang).",
+   "img": "🏆",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Mang Yusa ejekne teken timpalne, orahanga bokne cara mie. Mang Yusa merasa …",
+   "choices": [
+    "gedeg",
+    "demen",
+    "liang",
+    "jejeh"
+   ],
+   "answer": 0,
+   "explain": "Diejek teman → gedeg (marah).",
+   "img": "😠",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Jejeh\" artinya …",
+   "choices": [
+    "takut",
+    "senang",
+    "marah",
+    "sedih"
+   ],
+   "answer": 0,
+   "explain": "Jejeh = takut.",
+   "img": "😨",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Gedeg\" artinya …",
+   "choices": [
+    "marah",
+    "takut",
+    "senang",
+    "malu"
+   ],
+   "answer": 0,
+   "explain": "Gedeg = marah.",
+   "img": "😠",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "\"Demen\" artinya …",
+   "choices": [
+    "senang / suka",
+    "sedih",
+    "takut",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Demen = senang (sama dengan liang).",
+   "img": "😄",
+   "imgSpeak": "",
+   "choiceLang": "id"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Bahasa Bali dari \"paha\" adalah …",
+   "choices": [
+    "pupu",
+    "entud",
+    "batis",
+    "pala"
+   ],
+   "answer": 0,
+   "explain": "Paha = pupu."
+  },
+  {
    "level": 2,
    "ch": 5,
    "q": "Baca wacana! Dina apa ané sambatanga?",
@@ -5901,6 +6969,256 @@
    "explain": "Aturan di rumah dibuat oleh orang tua."
   },
   {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita bermain di tempat yang …",
+   "choices": [
+    "aman",
+    "berbahaya",
+    "kotor",
+    "ramai kendaraan"
+   ],
+   "answer": 0,
+   "explain": "Bermain di tempat yang aman.",
+   "img": "🛝",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Tempat bermain harus selalu …",
+   "choices": [
+    "bersih",
+    "kotor",
+    "gelap",
+    "berantakan"
+   ],
+   "answer": 0,
+   "explain": "Tempat bermain harus bersih."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita tidak boleh bermain di tengah …",
+   "choices": [
+    "jalan raya",
+    "taman",
+    "halaman rumah",
+    "lapangan sekolah"
+   ],
+   "answer": 0,
+   "explain": "Bermain di jalan raya berbahaya.",
+   "img": "🚗",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Taman adalah tempat yang cocok untuk …",
+   "choices": [
+    "bermain",
+    "tidur",
+    "mandi",
+    "memasak"
+   ],
+   "answer": 0,
+   "explain": "Taman cocok untuk bermain.",
+   "img": "🌳",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Saat bermain, kita harus berhati- …",
+   "choices": [
+    "hati",
+    "hati sedih",
+    "senang saja",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Bermain dengan berhati-hati."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sebelum bermain, kita harus melihat keadaan di sekitar agar tetap …",
+   "choices": [
+    "aman",
+    "kotor",
+    "basah",
+    "gelap"
+   ],
+   "answer": 0,
+   "explain": "Perhatikan sekitar supaya aman."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kita tidak boleh bermain di tempat yang …",
+   "choices": [
+    "berbahaya / tidak aman",
+    "bersih",
+    "aman",
+    "luas"
+   ],
+   "answer": 0,
+   "explain": "Jauhi tempat berbahaya, misalnya jalan raya, sungai, dan dekat kabel listrik."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tempat bermain yang bersih membuat kita merasa …",
+   "choices": [
+    "senang dan nyaman",
+    "sedih",
+    "takut",
+    "jijik"
+   ],
+   "answer": 0,
+   "explain": "Tempat bersih → senang."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain bersama teman harus saling …",
+   "choices": [
+    "menghormati / menjaga",
+    "mengejek",
+    "merebut mainan",
+    "memukul"
+   ],
+   "answer": 0,
+   "explain": "Saling menghormati saat bermain."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pohon menjadi penghasil …",
+   "choices": [
+    "oksigen (udara bersih)",
+    "sampah",
+    "asap",
+    "debu"
+   ],
+   "answer": 0,
+   "explain": "Pohon menghasilkan oksigen.",
+   "img": "🌳",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Air dari rumah mengalir melalui …",
+   "choices": [
+    "selokan",
+    "jendela",
+    "atap",
+    "kasur"
+   ],
+   "answer": 0,
+   "explain": "Air dari rumah mengalir lewat selokan."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Alat yang digunakan untuk menyapu halaman rumah adalah …",
+   "choices": [
+    "sapu lidi",
+    "kemoceng",
+    "ember",
+    "kain lap"
+   ],
+   "answer": 0,
+   "explain": "Halaman disapu dengan sapu lidi."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Membakar sampah dapat mencemari …",
+   "choices": [
+    "lingkungan (udara)",
+    "sesak nafas",
+    "selokan",
+    "pakaian"
+   ],
+   "answer": 0,
+   "explain": "Asap sampah mencemari lingkungan."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ibu sedang membersihkan rumah. Rani ingin bermain. Sikap Rani sebaiknya …",
+   "choices": [
+    "membantu Ibu terlebih dahulu",
+    "membiarkan Ibu bekerja sendiri",
+    "pergi bermain tanpa izin",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Bantu Ibu dulu, baru bermain."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Air selokan depan rumah Budi meluap karena tersumbat sampah. Agar tidak terulang, keluarga Budi sebaiknya …",
+   "choices": [
+    "membersihkan selokan secara rutin",
+    "membuang sampah ke selokan",
+    "membiarkan sampah menumpuk",
+    "menutup selokan"
+   ],
+   "answer": 0,
+   "explain": "Bersihkan selokan secara rutin."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Kegiatan membersihkan lingkungan yang dilakukan bersama-sama disebut …",
+   "choices": [
+    "kerja bakti / gotong royong",
+    "lomba",
+    "upacara",
+    "piket sendiri"
+   ],
+   "answer": 0,
+   "explain": "Bersama-sama = gotong royong / kerja bakti.",
+   "img": "🧹👫",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita bermain di tempat yang …",
+   "answer": "aman",
+   "accept": [],
+   "explain": "Bermain di tempat yang aman."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Pohon menjadi penghasil …",
+   "answer": "oksigen",
+   "accept": [
+    "udara bersih",
+    "udara"
+   ],
+   "explain": "Pohon menghasilkan oksigen."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Air dari rumah mengalir melalui …",
+   "answer": "selokan",
+   "accept": [
+    "got"
+   ],
+   "explain": "Selokan."
+  },
+  {
    "level": 3,
    "ch": 2,
    "type": "uraian",
@@ -5946,6 +7264,363 @@
     "menanam",
     "membersihkan"
    ]
+  }
+ ],
+ "pjok": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Gerak yang dilakukan tanpa berpindah tempat disebut gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Gerak di tempat = non-lokomotor."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Mengayunkan tangan termasuk gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "berpindah tempat"
+   ],
+   "answer": 0,
+   "explain": "Mengayun tangan dilakukan di tempat.",
+   "img": "🙆",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Memutar kepala termasuk contoh gerak …",
+   "choices": [
+    "non-lokomotor",
+    "lokomotor",
+    "manipulatif",
+    "melompat"
+   ],
+   "answer": 0,
+   "explain": "Memutar kepala = gerak di tempat."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Saat senam, kita menggerakkan / memutar badan ke …",
+   "choices": [
+    "kanan dan ke kiri",
+    "atas dan bawah saja",
+    "depan rumah",
+    "sekolah"
+   ],
+   "answer": 0,
+   "explain": "Senam: badan ke kanan dan ke kiri.",
+   "img": "🤸",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Yang termasuk gerak non-lokomotor adalah …",
+   "choices": [
+    "membungkuk dan memutar badan",
+    "berjalan ke sekolah",
+    "berlari",
+    "menendang bola"
+   ],
+   "answer": 0,
+   "explain": "Membungkuk, memutar, mengayun = di tempat."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gerak berpindah tempat disebut gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "diam"
+   ],
+   "answer": 0,
+   "explain": "Berpindah tempat = lokomotor.",
+   "img": "🚶",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Contoh gerak lokomotor adalah …",
+   "choices": [
+    "berjalan",
+    "memutar kepala",
+    "mengayun tangan",
+    "membungkuk"
+   ],
+   "answer": 0,
+   "explain": "Berjalan = berpindah tempat."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat kita berjalan dari rumah ke sekolah, kita melakukan gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "senam"
+   ],
+   "answer": 0,
+   "explain": "Berpindah tempat = lokomotor.",
+   "img": "🏫",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "… adalah gerakan berpindah tempat dengan langkah perlahan.",
+   "choices": [
+    "Berjalan",
+    "Berlari",
+    "Melompat",
+    "Meloncat"
+   ],
+   "answer": 0,
+   "explain": "Langkah perlahan = berjalan."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "… adalah gerakan berpindah tempat dengan langkah lebih cepat.",
+   "choices": [
+    "Berlari",
+    "Berjalan",
+    "Merangkak",
+    "Duduk"
+   ],
+   "answer": 0,
+   "explain": "Langkah cepat = berlari.",
+   "img": "🏃",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Melompat dilakukan menggunakan … saat bertolak.",
+   "choices": [
+    "dua kaki",
+    "satu kaki",
+    "dua tangan",
+    "kepala"
+   ],
+   "answer": 0,
+   "explain": "Melompat = bertolak dengan dua kaki."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Meloncat dilakukan menggunakan … secara bergantian.",
+   "choices": [
+    "satu kaki",
+    "dua kaki",
+    "dua tangan",
+    "badan"
+   ],
+   "answer": 0,
+   "explain": "Meloncat = satu kaki bergantian."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Melompat dan berlari adalah contoh gerak …",
+   "choices": [
+    "lokomotor",
+    "non-lokomotor",
+    "manipulatif",
+    "diam"
+   ],
+   "answer": 0,
+   "explain": "Keduanya berpindah tempat."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Berjalan di garis lurus melatih …",
+   "choices": [
+    "keseimbangan",
+    "kecepatan",
+    "kekuatan tangan",
+    "suara"
+   ],
+   "answer": 0,
+   "explain": "Berjalan di garis lurus = latihan keseimbangan.",
+   "img": "➖🚶",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Sebelum berolahraga, kita harus melakukan …",
+   "choices": [
+    "pemanasan",
+    "pendinginan",
+    "tidur",
+    "makan banyak"
+   ],
+   "answer": 0,
+   "explain": "Pemanasan dulu agar tidak cedera."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Setelah berolahraga, kita perlu melakukan …",
+   "choices": [
+    "pendinginan",
+    "pemanasan",
+    "berlari lagi",
+    "lomba"
+   ],
+   "answer": 0,
+   "explain": "Pendinginan setelah olahraga."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Saat bergerak, kita harus menjaga jarak agar tidak …",
+   "choices": [
+    "bertabrakan",
+    "berkeringat",
+    "senang",
+    "cepat"
+   ],
+   "answer": 0,
+   "explain": "Jaga jarak supaya tidak bertabrakan dengan teman."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Bermain sambil bergerak membuat tubuh lebih …",
+   "choices": [
+    "kuat dan sehat",
+    "lemah",
+    "sakit",
+    "malas"
+   ],
+   "answer": 0,
+   "explain": "Bergerak membuat tubuh sehat dan kuat.",
+   "img": "💪",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Menendang bola adalah contoh gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor",
+    "non-lokomotor",
+    "berjalan"
+   ],
+   "answer": 0,
+   "explain": "Gerak dengan alat (bola) = manipulatif.",
+   "img": "⚽",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Untuk bermain sepak bola, kita perlu … bola.",
+   "choices": [
+    "menendang",
+    "memeluk",
+    "menyimpan",
+    "melempar ke atap"
+   ],
+   "answer": 0,
+   "explain": "Sepak bola = menendang bola.",
+   "img": "⚽",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Menangkap dan … adalah contoh gerak manipulatif dengan bola.",
+   "choices": [
+    "melempar",
+    "berjalan",
+    "tidur",
+    "memutar kepala"
+   ],
+   "answer": 0,
+   "explain": "Menangkap dan melempar bola = manipulatif."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Gerak yang menggunakan alat seperti bola, tali, dan simpai disebut gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor",
+    "non-lokomotor",
+    "berpindah tempat"
+   ],
+   "answer": 0,
+   "explain": "Menggunakan alat = manipulatif."
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Simpai (hula hoop) dipakai untuk gerak …",
+   "choices": [
+    "manipulatif",
+    "lokomotor saja",
+    "tidur",
+    "non-lokomotor saja"
+   ],
+   "answer": 0,
+   "explain": "Simpai adalah alat → gerak manipulatif.",
+   "img": "⭕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Gerak berpindah tempat disebut gerak …",
+   "answer": "lokomotor",
+   "accept": [],
+   "explain": "Lokomotor."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Berjalan di garis lurus melatih …",
+   "answer": "keseimbangan",
+   "accept": [],
+   "explain": "Keseimbangan."
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Gerak menggunakan alat seperti bola disebut gerak …",
+   "answer": "manipulatif",
+   "accept": [],
+   "explain": "Manipulatif."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Gerak di tempat disebut gerak non …",
+   "answer": "lokomotor",
+   "accept": [],
+   "explain": "Non-lokomotor."
   }
  ],
  "bahasa_indonesia": [

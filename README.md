@@ -106,7 +106,7 @@ data/kelas3/*.json    bank soal kelas 3
 backend/Code.gs       backend Google Apps Script
 data/_sumber/*.txt    sumber soal tambahan dalam format ringkas (lihat di bawah)
 tools/build_bank.py   mengubah data/_sumber/*.txt → data/kelasN/*.json
-buku/                 PDF buku siswa (lokal saja)
+buku/                 lokal saja: kelas1/ & kelas3/ → per mapel (buku siswa + PDF soal cetak ulang), _sumber_soal/ (HTML sumber soal)
 ```
 
 ## Mengubah / menambah soal
