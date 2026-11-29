@@ -22,6 +22,7 @@
     if (o.shape) return `<svg class="vis" viewBox="0 0 100 100" aria-hidden="true"><g fill="#4CC9F0" stroke="#2B2D42" stroke-width="4" stroke-linejoin="round">${SHAPES[o.shape] || ""}</g></svg>`;
     if (o.svg) return `<svg class="vis" viewBox="0 0 100 100" aria-hidden="true">${SVGS[o.svg] || ""}</svg>`;
     if (o.color) return `<span class="vis swatch" style="background:${o.color}"></span>`;
+    if (o.body && window.BODY_SVG) return `<span class="vis bodyvis">${window.BODY_SVG(o.body)}</span>`; // gambar tubuh + panah (js/tubuh.js)
     if (o.pic || o.img) {
       const e = o.pic || o.img, n = (e.match(/\p{Extended_Pictographic}/gu) || []).length;
       const em = `<span class="vis emo${n > 1 ? " multi" : ""}">${e}</span>`;
@@ -30,7 +31,7 @@
     }
     return "";
   }
-  const hasVis = o => o && (o.shape || o.svg || o.color || o.pic || o.img);
+  const hasVis = o => o && (o.shape || o.svg || o.color || o.body || o.pic || o.img);
   // kalimat campuran: bagian dalam tanda kutip dibacakan dengan suara bahasa materi (mis. Inggris)
   function mixedParts(text, lang) {
     return String(text).split(/"([^"]+)"/).map((t, i) => ({ text: t, lang: i % 2 ? lang : "id" })).filter(p => p.text.trim());
@@ -156,7 +157,7 @@
           <button class="btn ${last ? "green" : "blue"} press" id="next">${last ? "Selesai ✅" : "Lanjut ▶"}</button></div>`, "wide");
         on("#back", () => topic(t));
         on("#prev", () => { if (i) { i--; render(); } });
-        on("#next", () => { if (last) return doneScreen(t, "cards", "📖", "Kartu selesai!", "Sekarang kita main cocokkan, yuk!"); i++; render(); });
+        on("#next", () => { if (last) return doneScreen(t, "cards", "📖", "Kartu selesai!", stepsOf(t)[1] ? `Sekarang: ${stepsOf(t)[1].ic} ${stepsOf(t)[1].name}, yuk!` : "Hebat!"); i++; render(); });
         on("#card", () => sayCard(c));
         on("#ex", () => speak([{ text: c.ex, lang: LANG }]));
         on("[data-row]", e => speak([{ text: c.rows[+e.currentTarget.dataset.row].b, lang: LANG }]));
@@ -337,7 +338,7 @@
         const others = shuffle(ws.filter(x => x !== c && x.en !== c.en)).slice(0, 3);
         if (others.length < 3) return;
         if (k % 2 === 0) auto.push({ q: "Dengarkan, lalu pilih gambarnya!", sayEn: c.en, choices: [c, ...others], answer: 0, explain: `${c.en} = ${c.id}.` });
-        else auto.push({ q: LANG === "en" ? "Bahasa Inggris dari gambar ini adalah …" : "Nama gambar ini adalah …", vis: c, choices: [c.en, ...others.map(x => x.en)], answer: 0, explain: `${c.en} = ${c.id}.` });
+        else auto.push({ q: LANG === "en" ? "Bahasa Inggris dari gambar ini adalah …" : L.langName ? `Bahasa ${L.langName} dari gambar ini adalah …` : "Nama gambar ini adalah …", vis: c, choices: [c.en, ...others.map(x => x.en)], answer: 0, explain: `${c.en} = ${c.id}.` });
       });
       return shuffle(hand.concat(auto)).map(q => {
         const idx = shuffle(q.choices.map((_, k) => k));

@@ -2,6 +2,7 @@
  "subject": "Bahasa Bali",
  "icon": "🌺",
  "source": "Muatan lokal Bahasa Bali Kelas I (materi umum kurikulum Bahasa Bali, bukan dari SIBI) — mohon dicocokkan dengan buku sekolah",
+ "lessons": "belajar_bahasa_bali",
  "chapters": [
   "Bab 1 Pangastungkara & Kulawarga",
   "Bab 2 Wilangan (Angka)",
@@ -108,13 +109,13 @@
    "bab": "Kulawarga",
    "q": "Bahasa Bali dari \"ibu\" adalah …",
    "choices": [
-    "meme",
+    "mémé",
     "bapa",
     "pekak",
     "beli"
    ],
    "answer": 0,
-   "explain": "Ibu = meme.",
+   "explain": "Ibu = mémé.",
    "id": "k1-bahasa_bali-007",
    "ch": 1
   },
@@ -124,7 +125,7 @@
    "q": "Bahasa Bali dari \"ayah\" adalah …",
    "choices": [
     "bapa",
-    "meme",
+    "mémé",
     "dadong",
     "adi"
    ],
@@ -185,7 +186,7 @@
    "q": "Angka 7 dalam bahasa Bali adalah …",
    "choices": [
     "pitu",
-    "nem",
+    "nenem",
     "kutus",
     "sia"
    ],
@@ -218,7 +219,7 @@
    "choices": [
     "batis",
     "lima",
-    "sirah",
+    "duur",
     "bibih"
    ],
    "answer": 0,
@@ -311,7 +312,7 @@
    "choices": [
     "lima",
     "papat",
-    "nem",
+    "nenem",
     "pitu"
    ],
    "answer": 0,
@@ -342,8 +343,8 @@
    "choices": [
     "dadong",
     "pekak",
-    "meme",
-    "mbok"
+    "mémé",
+    "embok"
    ],
    "answer": 0,
    "explain": "Nenek = dadong.",
@@ -357,11 +358,11 @@
    "choices": [
     "adi",
     "beli",
-    "mbok",
+    "embok",
     "bapa"
    ],
    "answer": 0,
-   "explain": "Adik = adi. Kakak laki-laki = beli, kakak perempuan = mbok.",
+   "explain": "Adik = adi. Kakak laki-laki = beli, kakak perempuan = embok.",
    "id": "k1-bahasa_bali-023",
    "ch": 1
   },
@@ -451,7 +452,7 @@
     "sia",
     "kutus",
     "dasa",
-    "nem"
+    "nenem"
    ],
    "answer": 0,
    "explain": "9 = sia.",
@@ -527,9 +528,11 @@
    "ch": 1,
    "type": "input",
    "q": "Bahasa Bali dari \"ibu\" adalah …",
-   "answer": "meme",
-   "accept": [],
-   "explain": "Ibu = meme.",
+   "answer": "mémé",
+   "accept": [
+    "meme"
+   ],
+   "explain": "Ibu = mémé.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
    "id": "k1-bahasa_bali-034"
@@ -563,9 +566,10 @@
    "ch": 1,
    "type": "uraian",
    "q": "Sebutkan anggota keluargamu dalam bahasa Bali!",
-   "answer": "Bapa (ayah), meme (ibu), pekak (kakek), dadong (nenek), beli/mbok (kakak), adi (adik).",
+   "answer": "Bapa (ayah), mémé (ibu), pekak (kakek), dadong (nenek), beli/embok (kakak), adi (adik).",
    "keywords": [
     "bapa",
+    "mémé",
     "meme",
     "pekak",
     "dadong"
@@ -579,13 +583,13 @@
    "ch": 2,
    "q": "Angka 6 dalam bahasa Bali adalah …",
    "choices": [
-    "nem",
+    "nenem",
     "lima",
     "pitu",
     "papat"
    ],
    "answer": 0,
-   "explain": "6 = nem.",
+   "explain": "6 = nenem.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
    "id": "k1-bahasa_bali-038"
@@ -678,7 +682,7 @@
   {
    "level": 1,
    "ch": 3,
-   "q": "\"Mata\" dalam bahasa Bali artinya …",
+   "q": "\"Paningalan\" artinya …",
    "choices": [
     "mata",
     "telinga",
@@ -686,7 +690,7 @@
     "mulut"
    ],
    "answer": 0,
-   "explain": "Mata = mata.",
+   "explain": "Paningalan = mata.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
    "id": "k1-bahasa_bali-045"
@@ -890,8 +894,2137 @@
   },
   {
    "level": 1,
+   "ch": 1,
+   "q": "\"Mémé\" artinya …",
+   "choices": [
+    "ibu",
+    "saya",
+    "adik",
+    "saudara"
+   ],
+   "answer": 0,
+   "explain": "Mémé = ibu. Alusné: biang.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-059"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Bapa\" artinya …",
+   "choices": [
+    "ayah",
+    "kakak laki-laki",
+    "kakek",
+    "teman"
+   ],
+   "answer": 0,
+   "explain": "Bapa = ayah. Alusné: aji.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-060"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Tiang\" artinya …",
+   "choices": [
+    "saya",
+    "kakak perempuan",
+    "nenek",
+    "ibu"
+   ],
+   "answer": 0,
+   "explain": "Tiang = saya. Alusné: titiang.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-061"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Embok\" artinya …",
+   "choices": [
+    "kakak perempuan",
+    "kakek",
+    "teman",
+    "saya"
+   ],
+   "answer": 0,
+   "explain": "Embok = kakak perempuan. Alusné: raka.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-062"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Adi\" artinya …",
+   "choices": [
+    "adik",
+    "nenek",
+    "ibu",
+    "kakak laki-laki"
+   ],
+   "answer": 0,
+   "explain": "Adi = adik. Alusné: rai.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-063"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Dadong\" artinya …",
+   "choices": [
+    "nenek",
+    "teman",
+    "saya",
+    "adik"
+   ],
+   "answer": 0,
+   "explain": "Dadong = nenek. Alusné: niang.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-064"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Nyama\" artinya …",
+   "choices": [
+    "saudara",
+    "ibu",
+    "kakak laki-laki",
+    "kakek"
+   ],
+   "answer": 0,
+   "explain": "Nyama = saudara. Alusné: semeton.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-065"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Timpal\" artinya …",
+   "choices": [
+    "teman",
+    "ayah",
+    "kakak perempuan",
+    "nenek"
+   ],
+   "answer": 0,
+   "explain": "Timpal = teman. Alusné: sawitra.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-066"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Basa alus \"mémé\" (ibu) adalah …",
+   "choices": [
+    "biang",
+    "raka",
+    "niang",
+    "sawitra"
+   ],
+   "answer": 0,
+   "explain": "Mémé → alusné biang.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-067"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Basa alus \"bapa\" (ayah) adalah …",
+   "choices": [
+    "aji",
+    "rai",
+    "semeton",
+    "biang"
+   ],
+   "answer": 0,
+   "explain": "Bapa → alusné aji.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-068"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Basa alus \"tiang\" (saya) adalah …",
+   "choices": [
+    "titiang",
+    "kakiang",
+    "sawitra",
+    "aji"
+   ],
+   "answer": 0,
+   "explain": "Tiang → alusné titiang.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-069"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Basa alus \"beli\" (kakak laki-laki) adalah …",
+   "choices": [
+    "raka",
+    "niang",
+    "biang",
+    "titiang"
+   ],
+   "answer": 0,
+   "explain": "Beli → alusné raka.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-070"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Basa alus \"adi\" (adik) adalah …",
+   "choices": [
+    "rai",
+    "sawitra",
+    "titiang",
+    "kakiang"
+   ],
+   "answer": 0,
+   "explain": "Adi → alusné rai.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-071"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Basa alus \"pekak\" (kakek) adalah …",
+   "choices": [
+    "kakiang",
+    "biang",
+    "raka",
+    "niang"
+   ],
+   "answer": 0,
+   "explain": "Pekak → alusné kakiang.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-072"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Basa alus \"dadong\" (nenek) adalah …",
+   "choices": [
+    "niang",
+    "aji",
+    "rai",
+    "semeton"
+   ],
+   "answer": 0,
+   "explain": "Dadong → alusné niang.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-073"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Basa alus \"nyama\" (saudara) adalah …",
+   "choices": [
+    "semeton",
+    "titiang",
+    "kakiang",
+    "sawitra"
+   ],
+   "answer": 0,
+   "explain": "Nyama → alusné semeton.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-074"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Basa alus \"timpal\" (teman) adalah …",
+   "choices": [
+    "sawitra",
+    "raka",
+    "niang",
+    "biang"
+   ],
+   "answer": 0,
+   "explain": "Timpal → alusné sawitra.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-075"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bahasa Bali dari \"kakak perempuan\" adalah …",
+   "choices": [
+    "embok",
+    "beli",
+    "adi",
+    "mémé"
+   ],
+   "answer": 0,
+   "explain": "Kakak perempuan = embok.",
+   "img": "👧",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-076"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Odah artinya …",
+   "choices": [
+    "nenek",
+    "kakek",
+    "ibu",
+    "adik"
+   ],
+   "answer": 0,
+   "explain": "Odah / dadong = nenek.",
+   "img": "👵",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-077"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bapa tuah rerama ané …",
+   "choices": [
+    "muani",
+    "luh",
+    "cenik",
+    "tua"
+   ],
+   "answer": 0,
+   "explain": "Bapa (ayah) = orang tua laki-laki (muani).",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-078"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Mémé tuah rerama ané …",
+   "choices": [
+    "luh",
+    "muani",
+    "wayah",
+    "cenik"
+   ],
+   "answer": 0,
+   "explain": "Mémé (ibu) = orang tua perempuan (luh).",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-079"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Rerama\" artinya …",
+   "choices": [
+    "orang tua (ayah dan ibu)",
+    "teman",
+    "adik",
+    "guru"
+   ],
+   "answer": 0,
+   "explain": "Rerama = orang tua.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-080"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Muani\" artinya … , \"luh\" artinya …",
+   "choices": [
+    "laki-laki, perempuan",
+    "perempuan, laki-laki",
+    "besar, kecil",
+    "tua, muda"
+   ],
+   "answer": 0,
+   "explain": "Muani = laki-laki, luh = perempuan.",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-081"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Adi tuah nyama ané …",
+   "choices": [
+    "cenikan",
+    "kelihan",
+    "samping",
+    "tuaan"
+   ],
+   "answer": 0,
+   "explain": "Adi = saudara yang lebih kecil (lebih muda) = cenikan.",
+   "img": "👶",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-082"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nyama luh kelihan madan …",
+   "choices": [
+    "embok",
+    "beli",
+    "adi",
+    "raka"
+   ],
+   "answer": 0,
+   "explain": "Saudara perempuan yang lebih besar (lebih tua) = embok.",
+   "img": "👧",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-083"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nyama muani kelihan madan …",
+   "choices": [
+    "beli",
+    "embok",
+    "adi",
+    "pekak"
+   ],
+   "answer": 0,
+   "explain": "Saudara laki-laki yang lebih besar (lebih tua) = beli.",
+   "img": "👦",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-084"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Kelihan\" artinya …",
+   "choices": [
+    "lebih besar / lebih tua",
+    "lebih kecil / lebih muda",
+    "sama besar",
+    "paling kecil"
+   ],
+   "answer": 0,
+   "explain": "Kelihan = lebih besar (lebih tua). Cenikan = lebih kecil (lebih muda).",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-085"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "\"Cenikan\" artinya …",
+   "choices": [
+    "lebih kecil / lebih muda",
+    "lebih besar / lebih tua",
+    "sama besar",
+    "paling tua"
+   ],
+   "answer": 0,
+   "explain": "Cenikan = lebih kecil (lebih muda).",
+   "choiceLang": "id",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-086"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Beli 9 tiban (tahun), adi 4 tiban. Beli … teken adi.",
+   "choices": [
+    "kelihan",
+    "cenikan",
+    "patuh",
+    "luh"
+   ],
+   "answer": 0,
+   "explain": "9 lebih banyak dari 4 → beli kelihan (lebih tua).",
+   "img": "👦👶",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-087"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Embok 10 tiban, Made 6 tiban. Made … teken embok.",
+   "choices": [
+    "cenikan",
+    "kelihan",
+    "muani",
+    "tua"
+   ],
+   "answer": 0,
+   "explain": "6 lebih sedikit dari 10 → Made cenikan (lebih muda).",
+   "img": "👧🧒",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-088"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Anak cerik (anak kecil) ané kakeh ngajak anak lingsir (nenek) nyebrang. Ené gambar anak …",
+   "choices": [
+    "nyebrang",
+    "ulung",
+    "nuncep",
+    "malaib"
+   ],
+   "answer": 0,
+   "explain": "Nyebrang = menyeberang.",
+   "img": "👵🧒🚦",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-089"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Luh Raka … ngajak adiné (bermain dengan adiknya).",
+   "choices": [
+    "maplalian",
+    "malaib",
+    "miyegan",
+    "masare"
+   ],
+   "answer": 0,
+   "explain": "Maplalian = bermain. Malaib = berlari, miyegan = bertengkar.",
+   "img": "👧🧒",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-090"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Anak miyegan (bertengkar). Ené parilaksana ané …",
+   "choices": [
+    "jelé",
+    "beneh",
+    "luung",
+    "becik"
+   ],
+   "answer": 0,
+   "explain": "Bertengkar = perilaku jelé (buruk).",
+   "img": "😠😢",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-091"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Dina Redité galah … (waktunya bersih-bersih rumah).",
+   "choices": [
+    "makedas-kedas",
+    "nyampat di sekolah",
+    "ngumbah piring di warung",
+    "masuk sekolah"
+   ],
+   "answer": 0,
+   "explain": "Hari Minggu libur → makedas-kedas (bersih-bersih).",
+   "img": "🧹",
+   "imgSpeak": "",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-092"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Kakak perempuan dalam bahasa Bali: …",
+   "answer": "embok",
+   "accept": [
+    "mbok"
+   ],
+   "explain": "Kakak perempuan = embok.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-093"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Basa alus \"nyama\" (saudara) adalah …",
+   "answer": "semeton",
+   "accept": [
+    "sameton"
+   ],
+   "explain": "Nyama → alusné semeton.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-094"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Adi nyama ané … (lebih kecil)",
+   "answer": "cenikan",
+   "accept": [],
+   "explain": "Adi = nyama ané cenikan.",
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-095"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan anggota kulawarga (keluarga) dalam bahasa Bali dan basa alusnya!",
+   "answer": "Mémé (biang), bapa (aji), beli (raka), embok (raka), adi (rai), pekak (kakiang), dadong (niang).",
+   "keywords": [
+    "mémé",
+    "meme",
+    "bapa",
+    "beli",
+    "embok",
+    "adi",
+    "pekak",
+    "dadong",
+    "biang",
+    "aji",
+    "raka",
+    "rai",
+    "kakiang",
+    "niang"
+   ],
+   "bab": "Bab 1 Pangastungkara & Kulawarga",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-096"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 5 dalam bahasa Bali adalah …",
+   "choices": [
+    "lima",
+    "kutus",
+    "dasa",
+    "telu"
+   ],
+   "answer": 0,
+   "explain": "5 = lima.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-097"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 10 dalam bahasa Bali adalah …",
+   "choices": [
+    "dasa",
+    "telu",
+    "lima",
+    "kutus"
+   ],
+   "answer": 0,
+   "explain": "10 = dasa.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-098"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Nenem\" adalah angka …",
+   "choices": [
+    "6",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "Nenem = 6.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-099"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Dasa\" adalah angka …",
+   "choices": [
+    "10",
+    "9",
+    "8",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "Dasa = 10.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-100"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ené (ini) lima, alusné \"niki …\"",
+   "choices": [
+    "lima",
+    "sanga",
+    "dasa",
+    "nenem"
+   ],
+   "answer": 0,
+   "explain": "Niki lima. 9 alusné sanga.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-101"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Angka 9 basa alusné …",
+   "choices": [
+    "sanga",
+    "sia",
+    "dasa",
+    "kutus"
+   ],
+   "answer": 0,
+   "explain": "Ené sia → alusné niki sanga.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-102"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "🥕🥕🥕🥕🥕🥕🥕🥕 Kuda ada wortel? (berapa wortel?)",
+   "choices": [
+    "8 (kutus)",
+    "9 (sia)",
+    "7 (pitu)",
+    "6 (nenem)"
+   ],
+   "answer": 0,
+   "explain": "Ada 8 wortel = kutus.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-103"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "🍎🍎 + 🍎🍎 Kuda dadiné? (jadi berapa?)",
+   "choices": [
+    "4 (papat)",
+    "5 (lima)",
+    "6 (nenem)",
+    "3 (telu)"
+   ],
+   "answer": 0,
+   "explain": "2 + 2 = 4 = papat.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-104"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "8 − 1 = … (kutus kuangin besik)",
+   "choices": [
+    "7 (pitu)",
+    "6 (nenem)",
+    "8 (kutus)",
+    "9 (sia)"
+   ],
+   "answer": 0,
+   "explain": "8 − 1 = 7 = pitu.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-105"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "7 − 2 = …",
+   "choices": [
+    "5 (lima)",
+    "3 (telu)",
+    "4 (papat)",
+    "6 (nenem)"
+   ],
+   "answer": 0,
+   "explain": "7 − 2 = 5 = lima.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-106"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "1, 2, …, 4, …, 6, …, 8, 9, 10. Angka ané ilang (yang hilang) …",
+   "choices": [
+    "3, 5, 7",
+    "2, 3, 1",
+    "5, 6, 7",
+    "3, 4, 5"
+   ],
+   "answer": 0,
+   "explain": "Yang hilang 3 (telu), 5 (lima), 7 (pitu).",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-107"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Kuda\" dalam \"Kuda ada wortel?\" artinya …",
+   "choices": [
+    "berapa",
+    "kuda (hewan)",
+    "di mana",
+    "siapa"
+   ],
+   "answer": 0,
+   "explain": "Kuda = berapa.",
+   "choiceLang": "id",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-108"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 6 dalam bahasa Bali adalah …",
+   "answer": "nenem",
+   "accept": [
+    "nem"
+   ],
+   "explain": "6 = nenem.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-109"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Angka 10 dalam bahasa Bali adalah …",
+   "answer": "dasa",
+   "accept": [],
+   "explain": "10 = dasa.",
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-110"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Hitung dalam bahasa Bali dari 1 sampai 10!",
+   "answer": "Besik, dua, telu, papat, lima, nenem, pitu, kutus, sia, dasa.",
+   "keywords": [
+    "besik",
+    "dua",
+    "telu",
+    "papat",
+    "lima",
+    "nenem",
+    "pitu",
+    "kutus",
+    "sia",
+    "dasa"
+   ],
+   "bab": "Bab 2 Wilangan (Angka)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-111"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "duur",
+    "alis",
+    "pipi",
+    "tangkah"
+   ],
+   "answer": 0,
+   "explain": "Ené madan duur, Indonésiané kepala. Alusné prabu.",
+   "body": "duur",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-112"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "bok",
+    "paningalan",
+    "bibih",
+    "pungsed"
+   ],
+   "answer": 0,
+   "explain": "Ené madan bok, Indonésiané rambut. Alusné rambut.",
+   "body": "bok",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-113"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "gidat",
+    "kuping",
+    "jagut",
+    "siku"
+   ],
+   "answer": 0,
+   "explain": "Ené madan gidat, Indonésiané dahi.",
+   "body": "gidat",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-114"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "alis",
+    "cunguh",
+    "baong",
+    "lima"
+   ],
+   "answer": 0,
+   "explain": "Ené madan alis, Indonésiané alis. Alusné wimba.",
+   "body": "alis",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-115"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "paningalan",
+    "pipi",
+    "pala",
+    "jeriji lima"
+   ],
+   "answer": 0,
+   "explain": "Ené madan paningalan, Indonésiané mata. Alusné panyingakan.",
+   "body": "paningalan",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-116"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "kuping",
+    "bibih",
+    "tangkah",
+    "entud"
+   ],
+   "answer": 0,
+   "explain": "Ené madan kuping, Indonésiané telinga. Alusné karna.",
+   "body": "kuping",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-117"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "cunguh",
+    "jagut",
+    "pungsed",
+    "batis"
+   ],
+   "answer": 0,
+   "explain": "Ené madan cunguh, Indonésiané hidung. Alusné irung.",
+   "body": "cunguh",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-118"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "pipi",
+    "baong",
+    "siku",
+    "jeriji batis"
+   ],
+   "answer": 0,
+   "explain": "Ené madan pipi, Indonésiané pipi. Alusné pangarasan.",
+   "body": "pipi",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-119"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "bibih",
+    "pala",
+    "lima",
+    "duur"
+   ],
+   "answer": 0,
+   "explain": "Ené madan bibih, Indonésiané mulut. Alusné lambé.",
+   "body": "bibih",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-120"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "jagut",
+    "tangkah",
+    "jeriji lima",
+    "bok"
+   ],
+   "answer": 0,
+   "explain": "Ené madan jagut, Indonésiané dagu. Alusné lelenték.",
+   "body": "jagut",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-121"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "baong",
+    "pungsed",
+    "entud",
+    "gidat"
+   ],
+   "answer": 0,
+   "explain": "Ené madan baong, Indonésiané leher. Alusné kanta.",
+   "body": "baong",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-122"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "pala",
+    "siku",
+    "batis",
+    "alis"
+   ],
+   "answer": 0,
+   "explain": "Ené madan pala, Indonésiané bahu. Alusné bahu.",
+   "body": "pala",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-123"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "tangkah",
+    "lima",
+    "jeriji batis",
+    "paningalan"
+   ],
+   "answer": 0,
+   "explain": "Ené madan tangkah, Indonésiané dada. Alusné wijang.",
+   "body": "tangkah",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-124"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "pungsed",
+    "jeriji lima",
+    "duur",
+    "kuping"
+   ],
+   "answer": 0,
+   "explain": "Ené madan pungsed, Indonésiané pusar. Alusné udel.",
+   "body": "pungsed",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-125"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "siku",
+    "entud",
+    "bok",
+    "cunguh"
+   ],
+   "answer": 0,
+   "explain": "Ené madan siku, Indonésiané siku. Alusné lentuk.",
+   "body": "siku",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-126"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "lima",
+    "batis",
+    "gidat",
+    "pipi"
+   ],
+   "answer": 0,
+   "explain": "Ené madan lima, Indonésiané tangan. Alusné tangan.",
+   "body": "lima",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-127"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "jeriji lima",
+    "jeriji batis",
+    "alis",
+    "bibih"
+   ],
+   "answer": 0,
+   "explain": "Ené madan jeriji lima, Indonésiané jari tangan. Alusné agrakara.",
+   "body": "jeriji lima",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-128"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "entud",
+    "duur",
+    "paningalan",
+    "jagut"
+   ],
+   "answer": 0,
+   "explain": "Ené madan entud, Indonésiané lutut. Alusné jejengku.",
+   "body": "entud",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-129"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "batis",
+    "bok",
+    "kuping",
+    "baong"
+   ],
+   "answer": 0,
+   "explain": "Ené madan batis, Indonésiané kaki. Alusné cokor.",
+   "body": "batis",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-130"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Angga sarira (bagian tubuh) ané ditunjuk panah madan …",
+   "choices": [
+    "jeriji batis",
+    "gidat",
+    "cunguh",
+    "pala"
+   ],
+   "answer": 0,
+   "explain": "Ené madan jeriji batis, Indonésiané jari kaki. Alusné jerijin cokor.",
+   "body": "jeriji batis",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-131"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Duur\" Indonésiané …",
+   "choices": [
+    "kepala",
+    "dahi",
+    "telinga",
+    "dagu"
+   ],
+   "answer": 0,
+   "explain": "Duur = kepala.",
+   "body": "duur",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-132"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Gidat\" Indonésiané …",
+   "choices": [
+    "dahi",
+    "mata",
+    "pipi",
+    "bahu"
+   ],
+   "answer": 0,
+   "explain": "Gidat = dahi.",
+   "body": "gidat",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-133"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Paningalan\" Indonésiané …",
+   "choices": [
+    "mata",
+    "hidung",
+    "dagu",
+    "pusar"
+   ],
+   "answer": 0,
+   "explain": "Paningalan = mata.",
+   "body": "paningalan",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-134"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Cunguh\" Indonésiané …",
+   "choices": [
+    "hidung",
+    "mulut",
+    "bahu",
+    "tangan"
+   ],
+   "answer": 0,
+   "explain": "Cunguh = hidung.",
+   "body": "cunguh",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-135"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Bibih\" Indonésiané …",
+   "choices": [
+    "mulut",
+    "leher",
+    "pusar",
+    "lutut"
+   ],
+   "answer": 0,
+   "explain": "Bibih = mulut.",
+   "body": "bibih",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-136"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Baong\" Indonésiané …",
+   "choices": [
+    "leher",
+    "dada",
+    "tangan",
+    "jari kaki"
+   ],
+   "answer": 0,
+   "explain": "Baong = leher.",
+   "body": "baong",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-137"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Tangkah\" Indonésiané …",
+   "choices": [
+    "dada",
+    "siku",
+    "lutut",
+    "rambut"
+   ],
+   "answer": 0,
+   "explain": "Tangkah = dada.",
+   "body": "tangkah",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-138"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Jeriji lima\" Indonésiané …",
+   "choices": [
+    "jari tangan",
+    "kaki",
+    "rambut",
+    "telinga"
+   ],
+   "answer": 0,
+   "explain": "Jeriji lima = jari tangan.",
+   "body": "jeriji lima",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-139"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Batis\" Indonésiané …",
+   "choices": [
+    "kaki",
+    "kepala",
+    "alis",
+    "pipi"
+   ],
+   "answer": 0,
+   "explain": "Batis = kaki.",
+   "body": "batis",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-140"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ené gambar … (bahasa Bali)",
+   "choices": [
+    "gigi",
+    "bibih",
+    "layah",
+    "alis"
+   ],
+   "answer": 0,
+   "explain": "Ené madan gigi. Alusné untu.",
+   "img": "😁",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-141"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ené gambar … (bahasa Bali)",
+   "choices": [
+    "layah",
+    "gigi",
+    "bibih",
+    "cunguh"
+   ],
+   "answer": 0,
+   "explain": "Ené madan layah (lidah). Alusné ilat.",
+   "img": "👅",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-142"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ené gambar … (bahasa Bali)",
+   "choices": [
+    "kuping",
+    "bibih",
+    "lima",
+    "alis"
+   ],
+   "answer": 0,
+   "explain": "Ené madan kuping (telinga).",
+   "img": "👂",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-143"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ené gambar … (bahasa Bali)",
+   "choices": [
+    "kuku",
+    "gigi",
+    "bok",
+    "pipi"
+   ],
+   "answer": 0,
+   "explain": "Ené madan kuku. Alusné kuku.",
+   "img": "💅",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-144"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Kuping gunané anggon …",
+   "choices": [
+    "ningeh (mendengar)",
+    "mamunyi",
+    "ngugut",
+    "majalan"
+   ],
+   "answer": 0,
+   "explain": "Kuping untuk ningeh (mendengar).",
+   "img": "👂",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-145"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Paningalan gunané anggon …",
+   "choices": [
+    "ningalin (melihat)",
+    "ningeh",
+    "ngadek bo",
+    "majalan"
+   ],
+   "answer": 0,
+   "explain": "Paningalan (mata) untuk melihat.",
+   "img": "👀",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-146"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Batis gunané anggon …",
+   "choices": [
+    "majalan (berjalan)",
+    "ningalin",
+    "ningeh",
+    "ngamah"
+   ],
+   "answer": 0,
+   "explain": "Batis (kaki) untuk berjalan.",
+   "img": "🦶",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-147"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Cunguh gunané anggon …",
+   "choices": [
+    "ngadek bo (mencium bau)",
+    "ningeh",
+    "majalan",
+    "nulis"
+   ],
+   "answer": 0,
+   "explain": "Cunguh (hidung) untuk mencium bau.",
+   "img": "👃",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-148"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Duur paningalan ada … (di atas mata ada …)",
+   "choices": [
+    "alis",
+    "gidat",
+    "pipi",
+    "jagut"
+   ],
+   "answer": 0,
+   "explain": "Di atas paningalan ada alis.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-149"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kepala dalam bahasa Bali adalah …",
+   "choices": [
+    "duur",
+    "bok",
+    "baong",
+    "pala"
+   ],
+   "answer": 0,
+   "explain": "Kepala = duur. Alusné prabu.",
+   "body": "duur",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-150"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mata dalam bahasa Bali adalah …",
+   "choices": [
+    "paningalan",
+    "alis",
+    "gidat",
+    "pipi"
+   ],
+   "answer": 0,
+   "explain": "Mata = paningalan. Alusné panyingakan.",
+   "body": "paningalan",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-151"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Siaktin giginé apang … (sikat giginya supaya …)",
+   "choices": [
+    "kedas (bersih)",
+    "selem",
+    "daki",
+    "barak"
+   ],
+   "answer": 0,
+   "explain": "Sikat gigi supaya kedas (bersih).",
+   "img": "🪥",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-152"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Boké daki patut … (rambut kotor harus …)",
+   "choices": [
+    "mambuh (keramas)",
+    "depang",
+    "getep",
+    "sikat"
+   ],
+   "answer": 0,
+   "explain": "Rambut kotor harus dikeramas (mambuh).",
+   "img": "🧴",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-153"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Panjusang awaké apang … (mandikan badan supaya …)",
+   "choices": [
+    "kedas (bersih)",
+    "daki",
+    "matatu",
+    "selem"
+   ],
+   "answer": 0,
+   "explain": "Mandi supaya badan kedas (bersih).",
+   "img": "🚿",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-154"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Kukuné lantang patut … (kuku panjang harus …)",
+   "choices": [
+    "getep (dipotong)",
+    "depang",
+    "piara",
+    "cet"
+   ],
+   "answer": 0,
+   "explain": "Kuku panjang harus digetep (dipotong).",
+   "img": "💅",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-155"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Basa alus \"duur\" (kepala) adalah …",
+   "choices": [
+    "prabu",
+    "karna",
+    "irung",
+    "cokor"
+   ],
+   "answer": 0,
+   "explain": "Duur → alusné prabu.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-156"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Basa alus \"batis\" (kaki) adalah …",
+   "choices": [
+    "cokor",
+    "prabu",
+    "lambé",
+    "kanta"
+   ],
+   "answer": 0,
+   "explain": "Batis → alusné cokor.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-157"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Basa alus \"kuping\" (telinga) adalah …",
+   "choices": [
+    "karna",
+    "irung",
+    "ilat",
+    "untu"
+   ],
+   "answer": 0,
+   "explain": "Kuping → alusné karna.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-158"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari \"kepala\" adalah …",
+   "answer": "duur",
+   "accept": [],
+   "explain": "Kepala = duur.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-159"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari \"mata\" adalah …",
+   "answer": "paningalan",
+   "accept": [],
+   "explain": "Mata = paningalan.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-160"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari \"pusar\" adalah …",
+   "answer": "pungsed",
+   "accept": [],
+   "explain": "Pusar = pungsed.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-161"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari \"lutut\" adalah …",
+   "answer": "entud",
+   "accept": [],
+   "explain": "Lutut = entud.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-162"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari \"dagu\" adalah …",
+   "answer": "jagut",
+   "accept": [],
+   "explain": "Dagu = jagut.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-163"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan lima angga sarira (bagian tubuh) dalam bahasa Bali!",
+   "answer": "Duur, bok, paningalan, kuping, cunguh, bibih, gigi, layah, baong, pala, tangkah, lima, siku, entud, batis.",
+   "keywords": [
+    "duur",
+    "bok",
+    "gidat",
+    "alis",
+    "paningalan",
+    "kuping",
+    "cunguh",
+    "pipi",
+    "bibih",
+    "jagut",
+    "baong",
+    "pala",
+    "tangkah",
+    "pungsed",
+    "siku",
+    "lima",
+    "jeriji lima",
+    "entud",
+    "batis",
+    "jeriji batis",
+    "gigi",
+    "layah",
+    "kuku"
+   ],
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-164"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Warna \"pelung\" Indonésiané …",
+   "choices": [
+    "biru",
+    "kuning",
+    "ungu",
+    "hijau"
+   ],
+   "answer": 0,
+   "explain": "Pelung = biru.",
+   "img": "🐬",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-165"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Warna \"kuning\" Indonésiané …",
+   "choices": [
+    "kuning",
+    "coklat",
+    "putih",
+    "merah"
+   ],
+   "answer": 0,
+   "explain": "Kuning = kuning.",
+   "img": "🍌",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-166"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Warna \"coklat\" Indonésiané …",
+   "choices": [
+    "coklat",
+    "ungu",
+    "hitam",
+    "biru"
+   ],
+   "answer": 0,
+   "explain": "Coklat = coklat.",
+   "img": "🐻",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-167"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Warna \"tangi\" Indonésiané …",
+   "choices": [
+    "ungu",
+    "putih",
+    "hijau",
+    "kuning"
+   ],
+   "answer": 0,
+   "explain": "Tangi = ungu.",
+   "img": "🍇",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-168"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahasa Bali dari warna biru adalah …",
+   "choices": [
+    "pelung",
+    "tangi",
+    "gadang",
+    "selem"
+   ],
+   "answer": 0,
+   "explain": "Biru = pelung. Langité masi pelung.",
+   "img": "🔵",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-169"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahasa Bali dari warna ungu adalah …",
+   "choices": [
+    "tangi",
+    "pelung",
+    "barak",
+    "coklat"
+   ],
+   "answer": 0,
+   "explain": "Ungu = tangi. Angguré mawarna tangi.",
+   "img": "🍇",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-170"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Warnan bendéra Indonésiané …",
+   "choices": [
+    "barak-putih",
+    "tangi-putih",
+    "pelung-putih",
+    "gadang-kuning"
+   ],
+   "answer": 0,
+   "explain": "Bendera Indonesia barak-putih (merah putih).",
+   "img": "🇮🇩",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-171"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Warnan tanahé …",
+   "choices": [
+    "coklat",
+    "kuning",
+    "selem",
+    "pelung"
+   ],
+   "answer": 0,
+   "explain": "Tanah warnanya coklat.",
+   "img": "🟫",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-172"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Matan ai (matahari) warnané …",
+   "choices": [
+    "kuning",
+    "putih",
+    "pelung",
+    "selem"
+   ],
+   "answer": 0,
+   "explain": "Matan ai warnanya kuning.",
+   "img": "☀️",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-173"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Langité warnané …",
+   "choices": [
+    "pelung",
+    "barak",
+    "coklat",
+    "tangi"
+   ],
+   "answer": 0,
+   "explain": "Langit warnanya pelung (biru).",
+   "img": "🌤️",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-174"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Biu (pisang) ané tasak (matang) warnané …",
+   "choices": [
+    "kuning",
+    "gadang",
+    "selem",
+    "barak"
+   ],
+   "answer": 0,
+   "explain": "Pisang matang kuning. Yang matah (mentah) gadang.",
+   "img": "🍌",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-175"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Biu ané matah (mentah) warnané …",
+   "choices": [
+    "gadang",
+    "kuning",
+    "tangi",
+    "putih"
+   ],
+   "answer": 0,
+   "explain": "Pisang mentah warnanya gadang (hijau).",
+   "img": "🍌",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-176"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Don (daun) warnané …",
+   "choices": [
+    "gadang",
+    "barak",
+    "pelung",
+    "coklat"
+   ],
+   "answer": 0,
+   "explain": "Daun warnanya gadang (hijau).",
+   "img": "🍃",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-177"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Tomat ané cenik (masih kecil) warnané …",
+   "choices": [
+    "gadang",
+    "barak",
+    "putih",
+    "tangi"
+   ],
+   "answer": 0,
+   "explain": "Tomat kecil masih gadang, kalau matang barak.",
+   "img": "🍅",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-178"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Ené gambar apa? Apa warnané?",
+   "choices": [
+    "anggur, tangi",
+    "biu, kuning",
+    "tomat, barak",
+    "don, gadang"
+   ],
+   "answer": 0,
+   "explain": "Anggur warnanya tangi (ungu).",
+   "img": "🍇",
+   "imgSpeak": "",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-179"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari warna biru adalah …",
+   "answer": "pelung",
+   "accept": [],
+   "explain": "Biru = pelung.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-180"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari warna ungu adalah …",
+   "answer": "tangi",
+   "accept": [],
+   "explain": "Ungu = tangi.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-181"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "input",
+   "q": "Bahasa Bali dari warna hitam adalah …",
+   "answer": "selem",
+   "accept": [],
+   "explain": "Hitam = selem.",
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-182"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "type": "uraian",
+   "q": "Sebutkan empat adan warna (nama warna) dalam bahasa Bali!",
+   "answer": "Barak, pelung, kuning, coklat, tangi, putih, selem, gadang.",
+   "keywords": [
+    "barak",
+    "pelung",
+    "kuning",
+    "coklat",
+    "tangi",
+    "putih",
+    "selem",
+    "gadang"
+   ],
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-183"
+  },
+  {
+   "level": 1,
    "ch": 4,
-   "q": "\"Redite\" artinya hari …",
+   "q": "\"Redité\" Indonésiané hari …",
    "choices": [
     "Minggu",
     "Selasa",
@@ -899,16 +3032,16 @@
     "Sabtu"
    ],
    "answer": 0,
-   "explain": "Redite = Minggu.",
+   "explain": "Redité = Minggu.",
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-059"
+   "id": "k1-bahasa_bali-184"
   },
   {
    "level": 2,
    "ch": 4,
-   "q": "\"Soma\" artinya hari …",
+   "q": "\"Soma\" Indonésiané hari …",
    "choices": [
     "Senin",
     "Rabu",
@@ -920,12 +3053,12 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-060"
+   "id": "k1-bahasa_bali-185"
   },
   {
    "level": 3,
    "ch": 4,
-   "q": "\"Anggara\" artinya hari …",
+   "q": "\"Anggara\" Indonésiané hari …",
    "choices": [
     "Selasa",
     "Kamis",
@@ -937,12 +3070,12 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-061"
+   "id": "k1-bahasa_bali-186"
   },
   {
    "level": 1,
    "ch": 4,
-   "q": "\"Buda\" artinya hari …",
+   "q": "\"Buda\" Indonésiané hari …",
    "choices": [
     "Rabu",
     "Jumat",
@@ -954,12 +3087,12 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-062"
+   "id": "k1-bahasa_bali-187"
   },
   {
    "level": 2,
    "ch": 4,
-   "q": "\"Wraspati\" artinya hari …",
+   "q": "\"Wraspati\" Indonésiané hari …",
    "choices": [
     "Kamis",
     "Sabtu",
@@ -971,12 +3104,12 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-063"
+   "id": "k1-bahasa_bali-188"
   },
   {
    "level": 3,
    "ch": 4,
-   "q": "\"Sukra\" artinya hari …",
+   "q": "\"Sukra\" Indonésiané hari …",
    "choices": [
     "Jumat",
     "Minggu",
@@ -988,12 +3121,12 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-064"
+   "id": "k1-bahasa_bali-189"
   },
   {
    "level": 1,
    "ch": 4,
-   "q": "\"Saniscara\" artinya hari …",
+   "q": "\"Saniscara\" Indonésiané hari …",
    "choices": [
     "Sabtu",
     "Senin",
@@ -1005,7 +3138,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-065"
+   "id": "k1-bahasa_bali-190"
   },
   {
    "level": 2,
@@ -1013,7 +3146,7 @@
    "q": "Bahasa Bali dari hari Senin adalah …",
    "choices": [
     "Soma",
-    "Redite",
+    "Redité",
     "Buda",
     "Sukra"
    ],
@@ -1021,23 +3154,170 @@
    "explain": "Senin = Soma.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-066"
+   "id": "k1-bahasa_bali-191"
   },
   {
    "level": 2,
    "ch": 4,
    "q": "Bahasa Bali dari hari Minggu adalah …",
    "choices": [
-    "Redite",
+    "Redité",
     "Soma",
     "Saniscara",
     "Anggara"
    ],
    "answer": 0,
-   "explain": "Minggu = Redite.",
+   "explain": "Minggu = Redité.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-067"
+   "id": "k1-bahasa_bali-192"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Rabu basa Baliné …",
+   "choices": [
+    "Buda",
+    "Sukra",
+    "Anggara",
+    "Soma"
+   ],
+   "answer": 0,
+   "explain": "Rabu = Buda.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-193"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Muridé upacara bendéra dina …",
+   "choices": [
+    "Soma",
+    "Sukra",
+    "Saniscara",
+    "Redité"
+   ],
+   "answer": 0,
+   "explain": "Upacara bendera hari Senin = Soma.",
+   "img": "🇮🇩",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-194"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Kaping lima (hari kelima) Wraspati. Rahina mabaju …",
+   "choices": [
+    "adat Bali",
+    "olahraga",
+    "pramuka",
+    "piyama"
+   ],
+   "answer": 0,
+   "explain": "Wraspati (Kamis) memakai baju adat Bali.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-195"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Kaping pitu Saniscara. Muridé …",
+   "choices": [
+    "tusing masuk (libur)",
+    "upacara",
+    "mabaju adat",
+    "masuk kejep"
+   ],
+   "answer": 0,
+   "explain": "Saniscara murid tidak masuk sekolah.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-196"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Jani Redité, buin mani … (hari ini Minggu, besok …)",
+   "choices": [
+    "Soma",
+    "Anggara",
+    "Buda",
+    "Saniscara"
+   ],
+   "answer": 0,
+   "explain": "Redité → besok Soma.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-197"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Mani Buda, buin aminggu … (besok Rabu, seminggu lagi …)",
+   "choices": [
+    "Buda",
+    "Wraspati",
+    "Soma",
+    "Sukra"
+   ],
+   "answer": 0,
+   "explain": "Seminggu lagi harinya sama: Buda.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-198"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Jani Anggara. Dibi (kemarin) …",
+   "choices": [
+    "Soma",
+    "Buda",
+    "Redité",
+    "Sukra"
+   ],
+   "answer": 0,
+   "explain": "Sebelum Anggara adalah Soma.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-199"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Jani Sukra. Mani (besok) …",
+   "choices": [
+    "Saniscara",
+    "Wraspati",
+    "Redité",
+    "Buda"
+   ],
+   "answer": 0,
+   "explain": "Setelah Sukra adalah Saniscara.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-200"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "\"Dibi\", \"jani\", \"mani\" artinya …",
+   "choices": [
+    "kemarin, hari ini, besok",
+    "besok, hari ini, kemarin",
+    "pagi, siang, malam",
+    "satu, dua, tiga"
+   ],
+   "answer": 0,
+   "explain": "Dibi = kemarin, jani = sekarang/hari ini, mani = besok.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-201"
   },
   {
    "level": 3,
@@ -1045,20 +3325,20 @@
    "q": "Hari setelah Soma adalah …",
    "choices": [
     "Anggara",
-    "Redite",
+    "Redité",
     "Buda",
     "Wraspati"
    ],
    "answer": 0,
-   "explain": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
+   "explain": "Redité, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-068"
+   "id": "k1-bahasa_bali-202"
   },
   {
    "level": 3,
    "ch": 4,
-   "q": "Hari sebelum Redite adalah …",
+   "q": "Hari sebelum Redité adalah …",
    "choices": [
     "Saniscara",
     "Soma",
@@ -1066,27 +3346,27 @@
     "Buda"
    ],
    "answer": 0,
-   "explain": "Saniscara (Sabtu) → Redite (Minggu).",
+   "explain": "Saniscara (Sabtu) → Redité (Minggu).",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-069"
+   "id": "k1-bahasa_bali-203"
   },
   {
    "level": 3,
    "ch": 4,
-   "q": "Dalam satu minggu ada … hari.",
+   "q": "Dalam satu minggu ada … dina.",
    "choices": [
     "7 (pitu)",
     "5 (lima)",
-    "6 (nem)",
+    "6 (nenem)",
     "10 (dasa)"
    ],
    "answer": 0,
-   "explain": "Sapta Wara = 7 hari.",
+   "explain": "Sapta Wara = 7 dina.",
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-070"
+   "id": "k1-bahasa_bali-204"
   },
   {
    "level": 1,
@@ -1098,7 +3378,7 @@
    "explain": "Rabu = Buda.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-071"
+   "id": "k1-bahasa_bali-205"
   },
   {
    "level": 2,
@@ -1110,7 +3390,7 @@
    "explain": "Jumat = Sukra.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-072"
+   "id": "k1-bahasa_bali-206"
   },
   {
    "level": 3,
@@ -1124,15 +3404,28 @@
    "explain": "Kamis = Wraspati.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-073"
+   "id": "k1-bahasa_bali-207"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Jani Redité, mani …",
+   "answer": "Soma",
+   "accept": [],
+   "explain": "Setelah Redité adalah Soma.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-208"
   },
   {
    "level": 3,
    "ch": 4,
    "type": "uraian",
-   "q": "Tuliskan nama-nama hari dalam bahasa Bali secara berurutan!",
-   "answer": "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
+   "q": "Tuliskan nama-nama dina (hari) dalam bahasa Bali secara berurutan!",
+   "answer": "Redité, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
    "keywords": [
+    "redité",
     "redite",
     "soma",
     "anggara",
@@ -1143,93 +3436,832 @@
    ],
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-074"
+   "id": "k1-bahasa_bali-209"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "ngigel",
+    "mamaca",
+    "ngelangi",
+    "masak"
+   ],
+   "answer": 0,
+   "explain": "💃 = anak ngigel (menari).",
+   "img": "💃",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-210"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "magending",
+    "mancing",
+    "masepéda",
+    "magambel"
+   ],
+   "answer": 0,
+   "explain": "🎤 = anak magending (bernyanyi).",
+   "img": "🎤",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-211"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "mamaca",
+    "main bal",
+    "mendaki",
+    "ngigel"
+   ],
+   "answer": 0,
+   "explain": "📖 = anak mamaca (membaca).",
+   "img": "📖",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-212"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "mancing",
+    "ngelangi",
+    "masak",
+    "magending"
+   ],
+   "answer": 0,
+   "explain": "🎣 = anak mancing (memancing).",
+   "img": "🎣",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-213"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "main bal",
+    "masepéda",
+    "magambel",
+    "mamaca"
+   ],
+   "answer": 0,
+   "explain": "⚽ = anak main bal (main bola).",
+   "img": "⚽",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-214"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "ngelangi",
+    "mendaki",
+    "ngigel",
+    "mancing"
+   ],
+   "answer": 0,
+   "explain": "🏊 = anak ngelangi (berenang).",
+   "img": "🏊",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-215"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "masepéda",
+    "masak",
+    "magending",
+    "main bal"
+   ],
+   "answer": 0,
+   "explain": "🚲 = anak masepéda (bersepeda).",
+   "img": "🚲",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-216"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "mendaki",
+    "magambel",
+    "mamaca",
+    "ngelangi"
+   ],
+   "answer": 0,
+   "explain": "🥾 = anak mendaki (mendaki gunung).",
+   "img": "🥾",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-217"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "masak",
+    "ngigel",
+    "mancing",
+    "masepéda"
+   ],
+   "answer": 0,
+   "explain": "🍳 = anak masak (memasak).",
+   "img": "🍳",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-218"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Anak ané di gambar demen (suka) …",
+   "choices": [
+    "magambel",
+    "magending",
+    "main bal",
+    "mendaki"
+   ],
+   "answer": 0,
+   "explain": "🥁 = anak magambel (main gamelan).",
+   "img": "🥁",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-219"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Liang mamaca, ngigel, masepéda madan …",
+   "choices": [
+    "dedemenan",
+    "geginan",
+    "gegaén",
+    "pelajahan"
+   ],
+   "answer": 0,
+   "explain": "Yang kita sukai = dedemenan (kegemaran).",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-220"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Dedemenan\" artinya …",
+   "choices": [
+    "kegemaran (hobi)",
+    "pekerjaan",
+    "keluarga",
+    "pelajaran"
+   ],
+   "answer": 0,
+   "explain": "Dedemenan = kegemaran.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-221"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Anak ngwarnin gambar nganggon …",
+   "choices": [
+    "krayon",
+    "pancing",
+    "papan",
+    "bal"
+   ],
+   "answer": 0,
+   "explain": "Mewarnai gambar memakai krayon.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-222"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Suara ngiringin anak ngigel madan …",
+   "choices": [
+    "gamelan",
+    "piano",
+    "kendang saja",
+    "radio"
+   ],
+   "answer": 0,
+   "explain": "Tari Bali diiringi gamelan.",
+   "img": "💃🥁",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-223"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Sulingé mamunyi krana …",
+   "choices": [
+    "maupin (ditiup)",
+    "depin (dibiarkan)",
+    "pabalih (ditonton)",
+    "pukul"
+   ],
+   "answer": 0,
+   "explain": "Suling berbunyi karena ditiup.",
+   "img": "🎶",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-224"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "🎤 Ené piranti anggon …",
+   "choices": [
+    "magending (bernyanyi)",
+    "magambel",
+    "ngigel",
+    "mancing"
+   ],
+   "answer": 0,
+   "explain": "Mikrofon untuk magending.",
+   "img": "🎤",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-225"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Rahajeng semeng\" artinya …",
+   "choices": [
+    "Selamat pagi",
+    "Selamat siang",
+    "Selamat sore",
+    "Selamat malam"
+   ],
+   "answer": 0,
+   "explain": "Rahajeng semeng = Selamat pagi.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-226"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Bahasa Bali dari \"selamat pagi\" adalah …",
+   "choices": [
+    "Rahajeng semeng",
+    "Rahajeng tengai",
+    "Rahajeng sanja",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Selamat pagi = Rahajeng semeng.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-227"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Rahajeng tengai\" artinya …",
+   "choices": [
+    "Selamat siang",
+    "Selamat pagi",
+    "Selamat sore",
+    "Selamat malam"
+   ],
+   "answer": 0,
+   "explain": "Rahajeng tengai = Selamat siang.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-228"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahasa Bali dari \"selamat siang\" adalah …",
+   "choices": [
+    "Rahajeng tengai",
+    "Rahajeng semeng",
+    "Rahajeng sanja",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Selamat siang = Rahajeng tengai.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-229"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "\"Rahajeng sanja\" artinya …",
+   "choices": [
+    "Selamat sore",
+    "Selamat pagi",
+    "Selamat siang",
+    "Selamat malam"
+   ],
+   "answer": 0,
+   "explain": "Rahajeng sanja = Selamat sore.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-230"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Bahasa Bali dari \"selamat sore\" adalah …",
+   "choices": [
+    "Rahajeng sanja",
+    "Rahajeng semeng",
+    "Rahajeng tengai",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Selamat sore = Rahajeng sanja.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-231"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Rahajeng wengi\" artinya …",
+   "choices": [
+    "Selamat malam",
+    "Selamat pagi",
+    "Selamat siang",
+    "Selamat sore"
+   ],
+   "answer": 0,
+   "explain": "Rahajeng wengi = Selamat malam.",
+   "choiceLang": "id",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-232"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Bahasa Bali dari \"selamat malam\" adalah …",
+   "choices": [
+    "Rahajeng wengi",
+    "Rahajeng semeng",
+    "Rahajeng tengai",
+    "Rahajeng sanja"
+   ],
+   "answer": 0,
+   "explain": "Selamat malam = Rahajeng wengi.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-233"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Semeng-semeng (pagi hari) Made matemu ajak guru di sekolah. Made ngucapang …",
+   "choices": [
+    "Rahajeng semeng",
+    "Rahajeng wengi",
+    "Rahajeng sanja",
+    "Rahajeng tengai"
+   ],
+   "answer": 0,
+   "explain": "Pagi hari → Rahajeng semeng.",
+   "img": "🌅🏫",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-234"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bulan suba nyunar (bulan sudah bersinar). Salam yang tepat adalah …",
+   "choices": [
+    "Rahajeng wengi",
+    "Rahajeng semeng",
+    "Rahajeng tengai",
+    "Suksma"
+   ],
+   "answer": 0,
+   "explain": "Malam hari → Rahajeng wengi.",
+   "img": "🌙⭐",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-235"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Jam 12 tengai (siang), Komang matemu ajak kakiang (kakek). Komang ngucapang …",
+   "choices": [
+    "Rahajeng tengai",
+    "Rahajeng semeng",
+    "Rahajeng sanja",
+    "Rahajeng wengi"
+   ],
+   "answer": 0,
+   "explain": "Siang hari → Rahajeng tengai.",
+   "img": "☀️",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-236"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Matan ai suba lakar engseb (matahari hampir terbenam). Salam yang tepat adalah …",
+   "choices": [
+    "Rahajeng sanja",
+    "Rahajeng semeng",
+    "Rahajeng wengi",
+    "Rahajeng tengai"
+   ],
+   "answer": 0,
+   "explain": "Sore hari → Rahajeng sanja.",
+   "img": "🌇",
+   "imgSpeak": "",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-237"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "type": "input",
+   "q": "Selamat pagi = Rahajeng …",
+   "answer": "semeng",
+   "accept": [],
+   "explain": "Selamat pagi = Rahajeng semeng.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-238"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Selamat malam = Rahajeng …",
+   "answer": "wengi",
+   "accept": [],
+   "explain": "Selamat malam = Rahajeng wengi.",
+   "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-239"
   },
   {
    "level": 1,
    "ch": 5,
-   "q": "Piranti sekolah anggen nulis (untuk menulis) adalah …",
+   "q": "Piranti anggon nulis madan …",
    "choices": [
-    "pensil",
-    "meja",
+    "potlot",
+    "pengapus",
     "tas",
-    "jam"
+    "pengaris"
    ],
    "answer": 0,
-   "explain": "Pensil dipakai untuk menulis.",
+   "explain": "Alat untuk menulis = potlot (pensil).",
    "img": "✏️",
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-075"
+   "id": "k1-bahasa_bali-240"
   },
   {
    "level": 1,
    "ch": 5,
-   "q": "Piranti sekolah anggen ngapus (untuk menghapus) adalah …",
+   "q": "Piranti anggon ngapus (menghapus) madan …",
    "choices": [
-    "pangapus (penghapus)",
-    "penggaris",
-    "buku",
-    "tas"
+    "pengapus",
+    "potlot",
+    "pengaris",
+    "krayon"
    ],
    "answer": 0,
-   "explain": "Pangapus = penghapus.",
+   "explain": "Pengapus = penghapus.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-076"
+   "id": "k1-bahasa_bali-241"
   },
   {
-   "level": 2,
+   "level": 1,
    "ch": 5,
-   "q": "Piranti anggen ngaris (menggaris lurus) adalah …",
+   "q": "Piranti anggon ngaris (menggaris) madan …",
    "choices": [
-    "penggaris",
-    "pensil warna",
-    "tas",
-    "pangapus"
+    "pengaris",
+    "pengosok",
+    "méteran",
+    "potlot"
    ],
    "answer": 0,
-   "explain": "Penggaris untuk menggaris lurus.",
+   "explain": "Pengaris = penggaris.",
    "img": "📏",
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-077"
+   "id": "k1-bahasa_bali-242"
   },
   {
-   "level": 2,
+   "level": 1,
    "ch": 5,
-   "q": "Genah (tempat) ngadutin buku lan pensil adalah …",
+   "q": "Ené madan …",
    "choices": [
-    "tas",
-    "meja",
-    "papan tulis",
-    "jam"
+    "krayon",
+    "potlot",
+    "pulpén",
+    "pengaris"
    ],
    "answer": 0,
-   "explain": "Buku dan pensil dibawa dengan tas.",
+   "explain": "Ené madan krayon.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-243"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Tas gunané anggon …",
+   "choices": [
+    "ngaba buku (membawa buku)",
+    "ngaba jaja",
+    "ngaba sepatu",
+    "ngaba yéh"
+   ],
+   "answer": 0,
+   "explain": "Tas untuk membawa buku.",
    "img": "🎒",
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-078"
+   "id": "k1-bahasa_bali-244"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Piranti anggon nglanyingin (meruncingkan) pénsil madan …",
+   "choices": [
+    "pengerot",
+    "kacip",
+    "pléster",
+    "pengapus"
+   ],
+   "answer": 0,
+   "explain": "Pengerot = rautan pensil.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-245"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ené gambar … (tempat pensil)",
+   "choices": [
+    "kotak pensil",
+    "kotak",
+    "tas",
+    "buku"
+   ],
+   "answer": 0,
+   "explain": "Tempat pensil = kotak pensil.",
+   "img": "✏️📦",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-246"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Anggon nulis alus (menulis halus) madan buku …",
+   "choices": [
+    "garis telu",
+    "gambar",
+    "garis",
+    "koran"
+   ],
+   "answer": 0,
+   "explain": "Buku untuk menulis halus = buku garis telu.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-247"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buku anggon ngambar madan …",
+   "choices": [
+    "buku gambar",
+    "koran",
+    "kertas",
+    "buku garis"
+   ],
+   "answer": 0,
+   "explain": "Untuk menggambar = buku gambar.",
+   "img": "🎨",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-248"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Kacip (stapler) gunané anggon …",
+   "choices": [
+    "ngacip kertas",
+    "ngunting",
+    "ngaris",
+    "nulis"
+   ],
+   "answer": 0,
+   "explain": "Stapler untuk ngacip (menjepret) kertas.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-249"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "📎 Klip kertas gunané anggon …",
+   "choices": [
+    "nyepit kertas",
+    "nulis",
+    "nguék kertas",
+    "ngaris"
+   ],
+   "answer": 0,
+   "explain": "Klip untuk menjepit kertas.",
+   "img": "📎",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-250"
   },
   {
    "level": 3,
    "ch": 5,
-   "q": "Yang BUKAN piranti sekolah adalah …",
+   "q": "✂️ Gunting gunané anggon …",
    "choices": [
-    "piring",
-    "buku",
-    "pensil",
-    "penggaris"
+    "ngunting",
+    "nulis",
+    "ngapus",
+    "ngaris"
    ],
    "answer": 0,
-   "explain": "Piring adalah alat makan, bukan piranti sekolah.",
+   "explain": "Gunting untuk menggunting.",
+   "img": "✂️",
+   "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-079"
+   "id": "k1-bahasa_bali-251"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Ené tongos iraga … (sekolah tempat kita …)",
+   "choices": [
+    "malajah",
+    "macanda",
+    "malaib",
+    "masare"
+   ],
+   "answer": 0,
+   "explain": "Sekolah tempat kita malajah (belajar).",
+   "img": "🏫",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-252"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Ené tongos … (perpustakaan / rak tempat …)",
+   "choices": [
+    "buku",
+    "sepatu",
+    "baju",
+    "piring"
+   ],
+   "answer": 0,
+   "explain": "Perpustakaan tempat buku.",
+   "img": "📚",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-253"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Yang BUKAN piranti masekolah adalah …",
+   "choices": [
+    "piring",
+    "potlot",
+    "pengapus",
+    "pengaris"
+   ],
+   "answer": 0,
+   "explain": "Piring adalah alat makan.",
+   "img": "🍽️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-254"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "type": "input",
+   "q": "Pensil dalam bahasa Bali adalah …",
+   "answer": "potlot",
+   "accept": [
+    "pensil"
+   ],
+   "explain": "Pensil = potlot.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-255"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Penghapus dalam bahasa Bali adalah …",
+   "answer": "pengapus",
+   "accept": [
+    "pangapus"
+   ],
+   "explain": "Penghapus = pengapus.",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-256"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "type": "uraian",
+   "q": "Sebutkan tiga piranti masekolah!",
+   "answer": "Potlot, pengapus, pengaris, buku, tas, krayon, gunting, pengerot, kotak pensil.",
+   "keywords": [
+    "potlot",
+    "pensil",
+    "buku",
+    "pengapus",
+    "pangapus",
+    "pengaris",
+    "tas",
+    "krayon",
+    "gunting",
+    "pengerot"
+   ],
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-257"
   },
   {
    "level": 1,
@@ -1248,7 +4280,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-080"
+   "id": "k1-bahasa_bali-258"
   },
   {
    "level": 1,
@@ -1267,7 +4299,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-081"
+   "id": "k1-bahasa_bali-259"
   },
   {
    "level": 2,
@@ -1285,7 +4317,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-082"
+   "id": "k1-bahasa_bali-260"
   },
   {
    "level": 2,
@@ -1303,7 +4335,25 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-083"
+   "id": "k1-bahasa_bali-261"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Melali ka kebun binatang ngajak kulawarga. Keneh tiangé …",
+   "choices": [
+    "liang",
+    "sebet",
+    "gedeg",
+    "jejeh"
+   ],
+   "answer": 0,
+   "explain": "Jalan-jalan ke kebun binatang → liang (senang).",
+   "img": "🦁🐘",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-262"
   },
   {
    "level": 3,
@@ -1319,7 +4369,7 @@
    "explain": "Senang = liang.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-084"
+   "id": "k1-bahasa_bali-263"
   },
   {
    "level": 3,
@@ -1335,7 +4385,7 @@
    "explain": "Sedih = sebet.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-085"
+   "id": "k1-bahasa_bali-264"
   },
   {
    "level": 2,
@@ -1349,7 +4399,7 @@
    "explain": "Senang = liang.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-086"
+   "id": "k1-bahasa_bali-265"
   },
   {
    "level": 3,
@@ -1361,25 +4411,101 @@
    "explain": "Sedih = sebet.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-087"
+   "id": "k1-bahasa_bali-266"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Baca wacana! Dina apa ané sambatanga?",
+   "choices": [
+    "Redité",
+    "Saniscara",
+    "Sukra",
+    "Soma"
+   ],
+   "answer": 0,
+   "explain": "Dina Redité.",
+   "img": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgSpeak": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgType": "passage",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-267"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Baca wacana! Kija ia melali?",
+   "choices": [
+    "ka pasih (ke pantai)",
+    "ka desa",
+    "ka gunung",
+    "ka pasar"
+   ],
+   "answer": 0,
+   "explain": "Tiang melali ka pasih.",
+   "img": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgSpeak": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgType": "passage",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-268"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Baca wacana! Meli apa ia ditu?",
+   "choices": [
+    "lumpia",
+    "yéh",
+    "nasi",
+    "jaja"
+   ],
+   "answer": 0,
+   "explain": "Ditu tiang meli lumpia.",
+   "img": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgSpeak": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgType": "passage",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-269"
   },
   {
    "level": 3,
    "ch": 5,
-   "type": "uraian",
-   "q": "Sebutkan tiga piranti sekolah!",
-   "answer": "Pensil, buku, pangapus (penghapus), penggaris, tas, krayon.",
-   "keywords": [
-    "pensil",
-    "buku",
-    "pangapus",
-    "penghapus",
-    "penggaris",
-    "tas"
+   "q": "Baca wacana! Dija ngentungang luu?",
+   "choices": [
+    "tong luu (tempat sampah)",
+    "biasé (pasir)",
+    "pasihé (laut)",
+    "jalan"
    ],
+   "answer": 0,
+   "explain": "Luuné entungang di tong luu.",
+   "img": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgSpeak": "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura.",
+   "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-088"
+   "id": "k1-bahasa_bali-270"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Luu ané anggon pupuk madan …",
+   "choices": [
+    "organik",
+    "residu",
+    "anorganik",
+    "plastik"
+   ],
+   "answer": 0,
+   "explain": "Sampah organik bisa jadi pupuk.",
+   "img": "♻️",
+   "imgSpeak": "",
+   "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-271"
   }
  ],
  "semesters": {

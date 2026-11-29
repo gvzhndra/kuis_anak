@@ -568,7 +568,7 @@
     while (out.length < n && guard++ < 200) {
       const q = gens.length ? makeGenerated(gens[Math.floor(Math.random() * gens.length)], level) : null;
       if (!q) break;
-      if (!out.some(o => o.q === q.q && o.img === q.img)) out.push(q);
+      if (!out.some(o => o.q === q.q && o.img === q.img && o.body === q.body)) out.push(q);
     }
     return shuffle(out);
   }
@@ -626,7 +626,7 @@
         q = Object.assign({}, q, { type: "input", answer: ans.replace(/\./g, ""), choices: undefined });
       }
       if (kind === "A" && q.type === "input") continue;
-      if (!out.some(o => o.q === q.q && o.img === q.img)) out.push(q);
+      if (!out.some(o => o.q === q.q && o.img === q.img && o.body === q.body)) out.push(q);
     }
     return out;
   }
@@ -683,6 +683,7 @@
   const fmtTime = s => `${Math.floor(s / 60)}:${String(Math.max(0, s % 60)).padStart(2, "0")}`;
 
   function imgBlock(q) {
+    if (q.body && window.BODY_SVG) return `<div class="qimg body">${window.BODY_SVG(q.body)}</div>`; // gambar tubuh + panah (js/tubuh.js)
     if (!q.img) return "";
     const kind = q.imgType || (/[a-zA-Z]{3,}/.test(q.img) ? (q.img.length > 60 ? "passage" : "text") : "");
     return `<div class="qimg ${kind}">${esc(q.img)}</div>`;
@@ -901,7 +902,7 @@
     const z = S.quiz;
     const corr = q => q.type === "input" || q.type === "uraian" ? q.answer : q.choices[q.answer];
     const items = S.lastWrong.map(x => `
-      <div class="rv"><div class="rq">${x.q.type === "uraian" ? "📝 " : x.q.type === "input" ? "✏️ " : ""}${esc(x.q.q)}</div>${x.q.img ? `<div class="re">${esc(x.q.img)}</div>` : ""}
+      <div class="rv"><div class="rq">${x.q.type === "uraian" ? "📝 " : x.q.type === "input" ? "✏️ " : ""}${esc(x.q.q)}</div>${x.q.body && window.BODY_SVG ? `<div class="re body">${window.BODY_SVG(x.q.body)}</div>` : x.q.img ? `<div class="re">${esc(x.q.img)}</div>` : ""}
         <div class="ra">${x.a ? `<span class="x">${x.q.type === "uraian" && x.a.score === 0.5 ? "🟡" : "✗"} Jawabanmu: ${esc(x.a.given)}</span><br>` : `<span class="x">✗ Belum dijawab</span><br>`}
         <span class="v">✓ ${x.q.type === "uraian" ? "Kunci" : "Jawaban benar"}: ${esc(corr(x.q))}</span></div>
         ${x.q.explain ? `<div class="re">💡 ${esc(x.q.explain)}</div>` : ""}</div>`).join("");

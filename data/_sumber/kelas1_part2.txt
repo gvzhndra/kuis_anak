@@ -2,18 +2,18 @@
 M|1|1|"Pekak" artinya …|kakek|nenek|ayah|adik|Pekak = kakek.
 M|2|1|"Beli" artinya …|kakak laki-laki|kakak perempuan|adik|ibu|Beli = kakak laki-laki.
 M|3|1|Salam penutup umat Hindu adalah …|Om Shanti Shanti Shanti Om|Om Swastyastu|Rahajeng semeng|Suksma|Diucapkan di akhir kegiatan.
-I|1|1|Bahasa Bali dari "ibu" adalah …|meme|Ibu = meme.
+I|1|1|Bahasa Bali dari "ibu" adalah …|mémé;meme|Ibu = mémé.
 I|2|1|Bahasa Bali dari "nenek" adalah …|dadong|Nenek = dadong.
 I|3|1|Salam pembuka: Om …|Swastyastu|Om Swastyastu.
-U|1|Sebutkan anggota keluargamu dalam bahasa Bali!|Bapa (ayah), meme (ibu), pekak (kakek), dadong (nenek), beli/mbok (kakak), adi (adik).|bapa, meme, pekak, dadong
-M|1|2|Angka 6 dalam bahasa Bali adalah …|nem|lima|pitu|papat|6 = nem.
+U|1|Sebutkan anggota keluargamu dalam bahasa Bali!|Bapa (ayah), mémé (ibu), pekak (kakek), dadong (nenek), beli/embok (kakak), adi (adik).|bapa, mémé, meme, pekak, dadong
+M|1|2|Angka 6 dalam bahasa Bali adalah …|nenem|lima|pitu|papat|6 = nenem.
 M|2|2|besik + besik = …|dua|telu|papat|besik|1 + 1 = 2 → dua.
 M|3|2|"Sia" adalah angka …|9|8|7|6|Sia = 9.
 I|1|2|Angka 2 dalam bahasa Bali adalah …|dua|2 = dua.
 I|2|2|Angka 3 dalam bahasa Bali adalah …|telu|3 = telu.
 I|3|2|Angka 7 dalam bahasa Bali adalah …|pitu|7 = pitu.
 U|2|Hitung dalam bahasa Bali dari 1 sampai 5!|besik, dua, telu, papat, lima.|besik, dua, telu, papat, lima
-M|1|3|"Mata" dalam bahasa Bali artinya …|mata|telinga|hidung|mulut|Mata = mata.
+M|1|3|"Paningalan" artinya …|mata|telinga|hidung|mulut|Paningalan = mata.
 M|2|3|"Putih" dalam bahasa Bali adalah …|putih|selem|barak|gadang|Putih = putih.
 M|3|3|"Be" artinya …|ikan|burung|ayam|kucing|Be = ikan.
 I|1|3|Bahasa Bali dari "kucing" adalah …|meong|Kucing = meong.

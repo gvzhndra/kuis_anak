@@ -1,0 +1,1608 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "langName": "Bali",
+ "note": "Mini materi Bahasa Bali kelas 1, kosakata sesuai LKS sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "kulawarga",
+   "icon": "👪",
+   "color": "var(--c1)",
+   "title": "Kulawarga",
+   "sub": "mémé, bapa, pekak, dadong + basa alus",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Kulawarga = keluarga",
+     "rows": [
+      {
+       "pic": "👨👩",
+       "a": "rerama",
+       "b": "orang tua",
+       "c": "bapa lan mémé"
+      },
+      {
+       "pic": "👨",
+       "a": "muani",
+       "b": "laki-laki",
+       "c": "bapa tuah rerama ané muani"
+      },
+      {
+       "pic": "👩",
+       "a": "luh",
+       "b": "perempuan",
+       "c": "mémé tuah rerama ané luh"
+      },
+      {
+       "pic": "👦👧",
+       "a": "nyama",
+       "b": "saudara",
+       "c": "alusné semeton"
+      }
+     ],
+     "tip": "Ketuk tiap baris untuk mendengar.",
+     "say": [
+      {
+       "text": "Rerama artinya orang tua. Muani artinya laki-laki. Luh artinya perempuan. Nyama artinya saudara.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "mémé",
+     "id": "ibu",
+     "pic": "👩",
+     "note": "Alusné: biang / ibu"
+    },
+    {
+     "en": "bapa",
+     "id": "ayah",
+     "pic": "👨",
+     "note": "Alusné: aji"
+    },
+    {
+     "en": "pekak",
+     "id": "kakek",
+     "pic": "👴",
+     "note": "Alusné: kakiang"
+    },
+    {
+     "en": "dadong",
+     "id": "nenek",
+     "pic": "👵",
+     "note": "Disebut juga odah · Alusné: niang / nini"
+    },
+    {
+     "en": "beli",
+     "id": "kakak laki-laki",
+     "pic": "👦",
+     "note": "Alusné: raka"
+    },
+    {
+     "en": "embok",
+     "id": "kakak perempuan",
+     "pic": "👧",
+     "note": "Alusné: raka"
+    },
+    {
+     "en": "adi",
+     "id": "adik",
+     "pic": "👶",
+     "note": "Alusné: rai"
+    },
+    {
+     "en": "tiang",
+     "id": "saya",
+     "pic": "🙋",
+     "note": "Alusné: titiang"
+    },
+    {
+     "en": "timpal",
+     "id": "teman",
+     "pic": "🤝",
+     "note": "Alusné: sawitra"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Mémé\" artinya …",
+     "choices": [
+      "ibu",
+      "ayah",
+      "nenek",
+      "kakak"
+     ],
+     "answer": 0,
+     "explain": "Mémé = ibu.",
+     "img": "👩",
+     "choiceLang": "id"
+    },
+    {
+     "q": "Kakak perempuan dalam bahasa Bali disebut …",
+     "choices": [
+      "embok",
+      "beli",
+      "adi",
+      "mémé"
+     ],
+     "answer": 0,
+     "explain": "Kakak perempuan = embok.",
+     "img": "👧"
+    },
+    {
+     "q": "Basa alus \"bapa\" adalah …",
+     "choices": [
+      "aji",
+      "raka",
+      "rai",
+      "niang"
+     ],
+     "answer": 0,
+     "explain": "Bapa → alusné aji."
+    },
+    {
+     "q": "Basa alus \"adi\" adalah …",
+     "choices": [
+      "rai",
+      "raka",
+      "aji",
+      "biang"
+     ],
+     "answer": 0,
+     "explain": "Adi → alusné rai."
+    },
+    {
+     "q": "Bapa tuah rerama ané …",
+     "choices": [
+      "muani",
+      "luh",
+      "cenik",
+      "tua"
+     ],
+     "answer": 0,
+     "explain": "Bapa = orang tua laki-laki (muani)."
+    }
+   ],
+   "quizMix": 3
+  },
+  {
+   "id": "umur",
+   "icon": "🧓",
+   "color": "var(--c2)",
+   "title": "Kelihan & Cenikan",
+   "sub": "lebih tua · lebih muda",
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Kelihan · Cenikan",
+     "rows": [
+      {
+       "pic": "⬆️",
+       "a": "kelihan",
+       "b": "lebih besar / lebih tua",
+       "c": "umurnya lebih banyak"
+      },
+      {
+       "pic": "⬇️",
+       "a": "cenikan",
+       "b": "lebih kecil / lebih muda",
+       "c": "umurnya lebih sedikit"
+      }
+     ],
+     "tip": "Teken = daripada. Beli kelihan teken adi = Kakak lebih tua daripada adik.",
+     "say": [
+      {
+       "text": "Kelihan artinya lebih besar, lebih tua. Cenikan artinya lebih kecil, lebih muda. Beli kelihan teken adi.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Contoh",
+     "rows": [
+      {
+       "pic": "👦",
+       "a": "Nyama muani kelihan",
+       "b": "madan beli",
+       "c": "kakak laki-laki"
+      },
+      {
+       "pic": "👧",
+       "a": "Nyama luh kelihan",
+       "b": "madan embok",
+       "c": "kakak perempuan"
+      },
+      {
+       "pic": "👶",
+       "a": "Adi",
+       "b": "nyama ané cenikan",
+       "c": "adik = saudara yang lebih kecil"
+      }
+     ],
+     "say": [
+      {
+       "text": "Nyama muani kelihan madan beli. Nyama luh kelihan madan embok. Adi tuah nyama ané cenikan.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Urutan anak di Bali",
+     "rows": [
+      {
+       "pic": "1️⃣",
+       "a": "Wayan / Putu / Gede",
+       "b": "anak pertama",
+       "c": "paling kelih (tua)"
+      },
+      {
+       "pic": "2️⃣",
+       "a": "Made / Kadek",
+       "b": "anak kedua"
+      },
+      {
+       "pic": "3️⃣",
+       "a": "Nyoman / Komang",
+       "b": "anak ketiga"
+      },
+      {
+       "pic": "4️⃣",
+       "a": "Ketut",
+       "b": "anak keempat",
+       "c": "paling cenik (muda)"
+      }
+     ],
+     "tip": "Wayan kelihan teken Made. Ketut cenikan teken Nyoman.",
+     "say": [
+      {
+       "text": "Wayan anak pertama, paling kelih. Made anak kedua. Nyoman anak ketiga. Ketut anak keempat, paling cenik.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "orders": [
+    {
+     "title": "Urutkan dari ané paling kelih (tua)",
+     "icon": "👴",
+     "steps": [
+      {
+       "pic": "👴",
+       "t": "pekak (70 tahun)"
+      },
+      {
+       "pic": "👨",
+       "t": "bapa (40 tahun)"
+      },
+      {
+       "pic": "👦",
+       "t": "beli (9 tahun)"
+      },
+      {
+       "pic": "👶",
+       "t": "adi (3 tahun)"
+      }
+     ]
+    },
+    {
+     "title": "Urutkan dari ané paling kelih (tua)",
+     "icon": "👵",
+     "steps": [
+      {
+       "pic": "👵",
+       "t": "dadong (65 tahun)"
+      },
+      {
+       "pic": "👩",
+       "t": "mémé (35 tahun)"
+      },
+      {
+       "pic": "👧",
+       "t": "embok (10 tahun)"
+      },
+      {
+       "pic": "👶",
+       "t": "adi (2 tahun)"
+      }
+     ]
+    },
+    {
+     "title": "Urutkan anak dari ané paling kelih",
+     "icon": "👨‍👩‍👧‍👦",
+     "steps": [
+      {
+       "pic": "1️⃣",
+       "t": "Wayan"
+      },
+      {
+       "pic": "2️⃣",
+       "t": "Made"
+      },
+      {
+       "pic": "3️⃣",
+       "t": "Nyoman"
+      },
+      {
+       "pic": "4️⃣",
+       "t": "Ketut"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Kelihan\" artinya …",
+     "choices": [
+      "lebih besar / lebih tua",
+      "lebih kecil / lebih muda",
+      "sama besar",
+      "paling kecil"
+     ],
+     "answer": 0,
+     "explain": "Kelihan = lebih tua.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "\"Cenikan\" artinya …",
+     "choices": [
+      "lebih kecil / lebih muda",
+      "lebih besar / lebih tua",
+      "sama besar",
+      "paling tua"
+     ],
+     "answer": 0,
+     "explain": "Cenikan = lebih muda.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "Adi tuah nyama ané …",
+     "choices": [
+      "cenikan",
+      "kelihan",
+      "samping",
+      "muani"
+     ],
+     "answer": 0,
+     "explain": "Adi = saudara yang lebih kecil.",
+     "img": "👶"
+    },
+    {
+     "q": "Nyama luh kelihan madan …",
+     "choices": [
+      "embok",
+      "beli",
+      "adi",
+      "raka"
+     ],
+     "answer": 0,
+     "explain": "Kakak perempuan = embok.",
+     "img": "👧"
+    },
+    {
+     "q": "Beli 9 tahun, adi 3 tahun. Beli … teken adi.",
+     "choices": [
+      "kelihan",
+      "cenikan",
+      "luh",
+      "patuh"
+     ],
+     "answer": 0,
+     "explain": "9 lebih banyak dari 3 → beli kelihan.",
+     "img": "👦👶"
+    },
+    {
+     "q": "Siapa ané paling kelih (paling tua)?",
+     "choices": [
+      "pekak",
+      "bapa",
+      "beli",
+      "adi"
+     ],
+     "answer": 0,
+     "explain": "Pekak (kakek) paling tua.",
+     "img": "👴👨👦👶"
+    },
+    {
+     "q": "Siapa ané cenikan: Made atau Ketut?",
+     "choices": [
+      "Ketut",
+      "Made",
+      "patuh (sama)",
+      "Wayan"
+     ],
+     "answer": 0,
+     "explain": "Ketut anak keempat, lebih muda dari Made."
+    }
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "angka",
+   "icon": "🔢",
+   "color": "var(--c4)",
+   "title": "Wilangan 1–10",
+   "sub": "besik, dua, telu … dasa",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "besik",
+     "id": "satu",
+     "pic": "1️⃣",
+     "note": "🍎"
+    },
+    {
+     "en": "dua",
+     "id": "dua",
+     "pic": "2️⃣",
+     "note": "🍎🍎"
+    },
+    {
+     "en": "telu",
+     "id": "tiga",
+     "pic": "3️⃣",
+     "note": "🍎🍎🍎"
+    },
+    {
+     "en": "papat",
+     "id": "empat",
+     "pic": "4️⃣",
+     "note": "🍎🍎🍎🍎"
+    },
+    {
+     "en": "lima",
+     "id": "lima",
+     "pic": "5️⃣",
+     "note": "🕷️×5"
+    },
+    {
+     "en": "nenem",
+     "id": "enam",
+     "pic": "6️⃣",
+     "note": "🐞×6"
+    },
+    {
+     "en": "pitu",
+     "id": "tujuh",
+     "pic": "7️⃣",
+     "note": "🍦×7"
+    },
+    {
+     "en": "kutus",
+     "id": "delapan",
+     "pic": "8️⃣",
+     "note": "🎁×8"
+    },
+    {
+     "en": "sia",
+     "id": "sembilan",
+     "pic": "9️⃣",
+     "note": "🍭×9 · alusné: sanga"
+    },
+    {
+     "en": "dasa",
+     "id": "sepuluh",
+     "pic": "🔟",
+     "note": "🌸×10"
+    }
+   ],
+   "orders": [
+    {
+     "title": "Urutkan angka 1 sampai 5",
+     "icon": "🔢",
+     "steps": [
+      {
+       "pic": "1️⃣",
+       "t": "besik"
+      },
+      {
+       "pic": "2️⃣",
+       "t": "dua"
+      },
+      {
+       "pic": "3️⃣",
+       "t": "telu"
+      },
+      {
+       "pic": "4️⃣",
+       "t": "papat"
+      },
+      {
+       "pic": "5️⃣",
+       "t": "lima"
+      }
+     ]
+    },
+    {
+     "title": "Urutkan angka 6 sampai 10",
+     "icon": "🔢",
+     "steps": [
+      {
+       "pic": "6️⃣",
+       "t": "nenem"
+      },
+      {
+       "pic": "7️⃣",
+       "t": "pitu"
+      },
+      {
+       "pic": "8️⃣",
+       "t": "kutus"
+      },
+      {
+       "pic": "9️⃣",
+       "t": "sia"
+      },
+      {
+       "pic": "🔟",
+       "t": "dasa"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "🥕🥕🥕🥕🥕🥕🥕🥕 Kuda ada wortel? (berapa?)",
+     "choices": [
+      "kutus",
+      "sia",
+      "pitu",
+      "nenem"
+     ],
+     "answer": 0,
+     "explain": "Ada 8 = kutus."
+    },
+    {
+     "q": "🍎🍎 + 🍎🍎 Kuda dadiné? (jadi berapa?)",
+     "choices": [
+      "papat",
+      "lima",
+      "nenem",
+      "telu"
+     ],
+     "answer": 0,
+     "explain": "2 + 2 = 4 = papat."
+    },
+    {
+     "q": "Angka 6 dalam bahasa Bali adalah …",
+     "choices": [
+      "nenem",
+      "lima",
+      "pitu",
+      "sia"
+     ],
+     "answer": 0,
+     "explain": "6 = nenem."
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "awak",
+   "icon": "🧍",
+   "color": "var(--c3)",
+   "title": "Angga Sarira",
+   "sub": "duur, paningalan, pala, siku …",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Angga sarira = bagian tubuh",
+     "rows": [
+      {
+       "pic": "👀",
+       "a": "paningalan",
+       "b": "anggon ningalin (melihat)"
+      },
+      {
+       "pic": "👂",
+       "a": "kuping",
+       "b": "anggon ningeh (mendengar)"
+      },
+      {
+       "pic": "👃",
+       "a": "cunguh",
+       "b": "anggon ngadek bo (mencium)"
+      },
+      {
+       "pic": "🦶",
+       "a": "batis",
+       "b": "anggon majalan (berjalan)"
+      }
+     ],
+     "tip": "Lihat panah merah di gambar, lalu sebutkan nama bagiannya.",
+     "say": [
+      {
+       "text": "Angga sarira artinya bagian tubuh. Paningalan untuk melihat. Kuping untuk mendengar. Cunguh untuk mencium bau. Batis untuk berjalan.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "duur",
+     "id": "kepala",
+     "body": "duur",
+     "note": "Alusné: prabu"
+    },
+    {
+     "en": "bok",
+     "id": "rambut",
+     "body": "bok",
+     "note": "Alusné: rambut"
+    },
+    {
+     "en": "gidat",
+     "id": "dahi",
+     "body": "gidat"
+    },
+    {
+     "en": "alis",
+     "id": "alis",
+     "body": "alis",
+     "note": "Alusné: wimba / rarik"
+    },
+    {
+     "en": "paningalan",
+     "id": "mata",
+     "body": "paningalan",
+     "note": "Alusné: panyingakan"
+    },
+    {
+     "en": "kuping",
+     "id": "telinga",
+     "body": "kuping",
+     "note": "Alusné: karna"
+    },
+    {
+     "en": "cunguh",
+     "id": "hidung",
+     "body": "cunguh",
+     "note": "Alusné: irung"
+    },
+    {
+     "en": "pipi",
+     "id": "pipi",
+     "body": "pipi",
+     "note": "Alusné: pangarasan"
+    },
+    {
+     "en": "bibih",
+     "id": "mulut",
+     "body": "bibih",
+     "note": "Alusné: lambé"
+    },
+    {
+     "en": "jagut",
+     "id": "dagu",
+     "body": "jagut",
+     "note": "Alusné: lelenték"
+    },
+    {
+     "en": "baong",
+     "id": "leher",
+     "body": "baong",
+     "note": "Alusné: kanta"
+    },
+    {
+     "en": "pala",
+     "id": "bahu",
+     "body": "pala",
+     "note": "Alusné: bahu"
+    },
+    {
+     "en": "tangkah",
+     "id": "dada",
+     "body": "tangkah",
+     "note": "Alusné: dada / wijang"
+    },
+    {
+     "en": "pungsed",
+     "id": "pusar",
+     "body": "pungsed",
+     "note": "Alusné: udel"
+    },
+    {
+     "en": "siku",
+     "id": "siku",
+     "body": "siku",
+     "note": "Alusné: lentuk"
+    },
+    {
+     "en": "lima",
+     "id": "tangan",
+     "body": "lima",
+     "note": "Alusné: tangan"
+    },
+    {
+     "en": "jeriji lima",
+     "id": "jari tangan",
+     "body": "jeriji lima",
+     "note": "Alusné: agrakara"
+    },
+    {
+     "en": "entud",
+     "id": "lutut",
+     "body": "entud",
+     "note": "Alusné: jejengku"
+    },
+    {
+     "en": "batis",
+     "id": "kaki",
+     "body": "batis",
+     "note": "Alusné: cokor"
+    },
+    {
+     "en": "jeriji batis",
+     "id": "jari kaki",
+     "body": "jeriji batis",
+     "note": "Alusné: jerijin cokor"
+    },
+    {
+     "en": "gigi",
+     "id": "gigi",
+     "pic": "😁",
+     "note": "Alusné: untu"
+    },
+    {
+     "en": "layah",
+     "id": "lidah",
+     "pic": "👅",
+     "note": "Alusné: ilat"
+    },
+    {
+     "en": "kuku",
+     "id": "kuku",
+     "pic": "💅",
+     "note": "Alusné: kuku"
+    },
+    {
+     "type": "rule",
+     "title": "Ngraksa awak (menjaga tubuh)",
+     "rows": [
+      {
+       "pic": "🪥",
+       "a": "Siaktin giginé",
+       "b": "apang kedas (bersih)"
+      },
+      {
+       "pic": "🧴",
+       "a": "Boké daki",
+       "b": "patut mambuh (keramas)"
+      },
+      {
+       "pic": "🚿",
+       "a": "Panjusang awaké",
+       "b": "apang kedas"
+      },
+      {
+       "pic": "💅",
+       "a": "Kukuné lantang",
+       "b": "patut getep (dipotong)"
+      }
+     ],
+     "say": [
+      {
+       "text": "Sikat gigi supaya bersih. Rambut kotor harus keramas. Mandi supaya badan bersih. Kuku panjang harus dipotong.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Kuping gunané anggon …",
+     "choices": [
+      "ningeh",
+      "mamunyi",
+      "ngugut",
+      "majalan"
+     ],
+     "answer": 0,
+     "explain": "Kuping untuk mendengar.",
+     "img": "👂"
+    },
+    {
+     "q": "Duur paningalan ada …",
+     "choices": [
+      "alis",
+      "gidat",
+      "poni",
+      "pipi"
+     ],
+     "answer": 0,
+     "explain": "Di atas mata ada alis."
+    },
+    {
+     "q": "Kukuné lantang patut …",
+     "choices": [
+      "getep",
+      "depang",
+      "piara",
+      "cet"
+     ],
+     "answer": 0,
+     "explain": "Kuku panjang harus dipotong (getep).",
+     "img": "💅"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "warna",
+   "icon": "🎨",
+   "color": "var(--c6)",
+   "title": "Adan Warna",
+   "sub": "barak, pelung, kuning, tangi …",
+   "cards": [
+    {
+     "en": "barak",
+     "id": "merah",
+     "color": "#E53935",
+     "note": "Liu buah mawarna barak 🍎🍓"
+    },
+    {
+     "en": "pelung",
+     "id": "biru",
+     "color": "#1E88E5",
+     "note": "Langité masi pelung"
+    },
+    {
+     "en": "kuning",
+     "id": "kuning",
+     "color": "#FDD835",
+     "note": "Matan ainé kuning ☀️"
+    },
+    {
+     "en": "coklat",
+     "id": "coklat",
+     "color": "#8D5524",
+     "note": "Tanahé warnané coklat"
+    },
+    {
+     "en": "tangi",
+     "id": "ungu",
+     "color": "#8E24AA",
+     "note": "Angguré mawarna tangi 🍇"
+    },
+    {
+     "en": "putih",
+     "id": "putih",
+     "color": "#FFFFFF",
+     "note": "Putih ento kedas ⛄"
+    },
+    {
+     "en": "selem",
+     "id": "hitam",
+     "color": "#222222",
+     "note": "Lelawah (kelelawar) mawarna selem 🦇"
+    },
+    {
+     "en": "gadang",
+     "id": "hijau",
+     "color": "#43A047",
+     "note": "Don (daun) mawarna gadang 🍃"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warnan bendéra Indonésiané …",
+     "choices": [
+      "barak-putih",
+      "tangi-putih",
+      "pelung-putih",
+      "gadang-kuning"
+     ],
+     "answer": 0,
+     "explain": "Merah putih = barak-putih.",
+     "img": "🇮🇩"
+    },
+    {
+     "q": "Warnan tanahé …",
+     "choices": [
+      "coklat",
+      "kuning",
+      "selem",
+      "pelung"
+     ],
+     "answer": 0,
+     "explain": "Tanah = coklat.",
+     "img": "🟫"
+    },
+    {
+     "q": "Angguré mawarna …",
+     "choices": [
+      "tangi",
+      "pelung",
+      "barak",
+      "kuning"
+     ],
+     "answer": 0,
+     "explain": "Anggur = tangi (ungu).",
+     "img": "🍇"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "hobi",
+   "icon": "⚽",
+   "color": "var(--c5)",
+   "title": "Dedemenan",
+   "sub": "ngigel, magending, mamaca …",
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Dedemenan = kegemaran",
+     "rows": [
+      {
+       "pic": "😊",
+       "a": "dedemenan",
+       "b": "kegemaran / hobi",
+       "c": "ané liang (senang) kalaksanayang"
+      }
+     ],
+     "tip": "Liang mamaca, ngigel, masepéda madan dedemenan.",
+     "say": [
+      {
+       "text": "Dedemenan artinya kegemaran. Liang mamaca, ngigel, masepéda madan dedemenan.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "ngigel",
+     "id": "menari",
+     "pic": "💃",
+     "ex": "Anak ngigel."
+    },
+    {
+     "en": "magending",
+     "id": "bernyanyi",
+     "pic": "🎤",
+     "ex": "Anak magending."
+    },
+    {
+     "en": "mamaca",
+     "id": "membaca",
+     "pic": "📖",
+     "ex": "Anak mamaca."
+    },
+    {
+     "en": "mancing",
+     "id": "memancing",
+     "pic": "🎣",
+     "ex": "Anak mancing."
+    },
+    {
+     "en": "main bal",
+     "id": "main bola",
+     "pic": "⚽",
+     "ex": "Anak main bal."
+    },
+    {
+     "en": "ngelangi",
+     "id": "berenang",
+     "pic": "🏊",
+     "ex": "Anak ngelangi."
+    },
+    {
+     "en": "masepéda",
+     "id": "bersepeda",
+     "pic": "🚲",
+     "ex": "Anak masepéda."
+    },
+    {
+     "en": "mendaki",
+     "id": "mendaki gunung",
+     "pic": "🥾",
+     "ex": "Anak mendaki."
+    },
+    {
+     "en": "masak",
+     "id": "memasak",
+     "pic": "🍳",
+     "ex": "Anak masak."
+    },
+    {
+     "en": "magambel",
+     "id": "main gamelan",
+     "pic": "🥁",
+     "ex": "Anak magambel."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Liang mamaca, ngigel, masepéda madan …",
+     "choices": [
+      "dedemenan",
+      "geginan",
+      "gegaén",
+      "pelajahan"
+     ],
+     "answer": 0,
+     "explain": "Kegemaran = dedemenan."
+    },
+    {
+     "q": "Suara ngiringin anak ngigel madan …",
+     "choices": [
+      "gamelan",
+      "piano",
+      "radio",
+      "suling"
+     ],
+     "answer": 0,
+     "explain": "Tari Bali diiringi gamelan.",
+     "img": "💃🥁"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "dina",
+   "icon": "📅",
+   "color": "var(--c4)",
+   "title": "Adan Dina",
+   "sub": "Redité, Soma, Anggara …",
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Mamaca adan dina",
+     "rows": [
+      {
+       "pic": "1",
+       "a": "Redité · Minggu",
+       "b": "Nyiapin buku lan PR",
+       "c": "Kapertama"
+      },
+      {
+       "pic": "2",
+       "a": "Soma · Senin",
+       "b": "Muridé upacara bendéra",
+       "c": "Kaping kalih"
+      },
+      {
+       "pic": "3",
+       "a": "Anggara · Selasa",
+       "b": "PRné liu tondén magaé",
+       "c": "Kaping tiga"
+      },
+      {
+       "pic": "4",
+       "a": "Buda · Rabu",
+       "b": "Jalané tusing bes macet",
+       "c": "Kaping pat"
+      },
+      {
+       "pic": "5",
+       "a": "Wraspati · Kamis",
+       "b": "Rahina mabaju adat Bali",
+       "c": "Kaping lima"
+      },
+      {
+       "pic": "6",
+       "a": "Sukra · Jumat",
+       "b": "Galah masuk kejep",
+       "c": "Kaping nem"
+      },
+      {
+       "pic": "7",
+       "a": "Saniscara · Sabtu",
+       "b": "Muridé tusing masuk",
+       "c": "Kaping pitu"
+      }
+     ],
+     "tip": "Seminggu ada 7 (pitu) dina. Ketuk tiap baris untuk mendengar.",
+     "say": [
+      {
+       "text": "Kapertama Redité, Minggu. Kaping kalih Soma, Senin. Kaping tiga Anggara, Selasa. Kaping pat Buda, Rabu. Kaping lima Wraspati, Kamis. Kaping nem Sukra, Jumat. Kaping pitu Saniscara, Sabtu.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Dibi · Jani · Mani",
+     "rows": [
+      {
+       "pic": "⬅️",
+       "a": "dibi",
+       "b": "kemarin"
+      },
+      {
+       "pic": "📍",
+       "a": "jani",
+       "b": "sekarang / hari ini"
+      },
+      {
+       "pic": "➡️",
+       "a": "mani",
+       "b": "besok"
+      }
+     ],
+     "tip": "Jani Redité → dibi Saniscara, mani Soma.",
+     "say": [
+      {
+       "text": "Dibi artinya kemarin. Jani artinya hari ini. Mani artinya besok. Jani Redité, dibi Saniscara, mani Soma.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "orders": [
+    {
+     "title": "Urutkan dina dari Redité",
+     "icon": "📅",
+     "steps": [
+      {
+       "pic": "📅",
+       "t": "Redité (Minggu)"
+      },
+      {
+       "pic": "📅",
+       "t": "Soma (Senin)"
+      },
+      {
+       "pic": "📅",
+       "t": "Anggara (Selasa)"
+      },
+      {
+       "pic": "📅",
+       "t": "Buda (Rabu)"
+      },
+      {
+       "pic": "📅",
+       "t": "Wraspati (Kamis)"
+      },
+      {
+       "pic": "📅",
+       "t": "Sukra (Jumat)"
+      },
+      {
+       "pic": "📅",
+       "t": "Saniscara (Sabtu)"
+      }
+     ]
+    },
+    {
+     "title": "Urutkan dina dari Soma",
+     "icon": "📅",
+     "steps": [
+      {
+       "pic": "📅",
+       "t": "Soma"
+      },
+      {
+       "pic": "📅",
+       "t": "Anggara"
+      },
+      {
+       "pic": "📅",
+       "t": "Buda"
+      },
+      {
+       "pic": "📅",
+       "t": "Wraspati"
+      },
+      {
+       "pic": "📅",
+       "t": "Sukra"
+      },
+      {
+       "pic": "📅",
+       "t": "Saniscara"
+      },
+      {
+       "pic": "📅",
+       "t": "Redité"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Soma\" Indonésiané hari …",
+     "choices": [
+      "Senin",
+      "Minggu",
+      "Selasa",
+      "Rabu"
+     ],
+     "answer": 0,
+     "explain": "Soma = Senin.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "Rabu basa Baliné …",
+     "choices": [
+      "Buda",
+      "Sukra",
+      "Anggara",
+      "Soma"
+     ],
+     "answer": 0,
+     "explain": "Rabu = Buda."
+    },
+    {
+     "q": "Jani Redité, buin mani …",
+     "choices": [
+      "Soma",
+      "Anggara",
+      "Buda",
+      "Saniscara"
+     ],
+     "answer": 0,
+     "explain": "Setelah Redité adalah Soma."
+    },
+    {
+     "q": "Mani Buda, buin aminggu …",
+     "choices": [
+      "Buda",
+      "Wraspati",
+      "Soma",
+      "Sukra"
+     ],
+     "answer": 0,
+     "explain": "Seminggu lagi harinya sama."
+    },
+    {
+     "q": "Muridé upacara bendéra dina …",
+     "choices": [
+      "Soma",
+      "Sukra",
+      "Saniscara",
+      "Redité"
+     ],
+     "answer": 0,
+     "explain": "Upacara hari Senin = Soma."
+    },
+    {
+     "q": "Wraspati Indonésiané …",
+     "choices": [
+      "Kamis",
+      "Selasa",
+      "Rabu",
+      "Jumat"
+     ],
+     "answer": 0,
+     "explain": "Wraspati = Kamis.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "Jani Anggara. Dibi …",
+     "choices": [
+      "Soma",
+      "Buda",
+      "Redité",
+      "Sukra"
+     ],
+     "answer": 0,
+     "explain": "Sebelum Anggara adalah Soma."
+    }
+   ],
+   "quizMix": 5
+  },
+  {
+   "id": "rahajeng",
+   "icon": "🌅",
+   "color": "var(--c5)",
+   "title": "Salam Rahajeng",
+   "sub": "semeng, tengai, sanja, wengi",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Rahajeng … = Selamat …",
+     "rows": [
+      {
+       "pic": "🌅",
+       "a": "Rahajeng semeng",
+       "b": "Selamat pagi"
+      },
+      {
+       "pic": "☀️",
+       "a": "Rahajeng tengai",
+       "b": "Selamat siang"
+      },
+      {
+       "pic": "🌇",
+       "a": "Rahajeng sanja",
+       "b": "Selamat sore"
+      },
+      {
+       "pic": "🌙",
+       "a": "Rahajeng wengi",
+       "b": "Selamat malam"
+      }
+     ],
+     "tip": "Semeng = pagi, tengai = siang, sanja = sore, wengi = malam.",
+     "say": [
+      {
+       "text": "Rahajeng semeng, Selamat pagi. Rahajeng tengai, Selamat siang. Rahajeng sanja, Selamat sore. Rahajeng wengi, Selamat malam.",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "Rahajeng semeng",
+     "id": "Selamat pagi",
+     "pic": "🌅"
+    },
+    {
+     "en": "Rahajeng tengai",
+     "id": "Selamat siang",
+     "pic": "☀️"
+    },
+    {
+     "en": "Rahajeng sanja",
+     "id": "Selamat sore",
+     "pic": "🌇"
+    },
+    {
+     "en": "Rahajeng wengi",
+     "id": "Selamat malam",
+     "pic": "🌙"
+    }
+   ],
+   "orders": [
+    {
+     "title": "Urutkan dari semeng (pagi) kanti wengi (malam)",
+     "icon": "🕐",
+     "steps": [
+      {
+       "pic": "🌅",
+       "t": "Rahajeng semeng"
+      },
+      {
+       "pic": "☀️",
+       "t": "Rahajeng tengai"
+      },
+      {
+       "pic": "🌇",
+       "t": "Rahajeng sanja"
+      },
+      {
+       "pic": "🌙",
+       "t": "Rahajeng wengi"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pagi-pagi bertemu guru di sekolah. Kita mengucapkan …",
+     "choices": [
+      "Rahajeng semeng",
+      "Rahajeng wengi",
+      "Rahajeng sanja",
+      "Rahajeng tengai"
+     ],
+     "answer": 0,
+     "explain": "Pagi → Rahajeng semeng.",
+     "img": "🌅🏫"
+    },
+    {
+     "q": "Bulan sudah bersinar 🌙. Salam yang tepat adalah …",
+     "choices": [
+      "Rahajeng wengi",
+      "Rahajeng semeng",
+      "Rahajeng tengai",
+      "Suksma"
+     ],
+     "answer": 0,
+     "explain": "Malam → Rahajeng wengi.",
+     "img": "🌙"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "piranti",
+   "icon": "✏️",
+   "color": "var(--c3)",
+   "title": "Piranti Masekolah",
+   "sub": "potlot, pengapus, pengaris …",
+   "cards": [
+    {
+     "en": "potlot",
+     "id": "pensil",
+     "pic": "✏️",
+     "note": "anggon nulis (menulis)"
+    },
+    {
+     "en": "pengapus",
+     "id": "penghapus",
+     "svg": "eraser",
+     "note": "anggon ngapus (menghapus)"
+    },
+    {
+     "en": "pengaris",
+     "id": "penggaris",
+     "pic": "📏",
+     "note": "anggon ngaris (menggaris)"
+    },
+    {
+     "en": "tas",
+     "id": "tas",
+     "pic": "🎒",
+     "note": "anggon ngaba buku"
+    },
+    {
+     "en": "krayon",
+     "id": "krayon",
+     "pic": "🖍️",
+     "note": "anggon ngwarnin gambar"
+    },
+    {
+     "en": "gunting",
+     "id": "gunting",
+     "pic": "✂️",
+     "note": "anggon ngunting"
+    },
+    {
+     "en": "klip kertas",
+     "id": "penjepit kertas",
+     "pic": "📎",
+     "note": "anggon nyepit kertas"
+    },
+    {
+     "en": "buku gambar",
+     "id": "buku gambar",
+     "pic": "🎨",
+     "note": "anggon ngambar"
+    },
+    {
+     "type": "rule",
+     "title": "Piranti lianan (lainnya)",
+     "rows": [
+      {
+       "pic": "✏️",
+       "a": "pengerot",
+       "b": "rautan",
+       "c": "anggon nglanyingin pénsil"
+      },
+      {
+       "pic": "📄",
+       "a": "kacip",
+       "b": "stapler",
+       "c": "anggon ngacip kertas"
+      },
+      {
+       "pic": "🩹",
+       "a": "pléster",
+       "b": "selotip"
+      },
+      {
+       "pic": "📓",
+       "a": "buku garis telu",
+       "b": "untuk menulis halus"
+      }
+     ],
+     "say": [
+      {
+       "text": "Pengerot untuk meruncingkan pensil. Kacip untuk menjepret kertas. Pléster adalah selotip. Buku garis telu untuk menulis halus.",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Piranti anggon nulis madan …",
+     "choices": [
+      "potlot",
+      "pengapus",
+      "tas",
+      "pengaris"
+     ],
+     "answer": 0,
+     "explain": "Pensil = potlot.",
+     "img": "✏️"
+    },
+    {
+     "q": "Piranti anggon nglanyingin pénsil …",
+     "choices": [
+      "pengerot",
+      "kacip",
+      "pléster",
+      "pengaris"
+     ],
+     "answer": 0,
+     "explain": "Rautan = pengerot."
+    },
+    {
+     "q": "Ené tongos iraga … (sekolah)",
+     "choices": [
+      "malajah",
+      "macanda",
+      "malaib",
+      "masare"
+     ],
+     "answer": 0,
+     "explain": "Sekolah tempat kita belajar.",
+     "img": "🏫"
+    }
+   ],
+   "quizMix": 2
+  },
+  {
+   "id": "keneh",
+   "icon": "😊",
+   "color": "var(--c2)",
+   "title": "Liang lan Sebet",
+   "sub": "senang dan sedih",
+   "cards": [
+    {
+     "en": "liang",
+     "id": "senang",
+     "pic": "😄",
+     "ex": "Tiang liang melali ka kebun binatang."
+    },
+    {
+     "en": "sebet",
+     "id": "sedih",
+     "pic": "😢",
+     "ex": "Made sebet meongné ilang."
+    },
+    {
+     "en": "gedeg",
+     "id": "marah",
+     "pic": "😠"
+    },
+    {
+     "en": "jejeh",
+     "id": "takut",
+     "pic": "😨"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Maan hadiah (dapat hadiah) 🎁, kenehné …",
+     "choices": [
+      "liang",
+      "sebet",
+      "gedeg",
+      "jejeh"
+     ],
+     "answer": 0,
+     "explain": "Dapat hadiah → liang (senang).",
+     "img": "🎁"
+    },
+    {
+     "q": "Meongné ilang (kucingnya hilang), kenehné …",
+     "choices": [
+      "sebet",
+      "liang",
+      "gedeg",
+      "jejeh"
+     ],
+     "answer": 0,
+     "explain": "Kucing hilang → sebet (sedih).",
+     "img": "🐈"
+    }
+   ],
+   "quizMix": 2
+  }
+ ]
+}

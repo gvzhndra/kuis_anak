@@ -54,35 +54,210 @@ B(3, 1, "Saat makenalan, pertama kita mengucapkan salam …", "Om Swastyastu", [
 B(3, 1, "\"Tiang mumah ring Gianyar\" artinya …", "Saya tinggal di Gianyar", ["Saya sekolah di Gianyar", "Nama saya Gianyar", "Saya suka Gianyar"], "Mumah ring = tinggal di.", **ID)
 I(1, "bahasa_bali", 2, 1, "Lengkapi: \"… tiang Komang.\" (nama saya Komang)", "Wastan;wastane", "Wastan tiang Komang.")
 U(1, "bahasa_bali", 1, "Perkenalkan dirimu dalam bahasa Bali!", "Om Swastyastu. Wastan tiang … . Tiang mumah ring … . Suksma.", ["swastyastu", "wastan tiang", "mumah", "suksma"])
-# TP 5 Adan-adan dina → Bab 4 (baru)
-DINA = [("Redite", "Minggu"), ("Soma", "Senin"), ("Anggara", "Selasa"), ("Buda", "Rabu"), ("Wraspati", "Kamis"), ("Sukra", "Jumat"), ("Saniscara", "Sabtu")]
+# ======== Bahasa Bali kelas 1 — kosakata disamakan dengan LKS sekolah (Bahasa Bali Kelas 1 SD/MI Semester 1, Kurikulum Merdeka)
+# Bab LKS → bab di aplikasi: Diriku (angga sarira, angka) → Bab 2/3 · Kegemaranku (dedemenan, warna, adan dina) → Bab 3/4
+#                            Keluargaku (kulawarga + basa alus) → Bab 1 · Pengalamanku (liang/sebet, piranti) → Bab 5
+# ---- Kulawarga + basa alus (LKS Bab 3) → Bab 1
+KUL = [("mémé", "ibu", "biang"), ("bapa", "ayah", "aji"), ("tiang", "saya", "titiang"), ("beli", "kakak laki-laki", "raka"),
+       ("embok", "kakak perempuan", "raka"), ("adi", "adik", "rai"), ("pekak", "kakek", "kakiang"), ("dadong", "nenek", "niang"),
+       ("nyama", "saudara", "semeton"), ("timpal", "teman", "sawitra")]
+for i, (bl, idn, al) in enumerate(KUL):
+    if bl in ("pekak", "beli"): continue  # sudah ada di bank lama
+    others = [k[1] for k in KUL if k[1] != idn]
+    B(1 + (i % 3), 1, f"\"{bl.capitalize()}\" artinya …", idn, [others[(i + 1) % 9], others[(i + 4) % 9], others[(i + 7) % 9]], f"{bl.capitalize()} = {idn}. Alusné: {al}.", **ID)
+for i, (bl, idn, al) in enumerate(KUL):
+    if bl in ("embok",): continue  # raka dipakai untuk beli & embok
+    others = [a for a in dict.fromkeys(k[2] for k in KUL) if a != al]
+    B(2 + (i % 2), 1, f"Basa alus \"{bl}\" ({idn}) adalah …", al, [others[(i + 2) % len(others)], others[(i + 5) % len(others)], others[(i + 7) % len(others)]], f"{bl.capitalize()} → alusné {al}.")
+B(1, 1, "Bahasa Bali dari \"kakak perempuan\" adalah …", "embok", ["beli", "adi", "mémé"], "Kakak perempuan = embok.", "👧")
+B(1, 1, "Odah artinya …", "nenek", ["kakek", "ibu", "adik"], "Odah / dadong = nenek.", "👵", **ID)
+B(2, 1, "Bapa tuah rerama ané …", "muani", ["luh", "cenik", "tua"], "Bapa (ayah) = orang tua laki-laki (muani).")
+B(2, 1, "Mémé tuah rerama ané …", "luh", ["muani", "wayah", "cenik"], "Mémé (ibu) = orang tua perempuan (luh).")
+B(2, 1, "\"Rerama\" artinya …", "orang tua (ayah dan ibu)", ["teman", "adik", "guru"], "Rerama = orang tua.", **ID)
+B(2, 1, "\"Muani\" artinya … , \"luh\" artinya …", "laki-laki, perempuan", ["perempuan, laki-laki", "besar, kecil", "tua, muda"], "Muani = laki-laki, luh = perempuan.", **ID)
+B(2, 1, "Adi tuah nyama ané …", "cenikan", ["kelihan", "samping", "tuaan"], "Adi = saudara yang lebih kecil (lebih muda) = cenikan.", "👶")
+B(2, 1, "Nyama luh kelihan madan …", "embok", ["beli", "adi", "raka"], "Saudara perempuan yang lebih besar (lebih tua) = embok.", "👧")
+B(2, 1, "Nyama muani kelihan madan …", "beli", ["embok", "adi", "pekak"], "Saudara laki-laki yang lebih besar (lebih tua) = beli.", "👦")
+B(3, 1, "\"Kelihan\" artinya …", "lebih besar / lebih tua", ["lebih kecil / lebih muda", "sama besar", "paling kecil"], "Kelihan = lebih besar (lebih tua). Cenikan = lebih kecil (lebih muda).", **ID)
+B(3, 1, "\"Cenikan\" artinya …", "lebih kecil / lebih muda", ["lebih besar / lebih tua", "sama besar", "paling tua"], "Cenikan = lebih kecil (lebih muda).", **ID)
+B(3, 1, "Beli 9 tiban (tahun), adi 4 tiban. Beli … teken adi.", "kelihan", ["cenikan", "patuh", "luh"], "9 lebih banyak dari 4 → beli kelihan (lebih tua).", "👦👶")
+B(3, 1, "Embok 10 tiban, Made 6 tiban. Made … teken embok.", "cenikan", ["kelihan", "muani", "tua"], "6 lebih sedikit dari 10 → Made cenikan (lebih muda).", "👧🧒")
+B(3, 1, "Anak cerik (anak kecil) ané kakeh ngajak anak lingsir (nenek) nyebrang. Ené gambar anak …", "nyebrang", ["ulung", "nuncep", "malaib"], "Nyebrang = menyeberang.", "👵🧒🚦")
+B(3, 1, "Luh Raka … ngajak adiné (bermain dengan adiknya).", "maplalian", ["malaib", "miyegan", "masare"], "Maplalian = bermain. Malaib = berlari, miyegan = bertengkar.", "👧🧒")
+B(3, 1, "Anak miyegan (bertengkar). Ené parilaksana ané …", "jelé", ["beneh", "luung", "becik"], "Bertengkar = perilaku jelé (buruk).", "😠😢")
+B(3, 1, "Dina Redité galah … (waktunya bersih-bersih rumah).", "makedas-kedas", ["nyampat di sekolah", "ngumbah piring di warung", "masuk sekolah"], "Hari Minggu libur → makedas-kedas (bersih-bersih).", "🧹")
+I(1, "bahasa_bali", 2, 1, "Kakak perempuan dalam bahasa Bali: …", "embok;mbok", "Kakak perempuan = embok.")
+I(1, "bahasa_bali", 2, 1, "Basa alus \"nyama\" (saudara) adalah …", "semeton;sameton", "Nyama → alusné semeton.")
+I(1, "bahasa_bali", 3, 1, "Adi nyama ané … (lebih kecil)", "cenikan", "Adi = nyama ané cenikan.")
+U(1, "bahasa_bali", 1, "Sebutkan anggota kulawarga (keluarga) dalam bahasa Bali dan basa alusnya!", "Mémé (biang), bapa (aji), beli (raka), embok (raka), adi (rai), pekak (kakiang), dadong (niang).", ["mémé", "meme", "bapa", "beli", "embok", "adi", "pekak", "dadong", "biang", "aji", "raka", "rai", "kakiang", "niang"])
+
+# ---- Angka 1–10 (LKS Bab 1) → Bab 2
+ANGKA = [(1, "besik"), (2, "dua"), (3, "telu"), (4, "papat"), (5, "lima"), (6, "nenem"), (7, "pitu"), (8, "kutus"), (9, "sia"), (10, "dasa")]
+for n, bl in ANGKA:
+    if n in (1, 2, 3, 4, 6, 7, 8, 9): continue  # sudah ada di bank lama
+    others = [b for m, b in ANGKA if m != n]
+    B(1 + n % 3, 2, f"Angka {n} dalam bahasa Bali adalah …", bl, [others[(n + 1) % 9], others[(n + 3) % 9], others[(n + 6) % 9]], f"{n} = {bl}.")
+B(2, 2, "\"Nenem\" adalah angka …", "6", ["5", "7", "9"], "Nenem = 6.", **ID)
+B(2, 2, "\"Dasa\" adalah angka …", "10", ["9", "8", "1"], "Dasa = 10.", **ID)
+B(2, 2, "Ené (ini) lima, alusné \"niki …\"", "lima", ["sanga", "dasa", "nenem"], "Niki lima. 9 alusné sanga.")
+B(3, 2, "Angka 9 basa alusné …", "sanga", ["sia", "dasa", "kutus"], "Ené sia → alusné niki sanga.")
+B(1, 2, "🥕🥕🥕🥕🥕🥕🥕🥕 Kuda ada wortel? (berapa wortel?)", "8 (kutus)", ["9 (sia)", "7 (pitu)", "6 (nenem)"], "Ada 8 wortel = kutus.")
+B(1, 2, "🍎🍎 + 🍎🍎 Kuda dadiné? (jadi berapa?)", "4 (papat)", ["5 (lima)", "6 (nenem)", "3 (telu)"], "2 + 2 = 4 = papat.")
+B(2, 2, "8 − 1 = … (kutus kuangin besik)", "7 (pitu)", ["6 (nenem)", "8 (kutus)", "9 (sia)"], "8 − 1 = 7 = pitu.")
+B(2, 2, "7 − 2 = …", "5 (lima)", ["3 (telu)", "4 (papat)", "6 (nenem)"], "7 − 2 = 5 = lima.")
+B(3, 2, "1, 2, …, 4, …, 6, …, 8, 9, 10. Angka ané ilang (yang hilang) …", "3, 5, 7", ["2, 3, 1", "5, 6, 7", "3, 4, 5"], "Yang hilang 3 (telu), 5 (lima), 7 (pitu).")
+B(3, 2, "\"Kuda\" dalam \"Kuda ada wortel?\" artinya …", "berapa", ["kuda (hewan)", "di mana", "siapa"], "Kuda = berapa.", **ID)
+I(1, "bahasa_bali", 1, 2, "Angka 6 dalam bahasa Bali adalah …", "nenem;nem", "6 = nenem.")
+I(1, "bahasa_bali", 2, 2, "Angka 10 dalam bahasa Bali adalah …", "dasa", "10 = dasa.")
+U(1, "bahasa_bali", 2, "Hitung dalam bahasa Bali dari 1 sampai 10!", "Besik, dua, telu, papat, lima, nenem, pitu, kutus, sia, dasa.", ["besik", "dua", "telu", "papat", "lima", "nenem", "pitu", "kutus", "sia", "dasa"])
+
+# ---- Angga sarira (LKS Bab 1) → Bab 3. "body" = gambar anak + panah (js/tubuh.js); Alusné ditulis sesuai LKS.
+AWAK = [("duur", "kepala", "prabu"), ("bok", "rambut", "rambut"), ("gidat", "dahi", ""), ("alis", "alis", "wimba"),
+        ("paningalan", "mata", "panyingakan"), ("kuping", "telinga", "karna"), ("cunguh", "hidung", "irung"), ("pipi", "pipi", "pangarasan"),
+        ("bibih", "mulut", "lambé"), ("jagut", "dagu", "lelenték"), ("baong", "leher", "kanta"), ("pala", "bahu", "bahu"),
+        ("tangkah", "dada", "wijang"), ("pungsed", "pusar", "udel"), ("siku", "siku", "lentuk"), ("lima", "tangan", "tangan"),
+        ("jeriji lima", "jari tangan", "agrakara"), ("entud", "lutut", "jejengku"), ("batis", "kaki", "cokor"), ("jeriji batis", "jari kaki", "jerijin cokor")]
+BL = [a[0] for a in AWAK]
+for i, (bl, idn, al) in enumerate(AWAK):
+    wrong = [BL[(i + k) % len(BL)] for k in (3, 7, 12)]
+    B(1 + (i % 3), 3, "Angga sarira (bagian tubuh) ané ditunjuk panah madan …", bl, wrong, f"Ené madan {bl}, Indonésiané {idn}." + (f" Alusné {al}." if al else ""), body=bl)
+for i, (bl, idn, al) in enumerate(AWAK):
+    if bl in ("alis", "pipi", "siku") or i % 2: continue  # kata yang sama di dua bahasa tidak ditanyakan
+    wrong = [AWAK[(i + k) % len(AWAK)][1] for k in (2, 5, 9)]
+    B(2, 3, f"\"{bl.capitalize()}\" Indonésiané …", idn, wrong, f"{bl.capitalize()} = {idn}.", body=bl, **ID)
+B(1, 3, "Ené gambar … (bahasa Bali)", "gigi", ["bibih", "layah", "alis"], "Ené madan gigi. Alusné untu.", "😁")
+B(1, 3, "Ené gambar … (bahasa Bali)", "layah", ["gigi", "bibih", "cunguh"], "Ené madan layah (lidah). Alusné ilat.", "👅")
+B(1, 3, "Ené gambar … (bahasa Bali)", "kuping", ["bibih", "lima", "alis"], "Ené madan kuping (telinga).", "👂")
+B(1, 3, "Ené gambar … (bahasa Bali)", "kuku", ["gigi", "bok", "pipi"], "Ené madan kuku. Alusné kuku.", "💅")
+B(1, 3, "Kuping gunané anggon …", "ningeh (mendengar)", ["mamunyi", "ngugut", "majalan"], "Kuping untuk ningeh (mendengar).", "👂")
+B(2, 3, "Paningalan gunané anggon …", "ningalin (melihat)", ["ningeh", "ngadek bo", "majalan"], "Paningalan (mata) untuk melihat.", "👀")
+B(2, 3, "Batis gunané anggon …", "majalan (berjalan)", ["ningalin", "ningeh", "ngamah"], "Batis (kaki) untuk berjalan.", "🦶")
+B(2, 3, "Cunguh gunané anggon …", "ngadek bo (mencium bau)", ["ningeh", "majalan", "nulis"], "Cunguh (hidung) untuk mencium bau.", "👃")
+B(2, 3, "Duur paningalan ada … (di atas mata ada …)", "alis", ["gidat", "pipi", "jagut"], "Di atas paningalan ada alis.")
+B(2, 3, "Kepala dalam bahasa Bali adalah …", "duur", ["bok", "baong", "pala"], "Kepala = duur. Alusné prabu.", body="duur")
+B(2, 3, "Mata dalam bahasa Bali adalah …", "paningalan", ["alis", "gidat", "pipi"], "Mata = paningalan. Alusné panyingakan.", body="paningalan")
+B(3, 3, "Siaktin giginé apang … (sikat giginya supaya …)", "kedas (bersih)", ["selem", "daki", "barak"], "Sikat gigi supaya kedas (bersih).", "🪥")
+B(3, 3, "Boké daki patut … (rambut kotor harus …)", "mambuh (keramas)", ["depang", "getep", "sikat"], "Rambut kotor harus dikeramas (mambuh).", "🧴")
+B(3, 3, "Panjusang awaké apang … (mandikan badan supaya …)", "kedas (bersih)", ["daki", "matatu", "selem"], "Mandi supaya badan kedas (bersih).", "🚿")
+B(3, 3, "Kukuné lantang patut … (kuku panjang harus …)", "getep (dipotong)", ["depang", "piara", "cet"], "Kuku panjang harus digetep (dipotong).", "💅")
+B(3, 3, "Basa alus \"duur\" (kepala) adalah …", "prabu", ["karna", "irung", "cokor"], "Duur → alusné prabu.")
+B(3, 3, "Basa alus \"batis\" (kaki) adalah …", "cokor", ["prabu", "lambé", "kanta"], "Batis → alusné cokor.")
+B(3, 3, "Basa alus \"kuping\" (telinga) adalah …", "karna", ["irung", "ilat", "untu"], "Kuping → alusné karna.")
+I(1, "bahasa_bali", 1, 3, "Bahasa Bali dari \"kepala\" adalah …", "duur", "Kepala = duur.")
+I(1, "bahasa_bali", 2, 3, "Bahasa Bali dari \"mata\" adalah …", "paningalan", "Mata = paningalan.")
+I(1, "bahasa_bali", 2, 3, "Bahasa Bali dari \"pusar\" adalah …", "pungsed", "Pusar = pungsed.")
+I(1, "bahasa_bali", 3, 3, "Bahasa Bali dari \"lutut\" adalah …", "entud", "Lutut = entud.")
+I(1, "bahasa_bali", 3, 3, "Bahasa Bali dari \"dagu\" adalah …", "jagut", "Dagu = jagut.")
+U(1, "bahasa_bali", 3, "Sebutkan lima angga sarira (bagian tubuh) dalam bahasa Bali!", "Duur, bok, paningalan, kuping, cunguh, bibih, gigi, layah, baong, pala, tangkah, lima, siku, entud, batis.", BL + ["gigi", "layah", "kuku"])
+
+# ---- Warna (LKS Bab 2) → Bab 3
+WARNA = [("barak", "merah", "🍎"), ("pelung", "biru", "🐬"), ("kuning", "kuning", "🍌"), ("coklat", "coklat", "🐻"),
+         ("tangi", "ungu", "🍇"), ("putih", "putih", "⛄"), ("selem", "hitam", "🦇"), ("gadang", "hijau", "🍃")]
+WB = [w[0] for w in WARNA]
+for i, (bl, idn, em) in enumerate(WARNA):
+    if bl in ("barak", "selem", "gadang", "putih"): continue  # sudah ada di bank lama
+    B(1 + (i % 3), 3, f"Warna \"{bl}\" Indonésiané …", idn, [WARNA[(i + k) % 8][1] for k in (1, 3, 6)], f"{bl.capitalize()} = {idn}.", em, **ID)
+B(1, 3, "Bahasa Bali dari warna biru adalah …", "pelung", ["tangi", "gadang", "selem"], "Biru = pelung. Langité masi pelung.", "🔵")
+B(1, 3, "Bahasa Bali dari warna ungu adalah …", "tangi", ["pelung", "barak", "coklat"], "Ungu = tangi. Angguré mawarna tangi.", "🍇")
+B(2, 3, "Warnan bendéra Indonésiané …", "barak-putih", ["tangi-putih", "pelung-putih", "gadang-kuning"], "Bendera Indonesia barak-putih (merah putih).", "🇮🇩")
+B(2, 3, "Warnan tanahé …", "coklat", ["kuning", "selem", "pelung"], "Tanah warnanya coklat.", "🟫")
+B(2, 3, "Matan ai (matahari) warnané …", "kuning", ["putih", "pelung", "selem"], "Matan ai warnanya kuning.", "☀️")
+B(2, 3, "Langité warnané …", "pelung", ["barak", "coklat", "tangi"], "Langit warnanya pelung (biru).", "🌤️")
+B(2, 3, "Biu (pisang) ané tasak (matang) warnané …", "kuning", ["gadang", "selem", "barak"], "Pisang matang kuning. Yang matah (mentah) gadang.", "🍌")
+B(2, 3, "Biu ané matah (mentah) warnané …", "gadang", ["kuning", "tangi", "putih"], "Pisang mentah warnanya gadang (hijau).", "🍌")
+B(3, 3, "Don (daun) warnané …", "gadang", ["barak", "pelung", "coklat"], "Daun warnanya gadang (hijau).", "🍃")
+B(3, 3, "Tomat ané cenik (masih kecil) warnané …", "gadang", ["barak", "putih", "tangi"], "Tomat kecil masih gadang, kalau matang barak.", "🍅")
+B(3, 3, "Ené gambar apa? Apa warnané?", "anggur, tangi", ["biu, kuning", "tomat, barak", "don, gadang"], "Anggur warnanya tangi (ungu).", "🍇")
+I(1, "bahasa_bali", 1, 3, "Bahasa Bali dari warna biru adalah …", "pelung", "Biru = pelung.")
+I(1, "bahasa_bali", 2, 3, "Bahasa Bali dari warna ungu adalah …", "tangi", "Ungu = tangi.")
+I(1, "bahasa_bali", 3, 3, "Bahasa Bali dari warna hitam adalah …", "selem", "Hitam = selem.")
+U(1, "bahasa_bali", 3, "Sebutkan empat adan warna (nama warna) dalam bahasa Bali!", "Barak, pelung, kuning, coklat, tangi, putih, selem, gadang.", WB)
+
+# ---- Adan dina (LKS Bab 2) → Bab 4. Ejaan sesuai LKS: Redité.
+DINA = [("Redité", "Minggu"), ("Soma", "Senin"), ("Anggara", "Selasa"), ("Buda", "Rabu"), ("Wraspati", "Kamis"), ("Sukra", "Jumat"), ("Saniscara", "Sabtu")]
 for i, (bl, idn) in enumerate(DINA):
     others = [x[1] for x in DINA if x[1] != idn]
-    B(1 + (i % 3), 4, f"\"{bl}\" artinya hari …", idn, [others[(i + 1) % 6], others[(i + 3) % 6], others[(i + 5) % 6]], f"{bl} = {idn}.", **ID)
-B(2, 4, "Bahasa Bali dari hari Senin adalah …", "Soma", ["Redite", "Buda", "Sukra"], "Senin = Soma.")
-B(2, 4, "Bahasa Bali dari hari Minggu adalah …", "Redite", ["Soma", "Saniscara", "Anggara"], "Minggu = Redite.")
-B(3, 4, "Hari setelah Soma adalah …", "Anggara", ["Redite", "Buda", "Wraspati"], "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.")
-B(3, 4, "Hari sebelum Redite adalah …", "Saniscara", ["Soma", "Sukra", "Buda"], "Saniscara (Sabtu) → Redite (Minggu).")
-B(3, 4, "Dalam satu minggu ada … hari.", "7 (pitu)", ["5 (lima)", "6 (nem)", "10 (dasa)"], "Sapta Wara = 7 hari.", **ID)
+    B(1 + (i % 3), 4, f"\"{bl}\" Indonésiané hari …", idn, [others[(i + 1) % 6], others[(i + 3) % 6], others[(i + 5) % 6]], f"{bl} = {idn}.", **ID)
+B(2, 4, "Bahasa Bali dari hari Senin adalah …", "Soma", ["Redité", "Buda", "Sukra"], "Senin = Soma.")
+B(2, 4, "Bahasa Bali dari hari Minggu adalah …", "Redité", ["Soma", "Saniscara", "Anggara"], "Minggu = Redité.")
+B(2, 4, "Rabu basa Baliné …", "Buda", ["Sukra", "Anggara", "Soma"], "Rabu = Buda.")
+B(2, 4, "Muridé upacara bendéra dina …", "Soma", ["Sukra", "Saniscara", "Redité"], "Upacara bendera hari Senin = Soma.", "🇮🇩")
+B(2, 4, "Kaping lima (hari kelima) Wraspati. Rahina mabaju …", "adat Bali", ["olahraga", "pramuka", "piyama"], "Wraspati (Kamis) memakai baju adat Bali.")
+B(2, 4, "Kaping pitu Saniscara. Muridé …", "tusing masuk (libur)", ["upacara", "mabaju adat", "masuk kejep"], "Saniscara murid tidak masuk sekolah.")
+B(3, 4, "Jani Redité, buin mani … (hari ini Minggu, besok …)", "Soma", ["Anggara", "Buda", "Saniscara"], "Redité → besok Soma.")
+B(3, 4, "Mani Buda, buin aminggu … (besok Rabu, seminggu lagi …)", "Buda", ["Wraspati", "Soma", "Sukra"], "Seminggu lagi harinya sama: Buda.")
+B(3, 4, "Jani Anggara. Dibi (kemarin) …", "Soma", ["Buda", "Redité", "Sukra"], "Sebelum Anggara adalah Soma.")
+B(3, 4, "Jani Sukra. Mani (besok) …", "Saniscara", ["Wraspati", "Redité", "Buda"], "Setelah Sukra adalah Saniscara.")
+B(3, 4, "\"Dibi\", \"jani\", \"mani\" artinya …", "kemarin, hari ini, besok", ["besok, hari ini, kemarin", "pagi, siang, malam", "satu, dua, tiga"], "Dibi = kemarin, jani = sekarang/hari ini, mani = besok.", **ID)
+B(3, 4, "Hari setelah Soma adalah …", "Anggara", ["Redité", "Buda", "Wraspati"], "Redité, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.")
+B(3, 4, "Hari sebelum Redité adalah …", "Saniscara", ["Soma", "Sukra", "Buda"], "Saniscara (Sabtu) → Redité (Minggu).")
+B(3, 4, "Dalam satu minggu ada … dina.", "7 (pitu)", ["5 (lima)", "6 (nenem)", "10 (dasa)"], "Sapta Wara = 7 dina.", **ID)
 I(1, "bahasa_bali", 1, 4, "Bahasa Bali dari hari Rabu adalah …", "Buda", "Rabu = Buda.")
 I(1, "bahasa_bali", 2, 4, "Bahasa Bali dari hari Jumat adalah …", "Sukra", "Jumat = Sukra.")
 I(1, "bahasa_bali", 3, 4, "Bahasa Bali dari hari Kamis adalah …", "Wraspati;Wrespati", "Kamis = Wraspati.")
-U(1, "bahasa_bali", 4, "Tuliskan nama-nama hari dalam bahasa Bali secara berurutan!", "Redite, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.", ["redite", "soma", "anggara", "buda", "wraspati", "sukra", "saniscara"])
-# TP 7 Piranti sekolah + TP 6 liang lan sebet → Bab 5 (baru)
-B(1, 5, "Piranti sekolah anggen nulis (untuk menulis) adalah …", "pensil", ["meja", "tas", "jam"], "Pensil dipakai untuk menulis.", "✏️")
-B(1, 5, "Piranti sekolah anggen ngapus (untuk menghapus) adalah …", "pangapus (penghapus)", ["penggaris", "buku", "tas"], "Pangapus = penghapus.")
-B(2, 5, "Piranti anggen ngaris (menggaris lurus) adalah …", "penggaris", ["pensil warna", "tas", "pangapus"], "Penggaris untuk menggaris lurus.", "📏")
-B(2, 5, "Genah (tempat) ngadutin buku lan pensil adalah …", "tas", ["meja", "papan tulis", "jam"], "Buku dan pensil dibawa dengan tas.", "🎒")
-B(3, 5, "Yang BUKAN piranti sekolah adalah …", "piring", ["buku", "pensil", "penggaris"], "Piring adalah alat makan, bukan piranti sekolah.")
+I(1, "bahasa_bali", 3, 4, "Jani Redité, mani …", "Soma", "Setelah Redité adalah Soma.")
+U(1, "bahasa_bali", 4, "Tuliskan nama-nama dina (hari) dalam bahasa Bali secara berurutan!", "Redité, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.", ["redité", "redite", "soma", "anggara", "buda", "wraspati", "sukra", "saniscara"])
+# ---- Dedemenan / kegemaran (LKS Bab 2) → Bab 4
+HOBI = [("ngigel", "menari", "💃"), ("magending", "bernyanyi", "🎤"), ("mamaca", "membaca", "📖"), ("mancing", "memancing", "🎣"),
+        ("main bal", "main bola", "⚽"), ("ngelangi", "berenang", "🏊"), ("masepéda", "bersepeda", "🚲"), ("mendaki", "mendaki gunung", "🥾"),
+        ("masak", "memasak", "🍳"), ("magambel", "main gamelan", "🥁")]
+for i, (bl, idn, em) in enumerate(HOBI):
+    others = [h[0] for h in HOBI if h[0] != bl]
+    B(1 + (i % 3), 4, "Anak ané di gambar demen (suka) …", bl, [others[(i + 1) % 9], others[(i + 4) % 9], others[(i + 7) % 9]], f"{em} = anak {bl} ({idn}).", em)
+B(1, 4, "Liang mamaca, ngigel, masepéda madan …", "dedemenan", ["geginan", "gegaén", "pelajahan"], "Yang kita sukai = dedemenan (kegemaran).")
+B(2, 4, "\"Dedemenan\" artinya …", "kegemaran (hobi)", ["pekerjaan", "keluarga", "pelajaran"], "Dedemenan = kegemaran.", **ID)
+B(2, 4, "Anak ngwarnin gambar nganggon …", "krayon", ["pancing", "papan", "bal"], "Mewarnai gambar memakai krayon.", "🖍️")
+B(2, 4, "Suara ngiringin anak ngigel madan …", "gamelan", ["piano", "kendang saja", "radio"], "Tari Bali diiringi gamelan.", "💃🥁")
+B(3, 4, "Sulingé mamunyi krana …", "maupin (ditiup)", ["depin (dibiarkan)", "pabalih (ditonton)", "pukul"], "Suling berbunyi karena ditiup.", "🎶")
+B(3, 4, "🎤 Ené piranti anggon …", "magending (bernyanyi)", ["magambel", "ngigel", "mancing"], "Mikrofon untuk magending.", "🎤")
+# ---- Salam rahajeng sesuai waktu → Bab 4
+RAH = [("Rahajeng semeng", "Selamat pagi", "🌅"), ("Rahajeng tengai", "Selamat siang", "☀️"), ("Rahajeng sanja", "Selamat sore", "🌇"), ("Rahajeng wengi", "Selamat malam", "🌙")]
+for i, (bl, idn, em) in enumerate(RAH):
+    B(1 + (i % 2), 4, f"\"{bl}\" artinya …", idn, [x[1] for x in RAH if x[1] != idn], f"{bl} = {idn}.", **ID)
+    B(1 + (i % 3), 4, f"Bahasa Bali dari \"{idn.lower()}\" adalah …", bl, [x[0] for x in RAH if x[0] != bl], f"{idn} = {bl}.")
+B(2, 4, "Semeng-semeng (pagi hari) Made matemu ajak guru di sekolah. Made ngucapang …", "Rahajeng semeng", ["Rahajeng wengi", "Rahajeng sanja", "Rahajeng tengai"], "Pagi hari → Rahajeng semeng.", "🌅🏫")
+B(2, 4, "Bulan suba nyunar (bulan sudah bersinar). Salam yang tepat adalah …", "Rahajeng wengi", ["Rahajeng semeng", "Rahajeng tengai", "Suksma"], "Malam hari → Rahajeng wengi.", "🌙⭐")
+B(3, 4, "Jam 12 tengai (siang), Komang matemu ajak kakiang (kakek). Komang ngucapang …", "Rahajeng tengai", ["Rahajeng semeng", "Rahajeng sanja", "Rahajeng wengi"], "Siang hari → Rahajeng tengai.", "☀️")
+B(3, 4, "Matan ai suba lakar engseb (matahari hampir terbenam). Salam yang tepat adalah …", "Rahajeng sanja", ["Rahajeng semeng", "Rahajeng wengi", "Rahajeng tengai"], "Sore hari → Rahajeng sanja.", "🌇")
+I(1, "bahasa_bali", 1, 4, "Selamat pagi = Rahajeng …", "semeng", "Selamat pagi = Rahajeng semeng.")
+I(1, "bahasa_bali", 2, 4, "Selamat malam = Rahajeng …", "wengi", "Selamat malam = Rahajeng wengi.")
+
+# ---- Piranti masekolah (LKS Bab 4) → Bab 5
+B(1, 5, "Piranti anggon nulis madan …", "potlot", ["pengapus", "tas", "pengaris"], "Alat untuk menulis = potlot (pensil).", "✏️")
+B(1, 5, "Piranti anggon ngapus (menghapus) madan …", "pengapus", ["potlot", "pengaris", "krayon"], "Pengapus = penghapus.")
+B(1, 5, "Piranti anggon ngaris (menggaris) madan …", "pengaris", ["pengosok", "méteran", "potlot"], "Pengaris = penggaris.", "📏")
+B(1, 5, "Ené madan …", "krayon", ["potlot", "pulpén", "pengaris"], "Ené madan krayon.", "🖍️")
+B(1, 5, "Tas gunané anggon …", "ngaba buku (membawa buku)", ["ngaba jaja", "ngaba sepatu", "ngaba yéh"], "Tas untuk membawa buku.", "🎒")
+B(2, 5, "Piranti anggon nglanyingin (meruncingkan) pénsil madan …", "pengerot", ["kacip", "pléster", "pengapus"], "Pengerot = rautan pensil.")
+B(2, 5, "Ené gambar … (tempat pensil)", "kotak pensil", ["kotak", "tas", "buku"], "Tempat pensil = kotak pensil.", "✏️📦")
+B(2, 5, "Anggon nulis alus (menulis halus) madan buku …", "garis telu", ["gambar", "garis", "koran"], "Buku untuk menulis halus = buku garis telu.")
+B(2, 5, "Buku anggon ngambar madan …", "buku gambar", ["koran", "kertas", "buku garis"], "Untuk menggambar = buku gambar.", "🎨")
+B(2, 5, "Kacip (stapler) gunané anggon …", "ngacip kertas", ["ngunting", "ngaris", "nulis"], "Stapler untuk ngacip (menjepret) kertas.")
+B(2, 5, "📎 Klip kertas gunané anggon …", "nyepit kertas", ["nulis", "nguék kertas", "ngaris"], "Klip untuk menjepit kertas.", "📎")
+B(3, 5, "✂️ Gunting gunané anggon …", "ngunting", ["nulis", "ngapus", "ngaris"], "Gunting untuk menggunting.", "✂️")
+B(3, 5, "Ené tongos iraga … (sekolah tempat kita …)", "malajah", ["macanda", "malaib", "masare"], "Sekolah tempat kita malajah (belajar).", "🏫")
+B(3, 5, "Ené tongos … (perpustakaan / rak tempat …)", "buku", ["sepatu", "baju", "piring"], "Perpustakaan tempat buku.", "📚")
+B(3, 5, "Yang BUKAN piranti masekolah adalah …", "piring", ["potlot", "pengapus", "pengaris"], "Piring adalah alat makan.", "🍽️")
+I(1, "bahasa_bali", 1, 5, "Pensil dalam bahasa Bali adalah …", "potlot;pensil", "Pensil = potlot.")
+I(1, "bahasa_bali", 2, 5, "Penghapus dalam bahasa Bali adalah …", "pengapus;pangapus", "Penghapus = pengapus.")
+U(1, "bahasa_bali", 5, "Sebutkan tiga piranti masekolah!", "Potlot, pengapus, pengaris, buku, tas, krayon, gunting, pengerot, kotak pensil.", ["potlot", "pensil", "buku", "pengapus", "pangapus", "pengaris", "tas", "krayon", "gunting", "pengerot"])
+# ---- Liang lan sebet (LKS Bab 4) → Bab 5
 B(1, 5, "\"Liang\" artinya …", "senang / gembira", ["sedih", "marah", "takut"], "Liang = senang.", "😄", **ID)
 B(1, 5, "\"Sebet\" artinya …", "sedih", ["senang", "lapar", "ngantuk"], "Sebet = sedih.", "😢", **ID)
 B(2, 5, "Komang maan hadiah (dapat hadiah). Keneh Komang (perasaan Komang) …", "liang", ["sebet", "jejeh", "gedeg"], "Dapat hadiah → liang (senang).", "🎁")
 B(2, 5, "Meong Made ilang (kucing Made hilang). Keneh Made …", "sebet", ["liang", "kedek", "becik"], "Kucing hilang → sebet (sedih).", "🐈")
+B(2, 5, "Melali ka kebun binatang ngajak kulawarga. Keneh tiangé …", "liang", ["sebet", "gedeg", "jejeh"], "Jalan-jalan ke kebun binatang → liang (senang).", "🦁🐘")
 B(3, 5, "Bahasa Bali dari \"senang\" adalah …", "liang", ["sebet", "jejeh", "gedeg"], "Senang = liang.")
 B(3, 5, "Bahasa Bali dari \"sedih\" adalah …", "sebet", ["liang", "becik", "kedek"], "Sedih = sebet.")
 I(1, "bahasa_bali", 2, 5, "Bahasa Bali dari \"senang\" adalah …", "liang;demen", "Senang = liang.")
 I(1, "bahasa_bali", 3, 5, "Bahasa Bali dari \"sedih\" adalah …", "sebet", "Sedih = sebet.")
-U(1, "bahasa_bali", 5, "Sebutkan tiga piranti sekolah!", "Pensil, buku, pangapus (penghapus), penggaris, tas, krayon.", ["pensil", "buku", "pangapus", "penghapus", "penggaris", "tas"])
+# ---- Wacana "Luu" (sumatif LKS) → Bab 5
+LUU = "Luu\nDina Redité. Tiang melali ka pasih. Ditu tiang meli lumpia. Luuné entungang tiang di tong luu. Sawiréh tusing dadi ngura. Apang stata bersih pasihé. Tusing ada luu ané mura."
+B(2, 5, "Baca wacana! Dina apa ané sambatanga?", "Redité", ["Saniscara", "Sukra", "Soma"], "Dina Redité.", LUU, imgType="passage", imgSpeak=LUU)
+B(2, 5, "Baca wacana! Kija ia melali?", "ka pasih (ke pantai)", ["ka desa", "ka gunung", "ka pasar"], "Tiang melali ka pasih.", LUU, imgType="passage", imgSpeak=LUU)
+B(2, 5, "Baca wacana! Meli apa ia ditu?", "lumpia", ["yéh", "nasi", "jaja"], "Ditu tiang meli lumpia.", LUU, imgType="passage", imgSpeak=LUU)
+B(3, 5, "Baca wacana! Dija ngentungang luu?", "tong luu (tempat sampah)", ["biasé (pasir)", "pasihé (laut)", "jalan"], "Luuné entungang di tong luu.", LUU, imgType="passage", imgSpeak=LUU)
+B(3, 5, "Luu ané anggon pupuk madan …", "organik", ["residu", "anorganik", "plastik"], "Sampah organik bisa jadi pupuk.", "♻️")
 
 # ---- Bahasa Indonesia kelas 1
 BI = lambda *a, **k: M(1, "bahasa_indonesia", *a, **k)
