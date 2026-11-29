@@ -15,6 +15,32 @@
   const SVGS = {
     eraser: '<g transform="rotate(-18 50 50)"><rect x="12" y="34" width="76" height="32" rx="7" fill="#F78FB3"/><path d="M52 34h29a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7H52z" fill="#4CC9F0"/><rect x="12" y="34" width="76" height="32" rx="7" fill="none" stroke="#2B2D42" stroke-width="3"/></g>',
     table: '<rect x="6" y="30" width="88" height="11" rx="3" fill="#B5733F" stroke="#2B2D42" stroke-width="3"/><rect x="14" y="41" width="8" height="46" fill="#8B5A2B" stroke="#2B2D42" stroke-width="3"/><rect x="78" y="41" width="8" height="46" fill="#8B5A2B" stroke="#2B2D42" stroke-width="3"/>',
+    duster: '<g transform="rotate(-28 50 50)"><rect x="46" y="48" width="8" height="48" rx="4" fill="#B5733F" stroke="#2B2D42" stroke-width="3"/>' +
+      [[-42, "#5D4037"], [-26, "#212121"], [-10, "#C62828"], [6, "#6D4C41"], [22, "#F9A825"], [38, "#212121"], [-34, "#8D6E63"], [30, "#795548"], [0, "#3E2723"]]
+        .map(([a, c]) => `<ellipse cx="50" cy="24" rx="8" ry="22" fill="${c}" stroke="#2B2D42" stroke-width="1.5" transform="rotate(${a} 50 50)"/>`).join("") +
+      '<rect x="43" y="44" width="14" height="8" rx="3" fill="#2B2D42"/></g>',
+    dustpan: '<rect x="45" y="8" width="10" height="52" rx="4" fill="#F78FB3" stroke="#2B2D42" stroke-width="3"/><path d="M12 88 L88 88 L78 56 L22 56 Z" fill="#4CC9F0" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/><path d="M22 56 L78 56" stroke="#2B2D42" stroke-width="5"/><circle cx="34" cy="78" r="3" fill="#8D6E63"/><circle cx="50" cy="74" r="2.5" fill="#8D6E63"/><circle cx="64" cy="80" r="3" fill="#8D6E63"/>',
+    mop: '<path d="M60 58 L94 58 L89 95 L65 95 Z" fill="#4CC9F0" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/><path d="M58 58 L96 58" stroke="#2B2D42" stroke-width="5" stroke-linecap="round"/><path d="M62 58 Q77 40 92 58" fill="none" stroke="#2B2D42" stroke-width="2.5"/>' +
+      '<path d="M14 6 L38 74" stroke="#B5733F" stroke-width="6" stroke-linecap="round"/><path d="M14 6 L38 74" stroke="#2B2D42" stroke-width="1"/><rect x="28" y="70" width="20" height="8" rx="3" fill="#2B2D42" transform="rotate(-20 38 74)"/>' +
+      [22, 27, 32, 37, 42, 47, 52].map((x, k) => `<path d="M38 77 Q${x} ${88 + (k % 2) * 3} ${x - 2} 97" fill="none" stroke="#ECEFF1" stroke-width="5" stroke-linecap="round"/><path d="M38 77 Q${x} ${88 + (k % 2) * 3} ${x - 2} 97" fill="none" stroke="#90A4AE" stroke-width="1"/>`).join(""),
+    rag: '<path d="M10 34 Q30 26 50 34 T90 34 L90 80 Q70 88 50 80 T10 80 Z" fill="#FFB74D" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/>' +
+      '<path d="M10 46 Q30 38 50 46 T90 46 M10 68 Q30 60 50 68 T90 68" fill="none" stroke="#E53935" stroke-width="4"/><path d="M50 34 L50 80" stroke="#2B2D42" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+      '<path d="M90 80 L94 88 M84 84 L86 92 M16 80 L14 88" stroke="#2B2D42" stroke-width="2" stroke-linecap="round"/>',
+    egrang: '<g stroke="#2B2D42" stroke-width="2.5" stroke-linejoin="round"><rect x="22" y="4" width="10" height="92" rx="4" fill="#C9A227" transform="rotate(-4 27 50)"/><rect x="68" y="4" width="10" height="92" rx="4" fill="#C9A227" transform="rotate(4 73 50)"/>' +
+      '<path d="M22 30h10M22 56h10M68 30h10M68 56h10" stroke-width="2"/><path d="M34 62 L46 62 L46 69 L34 69 Z" fill="#8B5A2B"/><path d="M66 62 L54 62 L54 69 L66 69 Z" fill="#8B5A2B"/><path d="M36 61 q4 -6 9 0 M55 61 q4 -6 9 0" fill="#E76F51" stroke-width="1.5"/></g>',
+    bekel: '<circle cx="66" cy="26" r="14" fill="#E53935" stroke="#2B2D42" stroke-width="3"/><path d="M58 18 Q64 14 70 18" stroke="#fff" stroke-width="3" fill="none"/>' +
+      [[22, 70], [38, 82], [52, 66], [70, 80], [30, 54], [84, 64]].map(([x, y]) => `<g transform="translate(${x} ${y})" stroke="#2B2D42" stroke-width="2"><path d="M-7 0h14M0 -7v14M-5 -5l10 10M5 -5l-10 10" stroke="#9E9E9E" stroke-width="3"/><circle r="2.5" fill="#616161"/></g>`).join(""),
+    congklak: '<rect x="4" y="30" width="92" height="40" rx="20" fill="#A1683A" stroke="#2B2D42" stroke-width="3"/><ellipse cx="17" cy="50" rx="8" ry="12" fill="#5D3A1A"/><ellipse cx="83" cy="50" rx="8" ry="12" fill="#5D3A1A"/>' +
+      [0, 1, 2, 3, 4, 5, 6].map(k => `<circle cx="${30 + k * 6.6}" cy="42" r="2.8" fill="#5D3A1A"/><circle cx="${30 + k * 6.6}" cy="58" r="2.8" fill="#5D3A1A"/>`).join("") +
+      '<circle cx="15" cy="47" r="2" fill="#FFF3E0"/><circle cx="19" cy="53" r="2" fill="#FFF3E0"/><circle cx="85" cy="48" r="2" fill="#FFF3E0"/>',
+    kelereng: [[30, 40, "#4CC9F0"], [62, 34, "#7BD389"], [46, 66, "#F78FB3"], [76, 68, "#FFD166"]].map(([x, y, c]) =>
+      `<circle cx="${x}" cy="${y}" r="14" fill="${c}" stroke="#2B2D42" stroke-width="2.5"/><path d="M${x - 9} ${y + 2} Q${x} ${y - 10} ${x + 9} ${y + 3}" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/><circle cx="${x - 5}" cy="${y - 6}" r="3" fill="#fff" opacity=".9"/>`).join("") +
+      '<ellipse cx="50" cy="94" rx="40" ry="3" fill="#2B2D42" opacity=".15"/>',
+    boi: '<g stroke="#2B2D42" stroke-width="2.5">' + [0, 1, 2, 3, 4].map(k => `<rect x="${30 + (k % 2) * 3}" y="${82 - k * 11}" width="${40 - k * 3}" height="9" rx="2" fill="${["#C1440E", "#D2691E", "#B5501E", "#E07B39", "#A0522D"][k]}" transform="rotate(${k % 2 ? 4 : -3} 50 ${86 - k * 11})"/>`).join("") +
+      '</g><circle cx="82" cy="28" r="12" fill="#4CC9F0" stroke="#2B2D42" stroke-width="2.5"/><path d="M72 24 Q82 32 92 24" stroke="#fff" stroke-width="2.5" fill="none"/>',
+    lompattali: '<path d="M14 30 Q50 100 86 30" fill="none" stroke="#E53935" stroke-width="4"/><path d="M14 30 Q50 100 86 30" fill="none" stroke="#FFD166" stroke-width="2" stroke-dasharray="4 5"/>' +
+      '<rect x="8" y="14" width="10" height="20" rx="4" fill="#4CC9F0" stroke="#2B2D42" stroke-width="2.5"/><rect x="82" y="14" width="10" height="20" rx="4" fill="#4CC9F0" stroke="#2B2D42" stroke-width="2.5"/>' +
+      '<path d="M44 42 l-6 -8 M56 42 l6 -8 M50 28 v14 M50 42 l-5 10 M50 42 l5 10" stroke="#2B2D42" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="22" r="6" fill="#F4C49B" stroke="#2B2D42" stroke-width="2"/>',
     board: '<rect x="5" y="12" width="90" height="62" rx="4" fill="#8B5A2B" stroke="#2B2D42" stroke-width="3"/><rect x="11" y="18" width="78" height="50" fill="#2E7D4F"/><path d="M20 32h32M20 44h48M20 56h22" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M30 74l-6 16M70 74l6 16" stroke="#2B2D42" stroke-width="4" stroke-linecap="round"/>'
   };
   function vis(o) {

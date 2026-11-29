@@ -3335,6 +3335,2619 @@
    "imgSpeak": ""
   }
  ],
+ "pancasila": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Wira senang bermain drum. Zizi suka memasak. Wira dan Zizi memiliki … yang berbeda.",
+   "choices": [
+    "kegemaran",
+    "cita-cita",
+    "kebiasaan",
+    "rumah"
+   ],
+   "answer": 0,
+   "explain": "Hal yang disukai = kegemaran.",
+   "img": "🥁🍳",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat berkenalan, selain nama lengkap kita juga menyebutkan …",
+   "choices": [
+    "nama panggilan",
+    "nama ibu",
+    "nama ayah",
+    "nomor rumah"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan: sebutkan nama lengkap dan nama panggilan."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bermain harus rukun, supaya …",
+   "choices": [
+    "disukai teman",
+    "dibenci teman",
+    "banyak musuh",
+    "cepat pulang"
+   ],
+   "answer": 0,
+   "explain": "Anak yang rukun disukai teman."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat bermain, hari sudah sore. Sebaiknya kamu …",
+   "choices": [
+    "segera pulang",
+    "melanjutkan bermain",
+    "pergi membeli jajan",
+    "bersembunyi"
+   ],
+   "answer": 0,
+   "explain": "Sore hari segera pulang, mandi, membantu orang tua.",
+   "img": "🌇",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Manfaat menghargai kegemaran teman adalah …",
+   "choices": [
+    "tercipta kerukunan",
+    "teman sedikit",
+    "terjadi perselisihan",
+    "teman marah"
+   ],
+   "answer": 0,
+   "explain": "Menghargai kegemaran teman → rukun."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Hepi berasal dari suku Rote, Wita dari suku Betawi. Supaya tetap rukun, mereka sebaiknya …",
+   "choices": [
+    "saling menghormati",
+    "saling merendahkan",
+    "saling mencela",
+    "tidak berteman"
+   ],
+   "answer": 0,
+   "explain": "Berbeda suku tetap saling menghormati."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bianca mengejek temannya yang berambut keriting. Sikap Bianca sebaiknya …",
+   "choices": [
+    "menghargai perbedaan",
+    "mengajak teman lain mengejek",
+    "menjauhi teman itu",
+    "tertawa saja"
+   ],
+   "answer": 0,
+   "explain": "Setiap orang berbeda, kita harus menghargai."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Perbedaan suku harus disikapi dengan saling menghargai, seperti semboyan …",
+   "choices": [
+    "Bhinneka Tunggal Ika",
+    "Tut Wuri Handayani",
+    "Maju Tak Gentar",
+    "Merdeka"
+   ],
+   "answer": 0,
+   "explain": "Bhinneka Tunggal Ika = berbeda-beda tetapi tetap satu.",
+   "img": "🦅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Namaku Cut. Aku perempuan. Nama Cut biasanya berasal dari …",
+   "choices": [
+    "Aceh",
+    "Sunda",
+    "Jakarta",
+    "Bali"
+   ],
+   "answer": 0,
+   "explain": "Cut adalah nama dari Aceh."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Permainan boi-boian menggunakan bola dan …",
+   "choices": [
+    "pecahan genting",
+    "kelereng",
+    "tali karet",
+    "layang-layang"
+   ],
+   "answer": 0,
+   "explain": "Boi-boian memakai bola dan tumpukan pecahan genting."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Permainan lompat tali dilakukan minimal … orang.",
+   "choices": [
+    "3",
+    "1",
+    "2",
+    "10"
+   ],
+   "answer": 0,
+   "explain": "Dua orang memegang tali, satu orang melompat.",
+   "img": "🪢",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Hidup rukun mencerminkan sila ke- … Pancasila.",
+   "choices": [
+    "3 (Persatuan Indonesia)",
+    "1",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "Sila ke-3 Persatuan Indonesia."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Setiap hari Senin, sekolah mengadakan …",
+   "choices": [
+    "upacara bendera",
+    "kerja bakti",
+    "lomba",
+    "libur"
+   ],
+   "answer": 0,
+   "explain": "Senin = upacara bendera.",
+   "img": "🇮🇩",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Saat kelas gaduh (ramai), siswa tidak bisa fokus …",
+   "choices": [
+    "belajar",
+    "bermain",
+    "tidur",
+    "makan"
+   ],
+   "answer": 0,
+   "explain": "Kelas gaduh mengganggu belajar."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Aturan di sekolah disebut juga …",
+   "choices": [
+    "tata tertib",
+    "hadiah",
+    "permainan",
+    "pelajaran"
+   ],
+   "answer": 0,
+   "explain": "Aturan sekolah = tata tertib.",
+   "img": "🏫",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Sikap yang harus diutamakan saat berkenalan adalah …",
+   "choices": [
+    "sopan dan ramah",
+    "sombong",
+    "malu-malu dan diam",
+    "berteriak"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan dengan sopan dan ramah.",
+   "img": "🤝",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Apa akibat tata tertib tidak diterapkan?",
+   "choices": [
+    "kelas menjadi tidak tertib / kacau",
+    "kelas menjadi rapi",
+    "semua senang",
+    "belajar lebih tenang"
+   ],
+   "answer": 0,
+   "explain": "Tanpa tata tertib, keadaan jadi kacau."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Aturan di sekolah disebut tata …",
+   "answer": "tertib",
+   "accept": [],
+   "explain": "Tata tertib."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Perbedaan harus dihargai, sesuai semboyan Bhinneka Tunggal …",
+   "answer": "Ika",
+   "accept": [],
+   "explain": "Bhinneka Tunggal Ika."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sebelum ke sekolah, kita mandi sendiri. Kita harus sudah …",
+   "choices": [
+    "mandiri",
+    "malas",
+    "manja",
+    "dimandikan"
+   ],
+   "answer": 0,
+   "explain": "Anak kelas 1 harus mandiri: mandi dan memakai sepatu sendiri.",
+   "img": "🚿",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sebelum ke sekolah kita memakai sepatu. Tali sepatu harus diikat dengan …",
+   "choices": [
+    "erat",
+    "longgar",
+    "lepas",
+    "gunting"
+   ],
+   "answer": 0,
+   "explain": "Sepatu diikat erat, lakukan sendiri.",
+   "img": "👟",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Memberitahukan identitas diri disebut …",
+   "choices": [
+    "perkenalan",
+    "permainan",
+    "perpisahan",
+    "pertengkaran"
+   ],
+   "answer": 0,
+   "explain": "Memberitahukan identitas diri = perkenalan.",
+   "img": "🙋",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat berkenalan, kita bisa mengajak teman …",
+   "choices": [
+    "berjabat tangan",
+    "berkelahi",
+    "berlari",
+    "bersembunyi"
+   ],
+   "answer": 0,
+   "explain": "Berjabat tangan supaya saling mengenal.",
+   "img": "🤝",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sebelum berkenalan sebaiknya memberi …",
+   "choices": [
+    "salam",
+    "makanan",
+    "nasihat",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Awali dengan salam."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Berkenalan dapat … teman.",
+   "choices": [
+    "menambah",
+    "mengurangi",
+    "menghilangkan",
+    "memarahi"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan menambah teman."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Yang merupakan penyampaian salam adalah …",
+   "choices": [
+    "selamat pagi",
+    "siapa namamu?",
+    "sampai jumpa",
+    "terima kasih"
+   ],
+   "answer": 0,
+   "explain": "Selamat pagi = salam.",
+   "img": "🌅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Perkenalkan dirimu dengan …",
+   "choices": [
+    "percaya diri",
+    "malu-malu",
+    "marah",
+    "menangis"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan dengan percaya diri."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Manfaat berkenalan adalah …",
+   "choices": [
+    "memiliki banyak teman",
+    "dimusuhi",
+    "tidak punya teman",
+    "sering bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Dengan berkenalan kita punya banyak teman yang bisa membantu."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Memiliki banyak teman bisa membuat kita …",
+   "choices": [
+    "senang",
+    "sedih",
+    "marah",
+    "sendirian"
+   ],
+   "answer": 0,
+   "explain": "Banyak teman membuat senang.",
+   "img": "😊",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Apa fungsi menyebutkan nama panggilan saat berkenalan?",
+   "choices": [
+    "supaya mudah dipanggil teman",
+    "supaya ditertawakan",
+    "supaya teman pergi",
+    "supaya terlihat sombong"
+   ],
+   "answer": 0,
+   "explain": "Nama panggilan memudahkan teman memanggil kita."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "dahi",
+    "kepala",
+    "hidung",
+    "dagu"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah dahi.",
+   "body": "gidat"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "kepala",
+    "mata",
+    "pipi",
+    "bahu"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah kepala.",
+   "body": "duur"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "mata",
+    "telinga",
+    "mulut",
+    "tangan"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah mata.",
+   "body": "paningalan"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "telinga",
+    "hidung",
+    "dagu",
+    "jari"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah telinga.",
+   "body": "kuping"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "hidung",
+    "pipi",
+    "bahu",
+    "kaki"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah hidung.",
+   "body": "cunguh"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "pipi",
+    "mulut",
+    "tangan",
+    "dahi"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah pipi.",
+   "body": "pipi"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "mulut",
+    "dagu",
+    "jari",
+    "kepala"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah mulut.",
+   "body": "bibih"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "dagu",
+    "bahu",
+    "kaki",
+    "mata"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah dagu.",
+   "body": "jagut"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "bahu",
+    "tangan",
+    "dahi",
+    "telinga"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah bahu.",
+   "body": "pala"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "tangan",
+    "jari",
+    "kepala",
+    "hidung"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah tangan.",
+   "body": "lima"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "jari",
+    "kaki",
+    "mata",
+    "pipi"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah jari.",
+   "body": "jeriji lima"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Bagian tubuh yang ditunjuk panah adalah …",
+   "choices": [
+    "kaki",
+    "dahi",
+    "telinga",
+    "mulut"
+   ],
+   "answer": 0,
+   "explain": "Yang ditunjuk adalah kaki.",
+   "body": "batis"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kita mengenal anggota tubuh sebagai rasa syukur terhadap …",
+   "choices": [
+    "ciptaan Tuhan",
+    "teman",
+    "guru",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Tubuh adalah ciptaan Tuhan."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nisa berambut panjang, keriting, berkulit putih, dan matanya sipit. Itu adalah ciri … Nisa.",
+   "choices": [
+    "fisik",
+    "hobi",
+    "agama",
+    "suku"
+   ],
+   "answer": 0,
+   "explain": "Rambut, kulit, mata = ciri fisik."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Jenis kelamin ada …",
+   "choices": [
+    "dua: laki-laki dan perempuan",
+    "satu",
+    "tiga",
+    "empat"
+   ],
+   "answer": 0,
+   "explain": "Jenis kelamin: laki-laki dan perempuan.",
+   "img": "👦👧",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "🎤 Anak suka bernyanyi. Hobi anak tersebut adalah …",
+   "choices": [
+    "menyanyi",
+    "menari",
+    "melukis",
+    "memasak"
+   ],
+   "answer": 0,
+   "explain": "Hobi menyanyi.",
+   "img": "🎤",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kamu pandai menggambar. Temanmu ingin belajar menggambar darimu. Sebaiknya kamu …",
+   "choices": [
+    "mengajari",
+    "mengejek",
+    "menasihati",
+    "menolak"
+   ],
+   "answer": 0,
+   "explain": "Bantu teman belajar.",
+   "img": "🎨",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kamu pandai menari. Temanmu ingin belajar menari darimu. Sebaiknya kamu …",
+   "choices": [
+    "mengajari",
+    "mengejek",
+    "menasihati",
+    "pergi"
+   ],
+   "answer": 0,
+   "explain": "Ajari teman dengan senang hati.",
+   "img": "💃",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Teman-teman dari berbagai agama harus …",
+   "choices": [
+    "dihormati",
+    "dihindari",
+    "dimusuhi",
+    "diejek"
+   ],
+   "answer": 0,
+   "explain": "Hormati teman yang berbeda agama."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Contoh sikap positif terhadap perbedaan adalah …",
+   "choices": [
+    "saling menghargai",
+    "saling mencaci",
+    "saling mengejek",
+    "saling memukul"
+   ],
+   "answer": 0,
+   "explain": "Perbedaan disikapi dengan saling menghargai."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Manfaat menghargai keragaman fisik teman adalah …",
+   "choices": [
+    "saling menyayangi",
+    "timbul konflik",
+    "mengurangi teman",
+    "bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Menghargai perbedaan → saling menyayangi."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Anton dari suku Jawa, Bela dari suku Batak. Keberagaman mereka adalah …",
+   "choices": [
+    "suku",
+    "agama",
+    "hobi",
+    "umur"
+   ],
+   "answer": 0,
+   "explain": "Jawa dan Batak adalah suku."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "(1) Dinar suka makan permen. (2) Feri suka bermain sepak bola. (3) Rudi selalu bermain bersama. (4) Gani gemar mewarnai. Yang termasuk keberagaman kegemaran adalah nomor …",
+   "choices": [
+    "(2) dan (4)",
+    "(1) dan (3)",
+    "(3) dan (4)",
+    "(1) dan (2)"
+   ],
+   "answer": 0,
+   "explain": "Sepak bola dan mewarnai adalah kegemaran/hobi."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Keberagaman hobi menumbuhkan …",
+   "choices": [
+    "kebersamaan",
+    "pertengkaran",
+    "kesombongan",
+    "kemalasan"
+   ],
+   "answer": 0,
+   "explain": "Beda hobi → ingin saling belajar → bersama."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Orang yang lebih pintar sebaiknya …",
+   "choices": [
+    "membantu temannya",
+    "mengejek temannya",
+    "sombong",
+    "diam saja"
+   ],
+   "answer": 0,
+   "explain": "Kecerdasan dipakai untuk membantu teman."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Watak orang berbeda-beda. Contoh watak adalah …",
+   "choices": [
+    "pemberani, pemalu, periang, pendiam",
+    "tinggi, pendek, gemuk",
+    "Jawa, Bali, Batak",
+    "pagi, siang, malam"
+   ],
+   "answer": 0,
+   "explain": "Watak: pemberani, pemalu, periang, pendiam."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Perbedaan suku atau ras dapat … budaya.",
+   "choices": [
+    "memperkaya",
+    "menghancurkan",
+    "menghilangkan",
+    "mengurangi"
+   ],
+   "answer": 0,
+   "explain": "Suku yang beragam memperkaya budaya Indonesia."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Ada orang yang masih kanak-kanak, remaja, dan dewasa. Itu adalah perbedaan …",
+   "choices": [
+    "umur",
+    "suku",
+    "hobi",
+    "agama"
+   ],
+   "answer": 0,
+   "explain": "Kanak-kanak, remaja, dewasa = umur."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Karakteristik individu adalah … dari Tuhan.",
+   "choices": [
+    "anugerah / ciptaan",
+    "hukuman",
+    "mainan",
+    "hadiah teman"
+   ],
+   "answer": 0,
+   "explain": "Setiap orang diciptakan Tuhan berbeda-beda."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Membeda-bedakan teman dapat menimbulkan …",
+   "choices": [
+    "perselisihan",
+    "kerukunan",
+    "persahabatan",
+    "kebahagiaan"
+   ],
+   "answer": 0,
+   "explain": "Jangan membeda-bedakan teman."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Sikap toleransi membuat hidup …",
+   "choices": [
+    "damai",
+    "ribut",
+    "kacau",
+    "sedih"
+   ],
+   "answer": 0,
+   "explain": "Toleransi → damai."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Jika tidak ada toleransi, maka akan terjadi …",
+   "choices": [
+    "konflik",
+    "persatuan",
+    "kedamaian",
+    "kerukunan"
+   ],
+   "answer": 0,
+   "explain": "Tanpa toleransi → konflik."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Pentingnya sikap toleransi di Indonesia adalah …",
+   "choices": [
+    "supaya tetap menjaga keutuhan NKRI",
+    "supaya bertengkar",
+    "supaya berbeda",
+    "supaya sendiri"
+   ],
+   "answer": 0,
+   "explain": "Toleransi menjaga keutuhan NKRI.",
+   "img": "🇮🇩",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Keragaman suku dan ras di Indonesia menjadi alat … bangsa.",
+   "choices": [
+    "pemersatu",
+    "pemecah",
+    "penghancur",
+    "pengganggu"
+   ],
+   "answer": 0,
+   "explain": "Keragaman menjadi alat pemersatu bangsa."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Nasionalisme tumbuh dari rasa cinta …",
+   "choices": [
+    "tanah air",
+    "mainan",
+    "jajan",
+    "diri sendiri"
+   ],
+   "answer": 0,
+   "explain": "Nasionalisme = cinta tanah air."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Konflik dapat terjadi saat ada perbedaan … yang tidak dihargai.",
+   "choices": [
+    "pendapat",
+    "sepatu",
+    "makanan",
+    "warna baju"
+   ],
+   "answer": 0,
+   "explain": "Saling menghargai pendapat."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Suku Gayo berasal dari …",
+   "choices": [
+    "Aceh",
+    "Sulawesi Utara",
+    "Jakarta",
+    "Banyuwangi, Jawa Timur"
+   ],
+   "answer": 0,
+   "explain": "Suku Gayo dari Aceh."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Suku Minahasa berasal dari …",
+   "choices": [
+    "Sulawesi Utara",
+    "Aceh",
+    "Jakarta",
+    "Banyuwangi, Jawa Timur"
+   ],
+   "answer": 0,
+   "explain": "Suku Minahasa dari Sulawesi Utara."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Suku Betawi berasal dari …",
+   "choices": [
+    "Jakarta",
+    "Aceh",
+    "Sulawesi Utara",
+    "Banyuwangi, Jawa Timur"
+   ],
+   "answer": 0,
+   "explain": "Suku Betawi dari Jakarta."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Suku Osing berasal dari …",
+   "choices": [
+    "Banyuwangi, Jawa Timur",
+    "Aceh",
+    "Sulawesi Utara",
+    "Jakarta"
+   ],
+   "answer": 0,
+   "explain": "Suku Osing dari Banyuwangi, Jawa Timur."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Suku Loloan berasal dari …",
+   "choices": [
+    "Jembrana, Bali",
+    "Aceh",
+    "Sulawesi Utara",
+    "Jakarta"
+   ],
+   "answer": 0,
+   "explain": "Suku Loloan dari Jembrana, Bali."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Ondel-ondel, gambang kromong, dan kerak telor berasal dari suku …",
+   "choices": [
+    "Betawi",
+    "Gayo",
+    "Minahasa",
+    "Osing"
+   ],
+   "answer": 0,
+   "explain": "Budaya Betawi dari Jakarta."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Suku Gayo terkenal dengan produksi …",
+   "choices": [
+    "kopi",
+    "cengkeh",
+    "batik",
+    "garam"
+   ],
+   "answer": 0,
+   "explain": "Kopi Gayo dari Aceh.",
+   "img": "☕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Suku Loloan adalah komunitas muslim di …",
+   "choices": [
+    "Jembrana, Bali",
+    "Jakarta",
+    "Aceh",
+    "Manado"
+   ],
+   "answer": 0,
+   "explain": "Suku Loloan di Jembrana, Bali."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bermain bersama adalah contoh hidup …",
+   "choices": [
+    "rukun",
+    "bertengkar",
+    "sendiri",
+    "malas"
+   ],
+   "answer": 0,
+   "explain": "Bermain bersama = hidup rukun.",
+   "img": "🤸",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Aturan bermain biasanya disampaikan secara …",
+   "choices": [
+    "lisan",
+    "tertulis",
+    "surat",
+    "gambar"
+   ],
+   "answer": 0,
+   "explain": "Aturan main hanya disampaikan secara lisan."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Sebelum bermain kita harus meminta izin kepada …",
+   "choices": [
+    "orang tua",
+    "teman",
+    "tetangga",
+    "kucing"
+   ],
+   "answer": 0,
+   "explain": "Minta izin orang tua supaya mereka tidak khawatir."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Setelah selesai bermain, mainan harus …",
+   "choices": [
+    "dirapikan",
+    "dibuang",
+    "dibiarkan",
+    "dirusak"
+   ],
+   "answer": 0,
+   "explain": "Rapikan mainan supaya awet.",
+   "img": "🧸",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Saat bermain, kita tidak boleh …",
+   "choices": [
+    "curang",
+    "adil",
+    "bergiliran",
+    "berbagi"
+   ],
+   "answer": 0,
+   "explain": "Bermain harus adil, tidak curang."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Berbagi mainan dengan teman menunjukkan sikap …",
+   "choices": [
+    "bersatu",
+    "sombong",
+    "curang",
+    "pelit"
+   ],
+   "answer": 0,
+   "explain": "Berbagi mainan = sikap bersatu."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Mela menunggu giliran bermain. Apa dampak jika tidak mau menunggu giliran?",
+   "choices": [
+    "terjadi pertengkaran",
+    "permainan lebih seru",
+    "semua senang",
+    "cepat menang"
+   ],
+   "answer": 0,
+   "explain": "Melanggar giliran bisa membuat bertengkar."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Saat bermain di rumah teman dan butuh sesuatu, sebaiknya kita …",
+   "choices": [
+    "meminta bantuan / izin",
+    "mengambil sendiri",
+    "pulang diam-diam",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Jangan mengambil sendiri; itu kesopanan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Sportivitas saat bermain harus …",
+   "choices": [
+    "dijunjung tinggi",
+    "dilupakan",
+    "dilanggar",
+    "disembunyikan"
+   ],
+   "answer": 0,
+   "explain": "Bermain dengan sportif."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Egrang adalah permainan tradisional dari …",
+   "choices": [
+    "Jawa Barat",
+    "Bali",
+    "Aceh",
+    "Papua"
+   ],
+   "answer": 0,
+   "explain": "Egrang dari Jawa Barat, memakai sepasang bambu."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Saat bermain egrang, kita harus menjaga …",
+   "choices": [
+    "keseimbangan",
+    "kebersihan",
+    "suara",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Egrang butuh keseimbangan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bola bekel dimainkan dengan satu bola bekel dan … biji bekel.",
+   "choices": [
+    "enam",
+    "dua",
+    "sepuluh",
+    "tiga"
+   ],
+   "answer": 0,
+   "explain": "1 bola bekel dan 6 biji bekel."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Papan congklak memiliki … lubang.",
+   "choices": [
+    "16",
+    "10",
+    "6",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "2 lubang besar dan 14 lubang kecil = 16."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Pemenang permainan congklak adalah yang memiliki …",
+   "choices": [
+    "biji terbanyak",
+    "biji paling sedikit",
+    "lubang terbanyak",
+    "papan terbesar"
+   ],
+   "answer": 0,
+   "explain": "Biji terbanyak menang."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Dalam permainan petak umpet, penjaga bertugas …",
+   "choices": [
+    "mencari teman yang bersembunyi",
+    "bersembunyi",
+    "melempar bola",
+    "menyentil kelereng"
+   ],
+   "answer": 0,
+   "explain": "Penjaga mencari teman yang bersembunyi."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Bentengan dimainkan dengan membagi pemain menjadi … kelompok.",
+   "choices": [
+    "dua",
+    "tiga",
+    "empat",
+    "satu"
+   ],
+   "answer": 0,
+   "explain": "Bentengan: dua kelompok mempertahankan benteng."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Kelereng (gundu) dimainkan dengan cara …",
+   "choices": [
+    "menyentil kelereng",
+    "melempar bola",
+    "melompat tali",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Sentil kelereng sampai mengenai kelereng teman."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Jangan bermain sampai petang, supaya …",
+   "choices": [
+    "tidak mengganggu orang lain",
+    "dimarahi",
+    "bisa lebih lama",
+    "menang"
+   ],
+   "answer": 0,
+   "explain": "Perhatikan waktu bermain."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Aturan di sekolah dibuat oleh …",
+   "choices": [
+    "guru",
+    "orang tua",
+    "teman",
+    "pedagang"
+   ],
+   "answer": 0,
+   "explain": "Tata tertib sekolah dibuat oleh guru."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kegiatan belajar mengajar dimulai pukul …",
+   "choices": [
+    "07.00",
+    "10.00",
+    "12.00",
+    "05.00"
+   ],
+   "answer": 0,
+   "explain": "Sekolah mulai pukul 07.00, jangan terlambat.",
+   "img": "⏰",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Siswa berhak menggunakan fasilitas sekolah. Siswa juga berkewajiban … fasilitas sekolah.",
+   "choices": [
+    "menjaga",
+    "merusak",
+    "mencoret",
+    "membawa pulang"
+   ],
+   "answer": 0,
+   "explain": "Fasilitas sekolah harus dijaga."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Meja dan kursi di kelas tidak boleh …",
+   "choices": [
+    "dicoret-coret",
+    "dibersihkan",
+    "dirapikan",
+    "diduduki"
+   ],
+   "answer": 0,
+   "explain": "Jangan mencoret meja dan kursi."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Siswa yang terlambat harus melapor kepada …",
+   "choices": [
+    "guru piket",
+    "kepala desa",
+    "teman",
+    "penjual kantin"
+   ],
+   "answer": 0,
+   "explain": "Terlambat → lapor guru piket."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Siswa yang berhalangan hadir harus membuat …",
+   "choices": [
+    "surat izin",
+    "gambar",
+    "PR",
+    "jajan"
+   ],
+   "answer": 0,
+   "explain": "Tidak masuk → surat izin.",
+   "img": "✉️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Tugas piket kelas dibagi secara …",
+   "choices": [
+    "adil",
+    "curang",
+    "acak sendiri",
+    "untuk satu orang"
+   ],
+   "answer": 0,
+   "explain": "Piket dibagi adil supaya kelas bersih.",
+   "img": "🧹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Mengikuti upacara bendera merupakan bentuk sikap …",
+   "choices": [
+    "nasionalisme",
+    "malas",
+    "sombong",
+    "curang"
+   ],
+   "answer": 0,
+   "explain": "Upacara = cinta tanah air (nasionalisme).",
+   "img": "🇮🇩",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Adanya tata tertib diharapkan siswa dapat …",
+   "choices": [
+    "disiplin",
+    "malas",
+    "terlambat",
+    "nakal"
+   ],
+   "answer": 0,
+   "explain": "Tata tertib membuat siswa disiplin."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Pernyataan benar: (1) Guru membuat aturan untuk anak di rumah. (2) Aturan di rumah dibuat orang tua. (3) Aturan hanya ada di sekolah. (4) Anak yang tidak taat aturan mendapat sanksi.",
+   "choices": [
+    "(2) dan (4)",
+    "(1) dan (3)",
+    "(2) dan (3)",
+    "(1) dan (4)"
+   ],
+   "answer": 0,
+   "explain": "Aturan rumah dibuat orang tua; pelanggar mendapat sanksi."
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Memberitahukan identitas diri disebut …",
+   "answer": "perkenalan",
+   "accept": [],
+   "explain": "Perkenalan."
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Papan congklak memiliki … lubang.",
+   "answer": "16",
+   "accept": [
+    "enam belas"
+   ],
+   "explain": "2 besar + 14 kecil = 16."
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan macam-macam watak teman!",
+   "answer": "Pemberani, pemalu, periang, pendiam.",
+   "keywords": [
+    "pemberani",
+    "pemalu",
+    "periang",
+    "pendiam"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan cara menyikapi perbedaan!",
+   "answer": "Saling menghargai, toleransi, menerima keberagaman, tidak membeda-bedakan teman.",
+   "keywords": [
+    "menghargai",
+    "toleransi",
+    "menerima",
+    "membeda"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan tiga permainan tradisional!",
+   "answer": "Egrang, bola bekel, congklak, petak umpet, bentengan, kelereng, lompat tali, boi-boian.",
+   "keywords": [
+    "egrang",
+    "bekel",
+    "congklak",
+    "petak umpet",
+    "bentengan",
+    "kelereng",
+    "lompat tali",
+    "boi"
+   ]
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Aturan adalah ketentuan yang dibuat untuk …",
+   "choices": [
+    "mengatur",
+    "bermain",
+    "dilanggar",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Aturan = ketentuan yang dibuat untuk mengatur."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Orang yang melanggar aturan akan mendapatkan …",
+   "choices": [
+    "sanksi (hukuman)",
+    "hadiah",
+    "pujian",
+    "uang"
+   ],
+   "answer": 0,
+   "explain": "Pelanggar aturan mendapat sanksi, BUKAN hadiah."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Keluarga inti terdiri atas …",
+   "choices": [
+    "orang tua dan anak",
+    "kakek dan nenek saja",
+    "guru dan murid",
+    "teman-teman"
+   ],
+   "answer": 0,
+   "explain": "Keluarga inti = ayah, ibu, dan anak.",
+   "img": "👨‍👩‍👧",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Di rumah, sepatu sebaiknya diletakkan di …",
+   "choices": [
+    "rak sepatu",
+    "kasur",
+    "meja makan",
+    "dapur"
+   ],
+   "answer": 0,
+   "explain": "Supaya rapi dan sepatu tidak rusak.",
+   "img": "👟",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tujuan aturan adalah menciptakan kehidupan yang …",
+   "choices": [
+    "tertib",
+    "kacau",
+    "berantakan",
+    "ribut"
+   ],
+   "answer": 0,
+   "explain": "Aturan membuat hidup tertib."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pada hari Minggu, Dito membantu ayah membersihkan ruang tamu. Dito adalah anak yang …",
+   "choices": [
+    "rajin",
+    "malas",
+    "nakal",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Membantu orang tua = rajin.",
+   "img": "🧹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Aturan di rumah biasanya …",
+   "choices": [
+    "tidak tertulis",
+    "ditulis di papan",
+    "dibuat oleh guru",
+    "dibuat oleh tetangga"
+   ],
+   "answer": 0,
+   "explain": "Aturan di rumah tidak tertulis, tetapi harus dipatuhi."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Aturan berisi hak dan …",
+   "choices": [
+    "kewajiban",
+    "hadiah",
+    "permainan",
+    "jajan"
+   ],
+   "answer": 0,
+   "explain": "Aturan berisi hak dan kewajiban."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Bangun tidur sebelum matahari terbit\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "pagi",
+    "siang",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Bangun tidur sebelum matahari terbit = aturan pagi hari.",
+   "img": "🌅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Merapikan tempat tidur\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "pagi",
+    "siang",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Merapikan tempat tidur = aturan pagi hari.",
+   "img": "🌅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Sarapan bersama keluarga\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "pagi",
+    "siang",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Sarapan bersama keluarga = aturan pagi hari.",
+   "img": "🌅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Berpamitan sebelum pergi ke sekolah\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "pagi",
+    "siang",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Berpamitan sebelum pergi ke sekolah = aturan pagi hari.",
+   "img": "🌅",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Pulang sekolah tepat waktu\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "siang",
+    "pagi",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Pulang sekolah tepat waktu = aturan siang hari.",
+   "img": "☀️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Meletakkan alas kaki di rak\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "siang",
+    "pagi",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Meletakkan alas kaki di rak = aturan siang hari.",
+   "img": "☀️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Menaruh perlengkapan sekolah pada tempatnya\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "siang",
+    "pagi",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Menaruh perlengkapan sekolah pada tempatnya = aturan siang hari.",
+   "img": "☀️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Ganti pakaian rumah\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "siang",
+    "pagi",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Ganti pakaian rumah = aturan siang hari.",
+   "img": "☀️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Bermain secukupnya\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "sore",
+    "pagi",
+    "siang",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Bermain secukupnya = aturan sore hari.",
+   "img": "🌇",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Mandi setelah bermain\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "sore",
+    "pagi",
+    "siang",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Mandi setelah bermain = aturan sore hari.",
+   "img": "🌇",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Membantu orang tua\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "sore",
+    "pagi",
+    "siang",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Membantu orang tua = aturan sore hari.",
+   "img": "🌇",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Mengerjakan pekerjaan rumah\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "sore",
+    "pagi",
+    "siang",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Mengerjakan pekerjaan rumah = aturan sore hari.",
+   "img": "🌇",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Menyiapkan keperluan sekolah\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Menyiapkan keperluan sekolah = aturan malam hari.",
+   "img": "🌙",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Mengerjakan tugas sekolah\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Mengerjakan tugas sekolah = aturan malam hari.",
+   "img": "🌙",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Menggosok gigi sebelum tidur\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Menggosok gigi sebelum tidur = aturan malam hari.",
+   "img": "🌙",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "\"Tidur tidak sampai larut malam\" adalah aturan di rumah saat … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Tidur tidak sampai larut malam = aturan malam hari.",
+   "img": "🌙",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "🪥 Anak menggosok gigi sebelum tidur. Aturan tersebut merupakan aturan di rumah saat … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Menggosok gigi sebelum tidur = malam hari."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "👟 Anak meletakkan sepatu di rak sepulang sekolah. Itu aturan di rumah saat … hari.",
+   "choices": [
+    "siang",
+    "pagi",
+    "sore",
+    "malam"
+   ],
+   "answer": 0,
+   "explain": "Pulang sekolah, sepatu di rak = siang hari."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Anak belajar di meja dengan lampu menyala. Kegiatan itu dilakukan pada … hari.",
+   "choices": [
+    "malam",
+    "pagi",
+    "siang",
+    "sore"
+   ],
+   "answer": 0,
+   "explain": "Mengerjakan tugas sekolah = malam hari.",
+   "img": "📚💡",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "⏰ Anak bangun tidur dan menguap. Aturan yang dilaksanakan anak tersebut adalah …",
+   "choices": [
+    "bangun pagi",
+    "tidur tepat waktu",
+    "merapikan kamar",
+    "makan siang"
+   ],
+   "answer": 0,
+   "explain": "Bangun tidur sebelum matahari terbit."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pukul 06.00 Mario sudah selesai mandi. Mario bangun pagi supaya …",
+   "choices": [
+    "tidak terburu-buru",
+    "terlambat",
+    "bisa tidur lagi",
+    "dimarahi"
+   ],
+   "answer": 0,
+   "explain": "Bangun pagi supaya tidak terburu-buru.",
+   "img": "⏰",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Sebelum keluar rumah kita harus berpamitan dan menyebutkan tujuan, supaya …",
+   "choices": [
+    "orang tua tidak khawatir",
+    "orang tua marah",
+    "cepat sampai",
+    "dapat uang jajan"
+   ],
+   "answer": 0,
+   "explain": "Berpamitan supaya orang tua tidak khawatir.",
+   "img": "👋",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Sopan dalam bertutur kata artinya …",
+   "choices": [
+    "tidak berbicara kasar",
+    "berbicara dengan nada tinggi",
+    "berteriak",
+    "membentak"
+   ],
+   "answer": 0,
+   "explain": "Bicara sopan: tidak kasar dan tidak bernada tinggi."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ibu memasak menggunakan kompor dengan hati-hati supaya …",
+   "choices": [
+    "tidak terjadi kebakaran",
+    "masakan cepat dingin",
+    "kompor rusak",
+    "dapur kotor"
+   ],
+   "answer": 0,
+   "explain": "Hati-hati memakai kompor agar tidak kebakaran.",
+   "img": "🍳🔥",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ruang TV kosong tetapi TV dan lampu tetap menyala. Aturan yang dilanggar adalah …",
+   "choices": [
+    "mematikan peralatan elektronik",
+    "membersihkan kamar tidur",
+    "menyapu halaman",
+    "makan bersama"
+   ],
+   "answer": 0,
+   "explain": "Matikan alat elektronik jika tidak dipakai.",
+   "img": "📺",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Sikap tertib di rumah membuat orang tua menjadi …",
+   "choices": [
+    "senang",
+    "marah",
+    "sebal",
+    "sedih"
+   ],
+   "answer": 0,
+   "explain": "Anak tertib → orang tua senang.",
+   "img": "😊",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Manfaat menaati aturan di rumah adalah keluarga lebih …",
+   "choices": [
+    "tenteram dan harmonis",
+    "ribut",
+    "bertengkar",
+    "berantakan"
+   ],
+   "answer": 0,
+   "explain": "Manfaat aturan: tenteram, harmonis, rukun, saling menyayangi."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Jika semua anggota keluarga menaati aturan, maka …",
+   "choices": [
+    "tidak terjadi pertengkaran",
+    "sering bertengkar",
+    "rumah berantakan",
+    "semua sedih"
+   ],
+   "answer": 0,
+   "explain": "Taat aturan → rukun, tidak bertengkar."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kamu dan kakakmu memiliki tugas berbeda. Walaupun berbeda, kalian harus saling …",
+   "choices": [
+    "membantu",
+    "mengejek",
+    "mencela",
+    "memukul"
+   ],
+   "answer": 0,
+   "explain": "Saudara saling membantu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tugasmu sudah selesai, tetapi tugas temanmu belum. Sikapmu sebaiknya …",
+   "choices": [
+    "membantu",
+    "mengejek",
+    "mencela",
+    "pulang saja"
+   ],
+   "answer": 0,
+   "explain": "Membantu teman = sikap baik."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Edo membuat layang-layang di teras, lalu langsung bermain dan lupa membersihkan sampahnya. Sikap Edo mencerminkan …",
+   "choices": [
+    "melanggar aturan",
+    "taat aturan",
+    "rajin",
+    "peduli lingkungan"
+   ],
+   "answer": 0,
+   "explain": "Tidak membersihkan sampah = melanggar aturan.",
+   "img": "🪁",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Tugas yang diberikan orang tua harus dilakukan dengan …",
+   "choices": [
+    "ikhlas dan tanggung jawab",
+    "marah",
+    "malas",
+    "terpaksa"
+   ],
+   "answer": 0,
+   "explain": "Kerjakan tugas dengan ikhlas dan bertanggung jawab."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Siapa yang bertugas merapikan kamar tidurmu?",
+   "choices": [
+    "diri sendiri",
+    "tetangga",
+    "guru",
+    "teman"
+   ],
+   "answer": 0,
+   "explain": "Kamar sendiri dirapikan sendiri.",
+   "img": "🛏️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Nenek sedang menyapu halaman. Apa yang sebaiknya kamu lakukan?",
+   "choices": [
+    "membantu nenek",
+    "diam saja",
+    "menertawakan",
+    "bermain di halaman"
+   ],
+   "answer": 0,
+   "explain": "Bantu orang tua dan nenek.",
+   "img": "👵🧹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ibu sedang menyiapkan makan. Sikapmu sebaiknya …",
+   "choices": [
+    "membantu ibu menata meja",
+    "bermain HP",
+    "menunggu sambil marah",
+    "pergi bermain"
+   ],
+   "answer": 0,
+   "explain": "Bantu ibu menyiapkan makan.",
+   "img": "🍽️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat makan di rumah sebaiknya di …",
+   "choices": [
+    "ruang makan",
+    "kamar tidur",
+    "kamar mandi",
+    "teras"
+   ],
+   "answer": 0,
+   "explain": "Makan di ruang makan.",
+   "img": "🍽️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Setelah selesai belajar, buku-buku harus …",
+   "choices": [
+    "dirapikan / disimpan di tempatnya",
+    "dibiarkan di lantai",
+    "dibuang",
+    "dicoret-coret"
+   ],
+   "answer": 0,
+   "explain": "Rapikan buku setelah belajar.",
+   "img": "📚",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Bagaimana supaya kita bisa beristirahat di kamar dengan nyaman?",
+   "choices": [
+    "kamar bersih dan rapi",
+    "kamar berantakan",
+    "banyak sampah",
+    "lampu menyala terang"
+   ],
+   "answer": 0,
+   "explain": "Kamar bersih dan rapi → nyaman.",
+   "img": "🛏️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Membuang sampah ke selokan dapat menimbulkan …",
+   "choices": [
+    "banjir",
+    "udara segar",
+    "lingkungan indah",
+    "taman"
+   ],
+   "answer": 0,
+   "explain": "Selokan tersumbat sampah → banjir.",
+   "img": "🌊",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Alat untuk membersihkan debu adalah …",
+   "choices": [
+    "kemoceng",
+    "pel",
+    "pengki",
+    "ember"
+   ],
+   "answer": 0,
+   "explain": "Kemoceng untuk membersihkan debu."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Alat untuk menyapu lantai adalah …",
+   "choices": [
+    "sapu",
+    "kemoceng",
+    "ember",
+    "lap"
+   ],
+   "answer": 0,
+   "explain": "Menyapu memakai sapu.",
+   "img": "🧹",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Pel dan ember gunanya untuk …",
+   "choices": [
+    "membersihkan lantai",
+    "membersihkan atap",
+    "membersihkan halaman",
+    "menyiram tanaman"
+   ],
+   "answer": 0,
+   "explain": "Mengepel lantai memakai pel dan ember.",
+   "img": "🪣",
+   "imgSpeak": ""
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Alat untuk membersihkan kaca jendela adalah …",
+   "choices": [
+    "kain lap",
+    "sapu lidi",
+    "pengki",
+    "cangkul"
+   ],
+   "answer": 0,
+   "explain": "Kaca dibersihkan dengan kain lap.",
+   "img": "🪟",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Setelah menyapu, sampah dikumpulkan dengan …",
+   "choices": [
+    "pengki",
+    "kemoceng",
+    "ember",
+    "lap"
+   ],
+   "answer": 0,
+   "explain": "Pengki untuk mengumpulkan sampah hasil menyapu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Perabotan seperti meja, lemari, dan kursi dibersihkan dengan …",
+   "choices": [
+    "kemoceng",
+    "pel",
+    "cangkul",
+    "sapu lidi"
+   ],
+   "answer": 0,
+   "explain": "Debu di perabot dibersihkan dengan kemoceng."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Urutan mengepel yang benar: (1) masukkan kain pel ke air sabun, (2) usapkan kain pel ke lantai, (3) sapu lantai dahulu. Urutannya …",
+   "choices": [
+    "(3) – (1) – (2)",
+    "(2) – (1) – (3)",
+    "(1) – (3) – (2)",
+    "(1) – (2) – (3)"
+   ],
+   "answer": 0,
+   "explain": "Sapu dulu, lalu basahi pel, lalu pel lantai."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Lantai rumah harus bersih dari …",
+   "choices": [
+    "debu",
+    "minyak wangi",
+    "daun hiasan",
+    "karpet"
+   ],
+   "answer": 0,
+   "explain": "Lantai harus bersih dari debu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Saluran air (selokan) di lingkungan sekitar sebaiknya dibersihkan setiap …",
+   "choices": [
+    "minggu",
+    "bulan",
+    "tahun",
+    "hari raya"
+   ],
+   "answer": 0,
+   "explain": "Selokan rutin dibersihkan setiap minggu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Selokan harus rutin dibersihkan supaya …",
+   "choices": [
+    "tidak tersumbat kotoran",
+    "airnya hilang",
+    "banyak sampah",
+    "bau"
+   ],
+   "answer": 0,
+   "explain": "Supaya tidak tersumbat daun atau sampah."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kasur yang lembap dapat menjadi tempat …",
+   "choices": [
+    "jamur",
+    "nyamuk",
+    "lalat",
+    "semut"
+   ],
+   "answer": 0,
+   "explain": "Kasur lembap → tumbuh jamur. Jemur kasur!"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Akibat sampah berserakan yaitu …",
+   "choices": [
+    "menimbulkan bau",
+    "rumah menjadi indah",
+    "lalat menjauh",
+    "udara segar"
+   ],
+   "answer": 0,
+   "explain": "Sampah berserakan → bau dan banyak lalat."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Jenis sampah ada dua, yaitu …",
+   "choices": [
+    "organik dan anorganik",
+    "besar dan kecil",
+    "basah dan panas",
+    "merah dan biru"
+   ],
+   "answer": 0,
+   "explain": "Sampah organik (daun, sisa makanan) dan anorganik (plastik, kaleng).",
+   "img": "♻️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Mengapa sampah tidak boleh dibakar?",
+   "choices": [
+    "menimbulkan polusi udara dan penyakit",
+    "agar cepat habis",
+    "supaya hangat",
+    "supaya wangi"
+   ],
+   "answer": 0,
+   "explain": "Asap pembakaran beracun, bisa menyebabkan infeksi paru-paru.",
+   "img": "🔥",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Orang yang wajib menjaga kebersihan rumah adalah …",
+   "choices": [
+    "semua anggota keluarga",
+    "orang tua saja",
+    "ibu saja",
+    "tetangga"
+   ],
+   "answer": 0,
+   "explain": "Semua anggota keluarga wajib menjaga kebersihan."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lingkungan yang bersih dan sehat adalah … kita bersama.",
+   "choices": [
+    "tanggung jawab",
+    "hak",
+    "hadiah",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Menjaga lingkungan = tanggung jawab bersama."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Membuang sampah di tempat sampah merupakan sikap …",
+   "choices": [
+    "terpuji",
+    "tercela",
+    "malas",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Membuang sampah pada tempatnya = terpuji.",
+   "img": "🗑️",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lingkungan yang bersih memiliki udara yang …",
+   "choices": [
+    "bebas polusi",
+    "berbau",
+    "penuh asap",
+    "kotor"
+   ],
+   "answer": 0,
+   "explain": "Lingkungan bersih → udara bersih."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Supaya jauh dari penyakit, kita harus tinggal di lingkungan …",
+   "choices": [
+    "sehat",
+    "kotor",
+    "banyak lalat",
+    "penuh sampah"
+   ],
+   "answer": 0,
+   "explain": "Lingkungan sehat menjauhkan penyakit."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "🏭 Lingkungan dengan banyak asap pabrik tidak nyaman ditinggali karena …",
+   "choices": [
+    "banyak sampah dan polusi",
+    "udara bersih",
+    "banyak pepohonan",
+    "sejuk"
+   ],
+   "answer": 0,
+   "explain": "Asap pabrik → polusi udara."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lingkungan yang damai menjadi tempat yang …",
+   "choices": [
+    "nyaman",
+    "menakutkan",
+    "berisik",
+    "kotor"
+   ],
+   "answer": 0,
+   "explain": "Lingkungan damai = nyaman."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ciri lingkungan rumah yang asri adalah …",
+   "choices": [
+    "bersih, sejuk, banyak tanaman hijau",
+    "kotor dan panas",
+    "banyak sampah",
+    "berdebu"
+   ],
+   "answer": 0,
+   "explain": "Asri = bersih, sejuk, dan hijau.",
+   "img": "🌳🏡",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Manfaat kerja bakti membersihkan lingkungan adalah …",
+   "choices": [
+    "lingkungan bersih dan sehat",
+    "lingkungan kotor",
+    "warga bertengkar",
+    "banyak sampah"
+   ],
+   "answer": 0,
+   "explain": "Kerja bakti → lingkungan bersih, warga rukun."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Apa manfaat jika lingkungan rumah bersih?",
+   "choices": [
+    "kita sehat dan nyaman",
+    "banyak nyamuk",
+    "mudah sakit",
+    "bau"
+   ],
+   "answer": 0,
+   "explain": "Rumah bersih → sehat dan nyaman."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kapan kita harus mencuci pakaian?",
+   "choices": [
+    "saat pakaian kotor",
+    "saat pakaian baru",
+    "setahun sekali",
+    "tidak perlu"
+   ],
+   "answer": 0,
+   "explain": "Pakaian kotor dicuci supaya bersih.",
+   "img": "👕",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Anak memakai masker dan sarung tangan sambil menyikat kloset. Apa yang dilakukannya?",
+   "choices": [
+    "membersihkan toilet",
+    "mencuci piring",
+    "menyapu halaman",
+    "mengepel teras"
+   ],
+   "answer": 0,
+   "explain": "Ia sedang membersihkan toilet.",
+   "img": "🚽",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Lalat suka menghinggapi makanan yang …",
+   "choices": [
+    "tidak ditutup",
+    "ditutup rapat",
+    "di kulkas",
+    "masih panas"
+   ],
+   "answer": 0,
+   "explain": "Tutup makanan supaya tidak dihinggapi lalat.",
+   "img": "🪰",
+   "imgSpeak": ""
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Boni memakan makanan yang sudah dihinggapi lalat. Akibatnya Boni …",
+   "choices": [
+    "sakit perut / diare",
+    "lebih sehat",
+    "tidak apa-apa",
+    "lebih kuat"
+   ],
+   "answer": 0,
+   "explain": "Makanan dihinggapi lalat bisa menyebabkan diare.",
+   "img": "🪰🤢",
+   "imgSpeak": ""
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Apabila tidak taat aturan, maka kita akan …",
+   "choices": [
+    "merasakan dampaknya",
+    "mendapat hadiah",
+    "lebih sehat",
+    "dipuji"
+   ],
+   "answer": 0,
+   "explain": "Melanggar aturan ada akibatnya."
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Alat untuk membersihkan debu adalah …",
+   "answer": "kemoceng",
+   "accept": [],
+   "explain": "Kemoceng untuk debu."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Sampah yang dibakar menimbulkan polusi …",
+   "answer": "udara",
+   "accept": [],
+   "explain": "Membakar sampah → polusi udara."
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kasur yang lembap menjadi tempat tumbuhnya …",
+   "answer": "jamur",
+   "accept": [],
+   "explain": "Kasur lembap → jamur."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Jenis sampah ada dua, yaitu organik dan …",
+   "answer": "anorganik",
+   "accept": [],
+   "explain": "Organik dan anorganik."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Aturan di rumah dibuat oleh orang …",
+   "answer": "tua",
+   "accept": [],
+   "explain": "Aturan di rumah dibuat oleh orang tua."
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Sebutkan nama-nama alat kebersihan!",
+   "answer": "Sapu, pel, ember, kemoceng, pengki, kain lap, sikat.",
+   "keywords": [
+    "sapu",
+    "pel",
+    "ember",
+    "kemoceng",
+    "pengki",
+    "lap",
+    "sikat"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Sebutkan aturan di rumah saat malam hari!",
+   "answer": "Makan malam, menyiapkan keperluan sekolah, mengerjakan tugas, cuci tangan dan kaki, menggosok gigi, tidur tidak larut malam.",
+   "keywords": [
+    "makan",
+    "menyiapkan",
+    "tugas",
+    "cuci",
+    "gosok gigi",
+    "menggosok",
+    "tidur"
+   ]
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "uraian",
+   "q": "Tuliskan cara merawat lingkungan rumah!",
+   "answer": "Membuang sampah pada tempatnya, tidak membakar sampah, rutin membersihkan selokan, menyapu, menanam pohon.",
+   "keywords": [
+    "sampah",
+    "membakar",
+    "selokan",
+    "menyapu",
+    "menanam",
+    "membersihkan"
+   ]
+  }
+ ],
  "bahasa_indonesia": [
   {
    "level": 1,
