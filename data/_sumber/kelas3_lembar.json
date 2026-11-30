@@ -1028,5 +1028,360 @@
    ],
    "lembar": true
   }
+ ],
+ "tik": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Budi duduk tegak saat menggunakan komputer dan melihat layar sejajar dengan mata. Sikap Budi adalah …",
+   "choices": [
+    "sudah benar",
+    "salah",
+    "tidak baik",
+    "berbahaya"
+   ],
+   "answer": 0,
+   "explain": "Duduk tegak dan layar sejajar mata itu sikap yang benar.",
+   "img": "🧑‍💻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cara yang benar saat di depan komputer adalah …",
+   "choices": [
+    "badan tegak dan leher lurus",
+    "jarak monitor dekat dengan mata",
+    "punggung membungkuk",
+    "satu kaki diangkat ke kursi"
+   ],
+   "answer": 0,
+   "explain": "Badan tegak, leher lurus.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Dodi duduk membungkuk saat menggunakan komputer setiap hari. Akibatnya Dodi bisa mengalami …",
+   "choices": [
+    "sakit punggung",
+    "bahagia",
+    "pintar",
+    "tinggi"
+   ],
+   "answer": 0,
+   "explain": "Membungkuk terus-menerus membuat punggung sakit.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Riko mengetik hanya dengan dua jari sehingga lambat. Agar cepat, Riko harus …",
+   "choices": [
+    "menggunakan 10 jari",
+    "bermain",
+    "tidur",
+    "diam"
+   ],
+   "answer": 0,
+   "explain": "Mengetik 10 jari lebih cepat.",
+   "img": "⌨️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tombol W S X diketik dengan jari …",
+   "choices": [
+    "manis kiri",
+    "manis kanan",
+    "telunjuk kiri",
+    "tengah kiri"
+   ],
+   "answer": 0,
+   "explain": "W, S, X ada di lajur jari manis kiri.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Tombol Y U H J N M diketik dengan jari …",
+   "choices": [
+    "telunjuk kanan",
+    "telunjuk kiri",
+    "kelingking kanan",
+    "manis kanan"
+   ],
+   "answer": 0,
+   "explain": "Telunjuk kanan menjaga J dan tombol di sekitarnya.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Jari tengah kiri digunakan untuk mengetik huruf …",
+   "choices": [
+    "E D C",
+    "A Q Z",
+    "W S X",
+    "I K"
+   ],
+   "answer": 0,
+   "explain": "Jari tengah kiri: E, D, C.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Contoh program pengolah kata adalah …",
+   "choices": [
+    "Microsoft Word",
+    "Calculator",
+    "Paint",
+    "Media Player"
+   ],
+   "answer": 0,
+   "explain": "Word dipakai untuk menulis dokumen.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikon New digunakan untuk …",
+   "choices": [
+    "membuat dokumen baru",
+    "membuka dokumen lama",
+    "menyimpan dokumen",
+    "mencetak dokumen"
+   ],
+   "answer": 0,
+   "explain": "New = baru.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikon Save berfungsi untuk …",
+   "choices": [
+    "menyimpan dokumen",
+    "menghapus tulisan",
+    "mengubah warna tulisan",
+    "membuat tabel"
+   ],
+   "answer": 0,
+   "explain": "Save = simpan.",
+   "img": "💾",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikon Bold digunakan untuk …",
+   "choices": [
+    "menebalkan tulisan",
+    "memiringkan tulisan",
+    "menghapus tulisan",
+    "menggaris bawahi tulisan"
+   ],
+   "answer": 0,
+   "explain": "Bold (B) = tebal.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikon Text Color berfungsi untuk …",
+   "choices": [
+    "mengganti warna teks",
+    "mengubah warna latar halaman",
+    "menghapus warna teks",
+    "mengubah ukuran kertas"
+   ],
+   "answer": 0,
+   "explain": "Text Color = warna tulisan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Jika ingin membuat tulisan lebih besar, kita menggunakan …",
+   "choices": [
+    "Font Size",
+    "New",
+    "Save",
+    "Picture"
+   ],
+   "answer": 0,
+   "explain": "Font Size = ukuran huruf.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Dodi ingin memasukkan foto kegiatan sekolah ke dalam dokumen. Fitur yang tepat adalah …",
+   "choices": [
+    "Picture",
+    "Bullets",
+    "Numbering",
+    "Underline"
+   ],
+   "answer": 0,
+   "explain": "Picture untuk menyisipkan gambar/foto.",
+   "img": "🖼️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Lina ingin tulisannya rapi di sisi kiri DAN kanan. Lina sebaiknya menggunakan …",
+   "choices": [
+    "Justify",
+    "Center",
+    "Align Right",
+    "Align Left"
+   ],
+   "answer": 0,
+   "explain": "Justify = rata kiri-kanan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Fitur Bullets digunakan untuk membuat daftar dengan …",
+   "choices": [
+    "simbol atau titik di depan setiap baris",
+    "nomor urut 1, 2, 3",
+    "huruf yang ditebalkan",
+    "warna yang berbeda"
+   ],
+   "answer": 0,
+   "explain": "Bullets = tanda titik/simbol; nomor urut memakai Numbering.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Sebutkan sikap yang baik saat menggunakan komputer!",
+   "answer": "Duduk tegak, layar sejajar dengan mata, dan jarak mata ke layar tidak terlalu dekat.",
+   "keywords": [
+    "tegak",
+    "sejajar",
+    "jarak"
+   ],
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Mengapa kita tidak boleh menggunakan komputer terlalu lama?",
+   "answer": "Karena mata bisa lelah dan badan menjadi pegal/sakit.",
+   "keywords": [
+    "mata",
+    "lelah",
+    "sakit"
+   ],
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Jari kelingking kiri digunakan untuk mengetik huruf …",
+   "answer": "Q A Z",
+   "accept": [
+    "QAZ",
+    "Q, A, Z",
+    "Q,A,Z",
+    "Q A dan Z",
+    "Q, A, dan Z"
+   ],
+   "explain": "Kelingking kiri: Q, A, Z.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Jari tengah kanan digunakan untuk mengetik huruf …",
+   "answer": "I K",
+   "accept": [
+    "IK",
+    "I, K",
+    "I,K",
+    "I dan K",
+    "I K ,"
+   ],
+   "explain": "Jari tengah kanan: I, K (dan tanda koma).",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Y H U J N M ditekan menggunakan jari …",
+   "answer": "telunjuk kanan",
+   "accept": [],
+   "explain": "Telunjuk kanan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Ikon Center digunakan untuk membuat tulisan rata …",
+   "answer": "tengah",
+   "accept": [
+    "rata tengah"
+   ],
+   "explain": "Center = rata tengah.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Ikon Italic digunakan untuk membuat tulisan menjadi …",
+   "answer": "miring",
+   "accept": [
+    "tulisan miring",
+    "huruf miring"
+   ],
+   "explain": "Italic = miring.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Ikon Underline berfungsi untuk memberikan … pada tulisan.",
+   "answer": "garis bawah",
+   "accept": [
+    "garis di bawah",
+    "garis"
+   ],
+   "explain": "Underline = garis bawah.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Font Size berfungsi untuk mengatur …",
+   "answer": "ukuran huruf",
+   "accept": [
+    "ukuran tulisan",
+    "ukuran",
+    "besar kecil huruf",
+    "ukuran font"
+   ],
+   "explain": "Font Size = ukuran huruf.",
+   "lembar": true
+  }
  ]
 }

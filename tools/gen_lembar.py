@@ -1,16 +1,16 @@
 """Soal dari LEMBAR SOAL SEKOLAH yang sudah dibuat ulang jadi PDF (buku/_sumber_soal/buat_soal_*.py), lengkap dengan kunci jawaban.
 Kelas 1 → data/_sumber/kelas1_lembar.json · Kelas 3 → data/_sumber/kelas3_lembar.json (dibaca tools/build_bank.py)
-Matematika kelas 1 ditempel langsung ke data/kelas1/matematika.json (ditandai "lembar": true).
+Matematika kelas 1 & 3 ditempel langsung ke data/kelasN/matematika.json (ditandai "lembar": true).
 Soal yang sudah ada di bank (pertanyaan + jawaban sama/mirip) otomatis dilewati supaya tidak dobel.
 Lembar ini tidak punya kunci, jadi kuncinya disusun dari materi; pilihan ke-4 ditambahkan karena aplikasi memakai 4 pilihan.
 Jalankan: python3 tools/gen_tp.py && python3 tools/gen_lembar.py && python3 tools/build_bank.py"""
 import json, re, difflib, os
 
 OUT = {1: {}, 3: {}}
-MATH = []
+MATH = {1: [], 3: []}
 def _add(g, s, d):
     d["lembar"] = True
-    (MATH if (g, s) == (1, "matematika") else OUT[g].setdefault(s, [])).append(d)
+    (MATH[g] if s == "matematika" else OUT[g].setdefault(s, [])).append(d)
 def M(g, s, lvl, ch, q, right, wrong, ex=None, img=None, **kw):
     assert len(wrong) == 3 and len(set([right] + wrong)) == 4, q
     d = {"level": lvl, "ch": ch, "q": q, "choices": [right] + wrong, "answer": 0, "explain": ex or f"Jawabannya: {right}."}
@@ -553,6 +553,89 @@ BI3I(3, 2, "Agar menemukan ide pokok, kita membaca teks dengan …", "teliti;cer
 U(3, "bahasa_indonesia", 1, "Buatlah satu kalimat dengan menggunakan tanda baca koma!", "Contoh: Ibu membeli apel, jeruk, dan pisang di pasar.", [","])
 
 # =====================================================================================
+# KELAS 3 · TIK  (Penilaian: sikap di depan komputer & mengetik 10 jari → Bab 1/2 · pengolah kata → Bab 2)
+# =====================================================================================
+T3 = lambda *a, **k: M(3, "tik", *a, **k)
+T3I = lambda *a, **k: I(3, "tik", *a, **k)
+T3(1, 1, "Budi duduk tegak saat menggunakan komputer dan melihat layar sejajar dengan mata. Sikap Budi adalah …", "sudah benar", ["salah", "tidak baik", "berbahaya"], "Duduk tegak dan layar sejajar mata itu sikap yang benar.", "🧑‍💻")
+T3(1, 1, "Cara yang benar saat di depan komputer adalah …", "badan tegak dan leher lurus", ["jarak monitor dekat dengan mata", "punggung membungkuk", "satu kaki diangkat ke kursi"], "Badan tegak, leher lurus.")
+T3(2, 1, "Dodi duduk membungkuk saat menggunakan komputer setiap hari. Akibatnya Dodi bisa mengalami …", "sakit punggung", ["bahagia", "pintar", "tinggi"], "Membungkuk terus-menerus membuat punggung sakit.")
+T3(2, 2, "Riko mengetik hanya dengan dua jari sehingga lambat. Agar cepat, Riko harus …", "menggunakan 10 jari", ["bermain", "tidur", "diam"], "Mengetik 10 jari lebih cepat.", "⌨️")
+T3(2, 2, "Tombol W S X diketik dengan jari …", "manis kiri", ["manis kanan", "telunjuk kiri", "tengah kiri"], "W, S, X ada di lajur jari manis kiri.")
+T3(2, 2, "Tombol Y U H J N M diketik dengan jari …", "telunjuk kanan", ["telunjuk kiri", "kelingking kanan", "manis kanan"], "Telunjuk kanan menjaga J dan tombol di sekitarnya.")
+T3(2, 2, "Jari tengah kiri digunakan untuk mengetik huruf …", "E D C", ["A Q Z", "W S X", "I K"], "Jari tengah kiri: E, D, C.")
+T3(1, 2, "Contoh program pengolah kata adalah …", "Microsoft Word", ["Calculator", "Paint", "Media Player"], "Word dipakai untuk menulis dokumen.")
+T3(1, 2, "Ikon New digunakan untuk …", "membuat dokumen baru", ["membuka dokumen lama", "menyimpan dokumen", "mencetak dokumen"], "New = baru.")
+T3(1, 2, "Ikon Save berfungsi untuk …", "menyimpan dokumen", ["menghapus tulisan", "mengubah warna tulisan", "membuat tabel"], "Save = simpan.", "💾")
+T3(1, 2, "Ikon Bold digunakan untuk …", "menebalkan tulisan", ["memiringkan tulisan", "menghapus tulisan", "menggaris bawahi tulisan"], "Bold (B) = tebal.")
+T3(1, 2, "Ikon Text Color berfungsi untuk …", "mengganti warna teks", ["mengubah warna latar halaman", "menghapus warna teks", "mengubah ukuran kertas"], "Text Color = warna tulisan.")
+T3(1, 2, "Jika ingin membuat tulisan lebih besar, kita menggunakan …", "Font Size", ["New", "Save", "Picture"], "Font Size = ukuran huruf.")
+T3(2, 2, "Dodi ingin memasukkan foto kegiatan sekolah ke dalam dokumen. Fitur yang tepat adalah …", "Picture", ["Bullets", "Numbering", "Underline"], "Picture untuk menyisipkan gambar/foto.", "🖼️")
+T3(3, 2, "Lina ingin tulisannya rapi di sisi kiri DAN kanan. Lina sebaiknya menggunakan …", "Justify", ["Center", "Align Right", "Align Left"], "Justify = rata kiri-kanan.")
+T3(2, 2, "Fitur Bullets digunakan untuk membuat daftar dengan …", "simbol atau titik di depan setiap baris", ["nomor urut 1, 2, 3", "huruf yang ditebalkan", "warna yang berbeda"], "Bullets = tanda titik/simbol; nomor urut memakai Numbering.")
+U(3, "tik", 1, "Sebutkan sikap yang baik saat menggunakan komputer!", "Duduk tegak, layar sejajar dengan mata, dan jarak mata ke layar tidak terlalu dekat.", ["tegak", "sejajar", "jarak"])
+U(3, "tik", 1, "Mengapa kita tidak boleh menggunakan komputer terlalu lama?", "Karena mata bisa lelah dan badan menjadi pegal/sakit.", ["mata", "lelah", "sakit"])
+T3I(2, 2, "Jari kelingking kiri digunakan untuk mengetik huruf …", "Q A Z;QAZ;Q, A, Z;Q,A,Z;Q A dan Z;Q, A, dan Z", "Kelingking kiri: Q, A, Z.")
+T3I(2, 2, "Jari tengah kanan digunakan untuk mengetik huruf …", "I K;IK;I, K;I,K;I dan K;I K ,", "Jari tengah kanan: I, K (dan tanda koma).")
+T3I(2, 2, "Y H U J N M ditekan menggunakan jari …", "telunjuk kanan", "Telunjuk kanan.")
+T3I(1, 2, "Ikon Center digunakan untuk membuat tulisan rata …", "tengah;rata tengah", "Center = rata tengah.")
+T3I(1, 2, "Ikon Italic digunakan untuk membuat tulisan menjadi …", "miring;tulisan miring;huruf miring", "Italic = miring.")
+T3I(1, 2, "Ikon Underline berfungsi untuk memberikan … pada tulisan.", "garis bawah;garis di bawah;garis", "Underline = garis bawah.")
+T3I(1, 2, "Font Size berfungsi untuk mengatur …", "ukuran huruf;ukuran tulisan;ukuran;besar kecil huruf;ukuran font", "Font Size = ukuran huruf.")
+
+# =====================================================================================
+# KELAS 3 · MATEMATIKA  (Bab 1 bilangan sampai ribuan · Bab 2 penjumlahan & pengurangan bersusun)
+# =====================================================================================
+M3 = lambda *a, **k: M(3, "matematika", *a, **k)
+M3I = lambda *a, **k: I(3, "matematika", *a, **k)
+def susun(a, b, op):
+    r = a + b if op == "+" else a - b
+    return f"{a:,}".replace(",", ".") + f" {op} " + f"{b:,}".replace(",", ".") + f" = {r}"
+# Latihan formatif Bab 2 (penjumlahan susun pendek) + Penilaian harian
+for a, b in [(125, 235), (346, 152), (278, 315), (507, 286), (425, 163), (345, 132), (376, 241), (157, 398)]:
+    M3I(2 if (a % 10 + b % 10) < 10 else 3, 2, f"Hitung dengan cara susun pendek: {a} + {b} = …", str(a + b), susun(a, b, "+") + ".")
+for a, b in [(568, 274), (976, 358), (850, 427)]:
+    M3I(3, 2, f"Hitung dengan cara susun pendek: {a} − {b} = …", str(a - b), susun(a, b, "−") + ".")
+M3I(3, 2, "… + 175 = 408. Bilangan yang tepat adalah …", "233", "408 − 175 = 233.")
+M3I(3, 2, "263 + … = 519. Bilangan yang tepat adalah …", "256", "519 − 263 = 256.")
+M3I(3, 2, "… − 321 = 424. Bilangan yang tepat adalah …", "745", "424 + 321 = 745.")
+M3I(3, 2, "693 − … = 447. Bilangan yang tepat adalah …", "246", "693 − 447 = 246.")
+for t, ans, ex in [
+  ("Ibu membeli 125 buah jeruk dan 234 buah apel. Jumlah buah yang dibeli Ibu adalah … buah.", 359, "125 + 234 = 359."),
+  ("Di perpustakaan ada 325 buku cerita dan 148 buku pelajaran. Jumlah seluruh buku adalah … buku.", 473, "325 + 148 = 473."),
+  ("Rina memiliki 245 stiker. Kakaknya memberi 125 stiker lagi. Sekarang Rina memiliki … stiker.", 370, "245 + 125 = 370."),
+  ("Sebuah toko menjual 315 pensil hari Senin dan 275 pensil hari Selasa. Jumlah pensil yang terjual adalah …", 590, "315 + 275 = 590. Hati-hati menyimpan: 5 + 5 = 10, simpan 1 ke puluhan."),
+  ("Pak Budi memanen 426 buah mangga dan 157 buah jeruk. Jumlah seluruh buah yang dipanen adalah … buah.", 583, "426 + 157 = 583."),
+  ("Nyoman membeli 245 butir telur. Made membelikan lagi 134 butir. Jumlah seluruh telur sekarang adalah … butir.", 379, "245 + 134 = 379."),
+  ("Perpustakaan sekolah memiliki 385 buku cerita, lalu menerima sumbangan 248 buku. Jumlah buku cerita sekarang adalah … buku.", 633, "385 + 248 = 633."),
+  ("Di peternakan ada 586 ekor bebek. Hari ini dijual 352 ekor. Sisa bebek yang belum terjual adalah … ekor.", 234, "586 − 352 = 234."),
+  ("Pak Nyoman mempunyai 715 kelereng. Terjual 428 buah. Sisa kelereng Pak Nyoman adalah … buah.", 287, "715 − 428 = 287. Pinjam dari puluhan dan ratusan."),
+  ("Sebuah SD memiliki 524 siswa laki-laki dan 398 siswa perempuan. Selisih jumlah siswa laki-laki dan perempuan adalah … siswa.", 126, "524 − 398 = 126.")]:
+    M3I(3, 2, t, str(ans), ex)
+# Sumatif lingkup materi: bilangan sampai 10.000
+M3(2, 1, "Nama bilangan 2.746 adalah …", "dua ribu tujuh ratus empat puluh enam", ["dua ribu tujuh ratus enam puluh empat", "dua ribu enam ratus empat puluh tujuh", "tujuh ribu dua ratus empat puluh enam"], "2 ribuan, 7 ratusan, 4 puluhan, 6 satuan.", **ID)
+M3I(2, 1, "Lambang bilangan dari \"sembilan ribu tiga ratus dua puluh lima\" adalah …", "9.325;9325", "9.325.")
+M3(2, 1, "Bilangan 4.608 dibaca …", "empat ribu enam ratus delapan", ["empat ribu enam ratus delapan puluh", "empat ribu enam puluh delapan", "empat ratus enam puluh delapan"], "Angka 0 di puluhan tidak dibaca.", **ID)
+M3I(2, 1, "Bilangan yang terdiri dari 7 ribuan, 5 ratusan, 2 puluhan, dan 8 satuan adalah …", "7.528;7528", "7.000 + 500 + 20 + 8 = 7.528.")
+M3(2, 1, "Tanda yang tepat untuk 5.437 … 5.473 adalah …", "5.437 < 5.473", ["5.437 > 5.473", "5.437 = 5.473", "5.473 < 5.437"], "Ribuan & ratusan sama; puluhan 3 < 7.", **ID)
+M3(2, 1, "Tanda yang tepat untuk 8.625 … 8.265 adalah …", "8.625 > 8.265", ["8.625 < 8.265", "8.625 = 8.265", "8.265 > 8.625"], "Ratusan 6 > 2.", **ID)
+M3(3, 1, "Urutan dari TERKECIL ke terbesar: 2.845, 2.485, 2.548, 2.854 adalah …", "2.485, 2.548, 2.845, 2.854", ["2.854, 2.845, 2.548, 2.485", "2.485, 2.845, 2.548, 2.854", "2.548, 2.485, 2.845, 2.854"], "Bandingkan ratusan dulu, lalu puluhan.", **ID)
+M3(3, 1, "Urutan dari TERBESAR ke terkecil: 7.315, 7.531, 7.153, 7.351 adalah …", "7.531, 7.351, 7.315, 7.153", ["7.153, 7.315, 7.351, 7.531", "7.531, 7.315, 7.351, 7.153", "7.351, 7.531, 7.315, 7.153"], "Ratusan terbesar dulu: 5, lalu 3 (puluhan 5 > 1), lalu 1.", **ID)
+M3(2, 1, "Pada bilangan 6.284, angka 2 menempati tempat …", "ratusan", ["ribuan", "puluhan", "satuan"], "6 ribuan, 2 ratusan, 8 puluhan, 4 satuan.", **ID)
+M3(2, 1, "Pada bilangan 9.573, angka 5 memiliki nilai …", "500", ["5", "50", "5.000"], "5 di tempat ratusan bernilai 500.", **ID)
+M3(2, 1, "Nilai angka 8 pada bilangan 3.842 adalah …", "800", ["8", "80", "8.000"], "8 di tempat ratusan.", **ID)
+M3(2, 1, "Nilai angka 4 pada bilangan 6.419 adalah …", "400", ["4", "40", "4.000"], "4 di tempat ratusan.", **ID)
+for tempat, ans in [("ribuan", "5"), ("ratusan", "3"), ("puluhan", "2"), ("satuan", "7")]:
+    M3I(1, 1, f"Angka yang menempati tempat {tempat} pada 5.327 adalah …", ans, "5.327 = 5 ribuan, 3 ratusan, 2 puluhan, 7 satuan.")
+M3(3, 1, "Pada bilangan 7.648, angka 6 menempati tempat … dan nilainya …", "ratusan, nilainya 600", ["puluhan, nilainya 60", "ribuan, nilainya 6.000", "ratusan, nilainya 6"], "7 ribuan, 6 ratusan → 600.", **ID)
+M3(2, 1, "Uraian bilangan 3.725 berdasarkan nilai tempatnya adalah …", "3.000 + 700 + 20 + 5", ["3.000 + 70 + 20 + 5", "300 + 700 + 20 + 5", "3 + 7 + 2 + 5"], "3 ribuan, 7 ratusan, 2 puluhan, 5 satuan.", **ID)
+M3(3, 1, "Uraian bilangan 9.406 berdasarkan nilai tempatnya adalah …", "9.000 + 400 + 6", ["9.000 + 40 + 6", "900 + 400 + 6", "9.000 + 400 + 60"], "Puluhannya 0, jadi tidak ada puluhan.", **ID)
+M3I(2, 1, "Bilangan yang terbentuk dari 6.000 + 800 + 30 + 4 adalah …", "6.834;6834", "6.834.")
+M3I(3, 1, "Bilangan yang terbentuk dari 4.000 + 500 + 7 adalah …", "4.507;4507", "Tidak ada puluhan, jadi tulis 0: 4.507.")
+M3(2, 1, "Bentuk penjumlahan nilai tempat dari 8.263 adalah …", "8.000 + 200 + 60 + 3", ["8.000 + 200 + 6 + 3", "800 + 200 + 60 + 3", "8.000 + 2.000 + 60 + 3"], "8 ribuan, 2 ratusan, 6 puluhan, 3 satuan.", **ID)
+M3(3, 1, "Beni menulis 5.742 = 5.000 + 700 + 40 + 2. Apakah jawaban Beni benar?", "Benar", ["Salah, seharusnya 5.000 + 700 + 4 + 2", "Salah, seharusnya 500 + 700 + 40 + 2", "Salah, seharusnya 5.000 + 70 + 40 + 2"], "5 ribuan, 7 ratusan, 4 puluhan, 2 satuan — sudah benar.", **ID)
+
+# =====================================================================================
 # buang soal yang sudah ada di bank, lalu simpan
 # =====================================================================================
 norm = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
@@ -580,10 +663,11 @@ for g in (1, 3):
         print(f"kelas {g} {s:18} +{len(res[s]):3}  (dobel dilewati: {drop})")
     json.dump(res, open(f"data/_sumber/kelas{g}_lembar.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-f = "data/kelas1/matematika.json"
-d = json.load(open(f, encoding="utf-8"))
-MATH, drop = dedupe(1, "matematika", MATH)
-d["questions"] = [q for q in d["questions"] if not q.get("lembar")] + MATH
-for i, q in enumerate(d["questions"]): q["id"] = f"k1-matematika-{i+1:03d}"
-json.dump(d, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"kelas 1 matematika         +{len(MATH):3}  (dobel dilewati: {drop})")
+for g in (1, 3):
+    f = f"data/kelas{g}/matematika.json"
+    d = json.load(open(f, encoding="utf-8"))
+    MATH[g], drop = dedupe(g, "matematika", MATH[g])
+    d["questions"] = [q for q in d["questions"] if not q.get("lembar")] + MATH[g]
+    for i, q in enumerate(d["questions"]): q["id"] = f"k{g}-matematika-{i+1:03d}"
+    json.dump(d, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"kelas {g} matematika         +{len(MATH[g]):3}  (dobel dilewati: {drop})")

@@ -235,6 +235,617 @@
    "explain": "2 m = 200 cm. 200 − 150 = 50 cm.",
    "id": "k3-matematika-015",
    "ch": 3
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 125 + 235 = …",
+   "answer": "360",
+   "accept": [],
+   "explain": "125 + 235 = 360.",
+   "lembar": true,
+   "id": "k3-matematika-016"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 346 + 152 = …",
+   "answer": "498",
+   "accept": [],
+   "explain": "346 + 152 = 498.",
+   "lembar": true,
+   "id": "k3-matematika-017"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 278 + 315 = …",
+   "answer": "593",
+   "accept": [],
+   "explain": "278 + 315 = 593.",
+   "lembar": true,
+   "id": "k3-matematika-018"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 507 + 286 = …",
+   "answer": "793",
+   "accept": [],
+   "explain": "507 + 286 = 793.",
+   "lembar": true,
+   "id": "k3-matematika-019"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 425 + 163 = …",
+   "answer": "588",
+   "accept": [],
+   "explain": "425 + 163 = 588.",
+   "lembar": true,
+   "id": "k3-matematika-020"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 345 + 132 = …",
+   "answer": "477",
+   "accept": [],
+   "explain": "345 + 132 = 477.",
+   "lembar": true,
+   "id": "k3-matematika-021"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 376 + 241 = …",
+   "answer": "617",
+   "accept": [],
+   "explain": "376 + 241 = 617.",
+   "lembar": true,
+   "id": "k3-matematika-022"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 157 + 398 = …",
+   "answer": "555",
+   "accept": [],
+   "explain": "157 + 398 = 555.",
+   "lembar": true,
+   "id": "k3-matematika-023"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 568 − 274 = …",
+   "answer": "294",
+   "accept": [],
+   "explain": "568 − 274 = 294.",
+   "lembar": true,
+   "id": "k3-matematika-024"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 976 − 358 = …",
+   "answer": "618",
+   "accept": [],
+   "explain": "976 − 358 = 618.",
+   "lembar": true,
+   "id": "k3-matematika-025"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Hitung dengan cara susun pendek: 850 − 427 = …",
+   "answer": "423",
+   "accept": [],
+   "explain": "850 − 427 = 423.",
+   "lembar": true,
+   "id": "k3-matematika-026"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "… + 175 = 408. Bilangan yang tepat adalah …",
+   "answer": "233",
+   "accept": [],
+   "explain": "408 − 175 = 233.",
+   "lembar": true,
+   "id": "k3-matematika-027"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "263 + … = 519. Bilangan yang tepat adalah …",
+   "answer": "256",
+   "accept": [],
+   "explain": "519 − 263 = 256.",
+   "lembar": true,
+   "id": "k3-matematika-028"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "… − 321 = 424. Bilangan yang tepat adalah …",
+   "answer": "745",
+   "accept": [],
+   "explain": "424 + 321 = 745.",
+   "lembar": true,
+   "id": "k3-matematika-029"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "693 − … = 447. Bilangan yang tepat adalah …",
+   "answer": "246",
+   "accept": [],
+   "explain": "693 − 447 = 246.",
+   "lembar": true,
+   "id": "k3-matematika-030"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Ibu membeli 125 buah jeruk dan 234 buah apel. Jumlah buah yang dibeli Ibu adalah … buah.",
+   "answer": "359",
+   "accept": [],
+   "explain": "125 + 234 = 359.",
+   "lembar": true,
+   "id": "k3-matematika-031"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Di perpustakaan ada 325 buku cerita dan 148 buku pelajaran. Jumlah seluruh buku adalah … buku.",
+   "answer": "473",
+   "accept": [],
+   "explain": "325 + 148 = 473.",
+   "lembar": true,
+   "id": "k3-matematika-032"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Rina memiliki 245 stiker. Kakaknya memberi 125 stiker lagi. Sekarang Rina memiliki … stiker.",
+   "answer": "370",
+   "accept": [],
+   "explain": "245 + 125 = 370.",
+   "lembar": true,
+   "id": "k3-matematika-033"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Sebuah toko menjual 315 pensil hari Senin dan 275 pensil hari Selasa. Jumlah pensil yang terjual adalah …",
+   "answer": "590",
+   "accept": [],
+   "explain": "315 + 275 = 590. Hati-hati menyimpan: 5 + 5 = 10, simpan 1 ke puluhan.",
+   "lembar": true,
+   "id": "k3-matematika-034"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Pak Budi memanen 426 buah mangga dan 157 buah jeruk. Jumlah seluruh buah yang dipanen adalah … buah.",
+   "answer": "583",
+   "accept": [],
+   "explain": "426 + 157 = 583.",
+   "lembar": true,
+   "id": "k3-matematika-035"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Nyoman membeli 245 butir telur. Made membelikan lagi 134 butir. Jumlah seluruh telur sekarang adalah … butir.",
+   "answer": "379",
+   "accept": [],
+   "explain": "245 + 134 = 379.",
+   "lembar": true,
+   "id": "k3-matematika-036"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Perpustakaan sekolah memiliki 385 buku cerita, lalu menerima sumbangan 248 buku. Jumlah buku cerita sekarang adalah … buku.",
+   "answer": "633",
+   "accept": [],
+   "explain": "385 + 248 = 633.",
+   "lembar": true,
+   "id": "k3-matematika-037"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Di peternakan ada 586 ekor bebek. Hari ini dijual 352 ekor. Sisa bebek yang belum terjual adalah … ekor.",
+   "answer": "234",
+   "accept": [],
+   "explain": "586 − 352 = 234.",
+   "lembar": true,
+   "id": "k3-matematika-038"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Pak Nyoman mempunyai 715 kelereng. Terjual 428 buah. Sisa kelereng Pak Nyoman adalah … buah.",
+   "answer": "287",
+   "accept": [],
+   "explain": "715 − 428 = 287. Pinjam dari puluhan dan ratusan.",
+   "lembar": true,
+   "id": "k3-matematika-039"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Sebuah SD memiliki 524 siswa laki-laki dan 398 siswa perempuan. Selisih jumlah siswa laki-laki dan perempuan adalah … siswa.",
+   "answer": "126",
+   "accept": [],
+   "explain": "524 − 398 = 126.",
+   "lembar": true,
+   "id": "k3-matematika-040"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nama bilangan 2.746 adalah …",
+   "choices": [
+    "dua ribu tujuh ratus empat puluh enam",
+    "dua ribu tujuh ratus enam puluh empat",
+    "dua ribu enam ratus empat puluh tujuh",
+    "tujuh ribu dua ratus empat puluh enam"
+   ],
+   "answer": 0,
+   "explain": "2 ribuan, 7 ratusan, 4 puluhan, 6 satuan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-041"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Lambang bilangan dari \"sembilan ribu tiga ratus dua puluh lima\" adalah …",
+   "answer": "9.325",
+   "accept": [
+    "9325"
+   ],
+   "explain": "9.325.",
+   "lembar": true,
+   "id": "k3-matematika-042"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bilangan 4.608 dibaca …",
+   "choices": [
+    "empat ribu enam ratus delapan",
+    "empat ribu enam ratus delapan puluh",
+    "empat ribu enam puluh delapan",
+    "empat ratus enam puluh delapan"
+   ],
+   "answer": 0,
+   "explain": "Angka 0 di puluhan tidak dibaca.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-043"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Bilangan yang terdiri dari 7 ribuan, 5 ratusan, 2 puluhan, dan 8 satuan adalah …",
+   "answer": "7.528",
+   "accept": [
+    "7528"
+   ],
+   "explain": "7.000 + 500 + 20 + 8 = 7.528.",
+   "lembar": true,
+   "id": "k3-matematika-044"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Tanda yang tepat untuk 5.437 … 5.473 adalah …",
+   "choices": [
+    "5.437 < 5.473",
+    "5.437 > 5.473",
+    "5.437 = 5.473",
+    "5.473 < 5.437"
+   ],
+   "answer": 0,
+   "explain": "Ribuan & ratusan sama; puluhan 3 < 7.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-045"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Tanda yang tepat untuk 8.625 … 8.265 adalah …",
+   "choices": [
+    "8.625 > 8.265",
+    "8.625 < 8.265",
+    "8.625 = 8.265",
+    "8.265 > 8.625"
+   ],
+   "answer": 0,
+   "explain": "Ratusan 6 > 2.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-046"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Urutan dari TERKECIL ke terbesar: 2.845, 2.485, 2.548, 2.854 adalah …",
+   "choices": [
+    "2.485, 2.548, 2.845, 2.854",
+    "2.854, 2.845, 2.548, 2.485",
+    "2.485, 2.845, 2.548, 2.854",
+    "2.548, 2.485, 2.845, 2.854"
+   ],
+   "answer": 0,
+   "explain": "Bandingkan ratusan dulu, lalu puluhan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-047"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Urutan dari TERBESAR ke terkecil: 7.315, 7.531, 7.153, 7.351 adalah …",
+   "choices": [
+    "7.531, 7.351, 7.315, 7.153",
+    "7.153, 7.315, 7.351, 7.531",
+    "7.531, 7.315, 7.351, 7.153",
+    "7.351, 7.531, 7.315, 7.153"
+   ],
+   "answer": 0,
+   "explain": "Ratusan terbesar dulu: 5, lalu 3 (puluhan 5 > 1), lalu 1.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-048"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Pada bilangan 6.284, angka 2 menempati tempat …",
+   "choices": [
+    "ratusan",
+    "ribuan",
+    "puluhan",
+    "satuan"
+   ],
+   "answer": 0,
+   "explain": "6 ribuan, 2 ratusan, 8 puluhan, 4 satuan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-049"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Pada bilangan 9.573, angka 5 memiliki nilai …",
+   "choices": [
+    "500",
+    "5",
+    "50",
+    "5.000"
+   ],
+   "answer": 0,
+   "explain": "5 di tempat ratusan bernilai 500.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-050"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nilai angka 8 pada bilangan 3.842 adalah …",
+   "choices": [
+    "800",
+    "8",
+    "80",
+    "8.000"
+   ],
+   "answer": 0,
+   "explain": "8 di tempat ratusan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-051"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Nilai angka 4 pada bilangan 6.419 adalah …",
+   "choices": [
+    "400",
+    "4",
+    "40",
+    "4.000"
+   ],
+   "answer": 0,
+   "explain": "4 di tempat ratusan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-052"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Angka yang menempati tempat ribuan pada 5.327 adalah …",
+   "answer": "5",
+   "accept": [],
+   "explain": "5.327 = 5 ribuan, 3 ratusan, 2 puluhan, 7 satuan.",
+   "lembar": true,
+   "id": "k3-matematika-053"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Angka yang menempati tempat ratusan pada 5.327 adalah …",
+   "answer": "3",
+   "accept": [],
+   "explain": "5.327 = 5 ribuan, 3 ratusan, 2 puluhan, 7 satuan.",
+   "lembar": true,
+   "id": "k3-matematika-054"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Angka yang menempati tempat puluhan pada 5.327 adalah …",
+   "answer": "2",
+   "accept": [],
+   "explain": "5.327 = 5 ribuan, 3 ratusan, 2 puluhan, 7 satuan.",
+   "lembar": true,
+   "id": "k3-matematika-055"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Angka yang menempati tempat satuan pada 5.327 adalah …",
+   "answer": "7",
+   "accept": [],
+   "explain": "5.327 = 5 ribuan, 3 ratusan, 2 puluhan, 7 satuan.",
+   "lembar": true,
+   "id": "k3-matematika-056"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Pada bilangan 7.648, angka 6 menempati tempat … dan nilainya …",
+   "choices": [
+    "ratusan, nilainya 600",
+    "puluhan, nilainya 60",
+    "ribuan, nilainya 6.000",
+    "ratusan, nilainya 6"
+   ],
+   "answer": 0,
+   "explain": "7 ribuan, 6 ratusan → 600.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-057"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Uraian bilangan 3.725 berdasarkan nilai tempatnya adalah …",
+   "choices": [
+    "3.000 + 700 + 20 + 5",
+    "3.000 + 70 + 20 + 5",
+    "300 + 700 + 20 + 5",
+    "3 + 7 + 2 + 5"
+   ],
+   "answer": 0,
+   "explain": "3 ribuan, 7 ratusan, 2 puluhan, 5 satuan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-058"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Uraian bilangan 9.406 berdasarkan nilai tempatnya adalah …",
+   "choices": [
+    "9.000 + 400 + 6",
+    "9.000 + 40 + 6",
+    "900 + 400 + 6",
+    "9.000 + 400 + 60"
+   ],
+   "answer": 0,
+   "explain": "Puluhannya 0, jadi tidak ada puluhan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-059"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Bilangan yang terbentuk dari 6.000 + 800 + 30 + 4 adalah …",
+   "answer": "6.834",
+   "accept": [
+    "6834"
+   ],
+   "explain": "6.834.",
+   "lembar": true,
+   "id": "k3-matematika-060"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Bilangan yang terbentuk dari 4.000 + 500 + 7 adalah …",
+   "answer": "4.507",
+   "accept": [
+    "4507"
+   ],
+   "explain": "Tidak ada puluhan, jadi tulis 0: 4.507.",
+   "lembar": true,
+   "id": "k3-matematika-061"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bentuk penjumlahan nilai tempat dari 8.263 adalah …",
+   "choices": [
+    "8.000 + 200 + 60 + 3",
+    "8.000 + 200 + 6 + 3",
+    "800 + 200 + 60 + 3",
+    "8.000 + 2.000 + 60 + 3"
+   ],
+   "answer": 0,
+   "explain": "8 ribuan, 2 ratusan, 6 puluhan, 3 satuan.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-062"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Beni menulis 5.742 = 5.000 + 700 + 40 + 2. Apakah jawaban Beni benar?",
+   "choices": [
+    "Benar",
+    "Salah, seharusnya 5.000 + 700 + 4 + 2",
+    "Salah, seharusnya 500 + 700 + 40 + 2",
+    "Salah, seharusnya 5.000 + 70 + 40 + 2"
+   ],
+   "answer": 0,
+   "explain": "5 ribuan, 7 ratusan, 4 puluhan, 2 satuan — sudah benar.",
+   "choiceLang": "id",
+   "lembar": true,
+   "id": "k3-matematika-063"
   }
  ],
  "chGenerators": {
