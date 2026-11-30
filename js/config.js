@@ -28,7 +28,7 @@ window.KUIS_CONFIG = {
   // Daftar pelajaran per kelas → nama file di folder data/kelasN/
   // Kelas yang belum ada di sini tampil "segera" saat mendaftar.
   subjects: {
-    1: ["matematika", "bahasa_indonesia", "pancasila", "agama_hindu", "bahasa_bali", "bahasa_inggris", "pjok", "tik"],
+    1: ["matematika", "bahasa_indonesia", "pancasila", "agama_hindu", "bahasa_bali", "bahasa_inggris", "pjok", "tik", "seni_rupa"],
     3: ["matematika", "bersusun", "bahasa_indonesia", "ipas", "pancasila", "agama_hindu", "bahasa_bali", "bahasa_inggris", "pjok", "tik"]
   }
 };

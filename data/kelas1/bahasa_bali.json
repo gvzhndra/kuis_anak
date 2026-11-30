@@ -782,6 +782,106 @@
    "id": "k1-bahasa_bali-051"
   },
   {
+   "level": 2,
+   "ch": 3,
+   "q": "Paningalan (mata) gunanya untuk …",
+   "choices": [
+    "ngantenang / melihat 🏞️",
+    "ningehang / mendengar 📢",
+    "ngamah / makan 🍲",
+    "ngadut / mencium 👃"
+   ],
+   "answer": 0,
+   "explain": "Paningalan (mata) → ngantenang / melihat 🏞️.",
+   "img": "👁️",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-052"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kuping (telinga) gunanya untuk …",
+   "choices": [
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngamah / makan 🍲",
+    "ngaba / membawa 🧺"
+   ],
+   "answer": 0,
+   "explain": "Kuping (telinga) → ningehang / mendengar 📢.",
+   "img": "👂",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-053"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Layah (lidah) gunanya untuk …",
+   "choices": [
+    "ngrasayang / merasakan makanan 🍲",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngaba / membawa 🧺"
+   ],
+   "answer": 0,
+   "explain": "Layah (lidah) → ngrasayang / merasakan makanan 🍲.",
+   "img": "👅",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-054"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Lima (tangan) gunanya untuk …",
+   "choices": [
+    "ngaba / membawa 🧺",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngrasayang / merasakan 🍲"
+   ],
+   "answer": 0,
+   "explain": "Lima (tangan) → ngaba / membawa 🧺.",
+   "img": "🤲",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-055"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Cunguh (hidung) gunanya untuk …",
+   "choices": [
+    "ngadut / mencium bau 🍔",
+    "ngaba / membawa 🧺",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️"
+   ],
+   "answer": 0,
+   "explain": "Cunguh (hidung) → ngadut / mencium bau 🍔.",
+   "img": "👃",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
+   "fromSource": true,
+   "id": "k1-bahasa_bali-056"
+  },
+  {
    "level": 1,
    "ch": 1,
    "q": "\"Wastan tiang Komang\" artinya …",
@@ -796,7 +896,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-052"
+   "id": "k1-bahasa_bali-057"
   },
   {
    "level": 2,
@@ -812,7 +912,7 @@
    "explain": "Sira wastan ragane? = Siapa namamu?",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-053"
+   "id": "k1-bahasa_bali-058"
   },
   {
    "level": 2,
@@ -828,7 +928,7 @@
    "explain": "Jawab dengan: Wastan tiang …",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-054"
+   "id": "k1-bahasa_bali-059"
   },
   {
    "level": 3,
@@ -844,7 +944,7 @@
    "explain": "Mulai dengan salam Om Swastyastu, lalu sebut nama.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-055"
+   "id": "k1-bahasa_bali-060"
   },
   {
    "level": 3,
@@ -861,7 +961,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-056"
+   "id": "k1-bahasa_bali-061"
   },
   {
    "level": 2,
@@ -875,7 +975,7 @@
    "explain": "Wastan tiang Komang.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-057"
+   "id": "k1-bahasa_bali-062"
   },
   {
    "level": 3,
@@ -891,7 +991,7 @@
    ],
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-058"
+   "id": "k1-bahasa_bali-063"
   },
   {
    "level": 1,
@@ -908,7 +1008,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-059"
+   "id": "k1-bahasa_bali-064"
   },
   {
    "level": 2,
@@ -925,7 +1025,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-060"
+   "id": "k1-bahasa_bali-065"
   },
   {
    "level": 3,
@@ -942,7 +1042,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-061"
+   "id": "k1-bahasa_bali-066"
   },
   {
    "level": 2,
@@ -959,7 +1059,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-062"
+   "id": "k1-bahasa_bali-067"
   },
   {
    "level": 3,
@@ -976,7 +1076,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-063"
+   "id": "k1-bahasa_bali-068"
   },
   {
    "level": 2,
@@ -993,7 +1093,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-064"
+   "id": "k1-bahasa_bali-069"
   },
   {
    "level": 3,
@@ -1010,7 +1110,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-065"
+   "id": "k1-bahasa_bali-070"
   },
   {
    "level": 1,
@@ -1027,7 +1127,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-066"
+   "id": "k1-bahasa_bali-071"
   },
   {
    "level": 2,
@@ -1043,7 +1143,7 @@
    "explain": "Mémé → alusné biang.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-067"
+   "id": "k1-bahasa_bali-072"
   },
   {
    "level": 3,
@@ -1059,7 +1159,7 @@
    "explain": "Bapa → alusné aji.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-068"
+   "id": "k1-bahasa_bali-073"
   },
   {
    "level": 2,
@@ -1075,7 +1175,7 @@
    "explain": "Tiang → alusné titiang.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-069"
+   "id": "k1-bahasa_bali-074"
   },
   {
    "level": 3,
@@ -1091,7 +1191,7 @@
    "explain": "Beli → alusné raka.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-070"
+   "id": "k1-bahasa_bali-075"
   },
   {
    "level": 3,
@@ -1107,7 +1207,7 @@
    "explain": "Adi → alusné rai.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-071"
+   "id": "k1-bahasa_bali-076"
   },
   {
    "level": 2,
@@ -1123,7 +1223,7 @@
    "explain": "Pekak → alusné kakiang.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-072"
+   "id": "k1-bahasa_bali-077"
   },
   {
    "level": 3,
@@ -1139,7 +1239,7 @@
    "explain": "Dadong → alusné niang.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-073"
+   "id": "k1-bahasa_bali-078"
   },
   {
    "level": 2,
@@ -1155,7 +1255,7 @@
    "explain": "Nyama → alusné semeton.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-074"
+   "id": "k1-bahasa_bali-079"
   },
   {
    "level": 3,
@@ -1171,7 +1271,7 @@
    "explain": "Timpal → alusné sawitra.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-075"
+   "id": "k1-bahasa_bali-080"
   },
   {
    "level": 1,
@@ -1189,7 +1289,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-076"
+   "id": "k1-bahasa_bali-081"
   },
   {
    "level": 1,
@@ -1208,7 +1308,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-077"
+   "id": "k1-bahasa_bali-082"
   },
   {
    "level": 2,
@@ -1224,7 +1324,7 @@
    "explain": "Bapa (ayah) = orang tua laki-laki (muani).",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-078"
+   "id": "k1-bahasa_bali-083"
   },
   {
    "level": 2,
@@ -1240,7 +1340,7 @@
    "explain": "Mémé (ibu) = orang tua perempuan (luh).",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-079"
+   "id": "k1-bahasa_bali-084"
   },
   {
    "level": 2,
@@ -1257,7 +1357,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-080"
+   "id": "k1-bahasa_bali-085"
   },
   {
    "level": 2,
@@ -1274,7 +1374,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-081"
+   "id": "k1-bahasa_bali-086"
   },
   {
    "level": 2,
@@ -1292,7 +1392,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-082"
+   "id": "k1-bahasa_bali-087"
   },
   {
    "level": 2,
@@ -1310,7 +1410,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-083"
+   "id": "k1-bahasa_bali-088"
   },
   {
    "level": 2,
@@ -1328,7 +1428,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-084"
+   "id": "k1-bahasa_bali-089"
   },
   {
    "level": 3,
@@ -1345,7 +1445,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-085"
+   "id": "k1-bahasa_bali-090"
   },
   {
    "level": 3,
@@ -1362,7 +1462,7 @@
    "choiceLang": "id",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-086"
+   "id": "k1-bahasa_bali-091"
   },
   {
    "level": 3,
@@ -1380,7 +1480,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-087"
+   "id": "k1-bahasa_bali-092"
   },
   {
    "level": 3,
@@ -1398,7 +1498,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-088"
+   "id": "k1-bahasa_bali-093"
   },
   {
    "level": 3,
@@ -1416,7 +1516,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-089"
+   "id": "k1-bahasa_bali-094"
   },
   {
    "level": 3,
@@ -1434,7 +1534,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-090"
+   "id": "k1-bahasa_bali-095"
   },
   {
    "level": 3,
@@ -1452,7 +1552,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-091"
+   "id": "k1-bahasa_bali-096"
   },
   {
    "level": 3,
@@ -1470,7 +1570,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-092"
+   "id": "k1-bahasa_bali-097"
   },
   {
    "level": 2,
@@ -1484,7 +1584,7 @@
    "explain": "Kakak perempuan = embok.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-093"
+   "id": "k1-bahasa_bali-098"
   },
   {
    "level": 2,
@@ -1498,7 +1598,7 @@
    "explain": "Nyama → alusné semeton.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-094"
+   "id": "k1-bahasa_bali-099"
   },
   {
    "level": 3,
@@ -1510,7 +1610,7 @@
    "explain": "Adi = nyama ané cenikan.",
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-095"
+   "id": "k1-bahasa_bali-100"
   },
   {
    "level": 3,
@@ -1536,7 +1636,7 @@
    ],
    "bab": "Bab 1 Pangastungkara & Kulawarga",
    "fromSource": true,
-   "id": "k1-bahasa_bali-096"
+   "id": "k1-bahasa_bali-101"
   },
   {
    "level": 3,
@@ -1552,7 +1652,7 @@
    "explain": "5 = lima.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-097"
+   "id": "k1-bahasa_bali-102"
   },
   {
    "level": 2,
@@ -1568,7 +1668,7 @@
    "explain": "10 = dasa.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-098"
+   "id": "k1-bahasa_bali-103"
   },
   {
    "level": 2,
@@ -1585,7 +1685,7 @@
    "choiceLang": "id",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-099"
+   "id": "k1-bahasa_bali-104"
   },
   {
    "level": 2,
@@ -1602,7 +1702,7 @@
    "choiceLang": "id",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-100"
+   "id": "k1-bahasa_bali-105"
   },
   {
    "level": 2,
@@ -1618,7 +1718,7 @@
    "explain": "Niki lima. 9 alusné sanga.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-101"
+   "id": "k1-bahasa_bali-106"
   },
   {
    "level": 3,
@@ -1634,7 +1734,7 @@
    "explain": "Ené sia → alusné niki sanga.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-102"
+   "id": "k1-bahasa_bali-107"
   },
   {
    "level": 1,
@@ -1650,7 +1750,7 @@
    "explain": "Ada 8 wortel = kutus.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-103"
+   "id": "k1-bahasa_bali-108"
   },
   {
    "level": 1,
@@ -1666,7 +1766,7 @@
    "explain": "2 + 2 = 4 = papat.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-104"
+   "id": "k1-bahasa_bali-109"
   },
   {
    "level": 2,
@@ -1682,7 +1782,7 @@
    "explain": "8 − 1 = 7 = pitu.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-105"
+   "id": "k1-bahasa_bali-110"
   },
   {
    "level": 2,
@@ -1698,7 +1798,7 @@
    "explain": "7 − 2 = 5 = lima.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-106"
+   "id": "k1-bahasa_bali-111"
   },
   {
    "level": 3,
@@ -1714,7 +1814,7 @@
    "explain": "Yang hilang 3 (telu), 5 (lima), 7 (pitu).",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-107"
+   "id": "k1-bahasa_bali-112"
   },
   {
    "level": 3,
@@ -1731,7 +1831,7 @@
    "choiceLang": "id",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-108"
+   "id": "k1-bahasa_bali-113"
   },
   {
    "level": 1,
@@ -1745,7 +1845,7 @@
    "explain": "6 = nenem.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-109"
+   "id": "k1-bahasa_bali-114"
   },
   {
    "level": 2,
@@ -1757,7 +1857,7 @@
    "explain": "10 = dasa.",
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-110"
+   "id": "k1-bahasa_bali-115"
   },
   {
    "level": 3,
@@ -1779,7 +1879,7 @@
    ],
    "bab": "Bab 2 Wilangan (Angka)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-111"
+   "id": "k1-bahasa_bali-116"
   },
   {
    "level": 1,
@@ -1796,7 +1896,7 @@
    "body": "duur",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-112"
+   "id": "k1-bahasa_bali-117"
   },
   {
    "level": 2,
@@ -1813,7 +1913,7 @@
    "body": "bok",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-113"
+   "id": "k1-bahasa_bali-118"
   },
   {
    "level": 3,
@@ -1830,7 +1930,7 @@
    "body": "gidat",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-114"
+   "id": "k1-bahasa_bali-119"
   },
   {
    "level": 1,
@@ -1847,7 +1947,7 @@
    "body": "alis",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-115"
+   "id": "k1-bahasa_bali-120"
   },
   {
    "level": 2,
@@ -1864,7 +1964,7 @@
    "body": "paningalan",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-116"
+   "id": "k1-bahasa_bali-121"
   },
   {
    "level": 3,
@@ -1881,7 +1981,7 @@
    "body": "kuping",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-117"
+   "id": "k1-bahasa_bali-122"
   },
   {
    "level": 1,
@@ -1898,7 +1998,7 @@
    "body": "cunguh",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-118"
+   "id": "k1-bahasa_bali-123"
   },
   {
    "level": 2,
@@ -1915,7 +2015,7 @@
    "body": "pipi",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-119"
+   "id": "k1-bahasa_bali-124"
   },
   {
    "level": 3,
@@ -1932,7 +2032,7 @@
    "body": "bibih",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-120"
+   "id": "k1-bahasa_bali-125"
   },
   {
    "level": 1,
@@ -1949,7 +2049,7 @@
    "body": "jagut",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-121"
+   "id": "k1-bahasa_bali-126"
   },
   {
    "level": 2,
@@ -1966,7 +2066,7 @@
    "body": "baong",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-122"
+   "id": "k1-bahasa_bali-127"
   },
   {
    "level": 3,
@@ -1983,7 +2083,7 @@
    "body": "pala",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-123"
+   "id": "k1-bahasa_bali-128"
   },
   {
    "level": 1,
@@ -2000,7 +2100,7 @@
    "body": "tangkah",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-124"
+   "id": "k1-bahasa_bali-129"
   },
   {
    "level": 2,
@@ -2017,7 +2117,7 @@
    "body": "pungsed",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-125"
+   "id": "k1-bahasa_bali-130"
   },
   {
    "level": 3,
@@ -2034,7 +2134,7 @@
    "body": "siku",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-126"
+   "id": "k1-bahasa_bali-131"
   },
   {
    "level": 1,
@@ -2051,7 +2151,7 @@
    "body": "lima",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-127"
+   "id": "k1-bahasa_bali-132"
   },
   {
    "level": 2,
@@ -2068,7 +2168,7 @@
    "body": "jeriji lima",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-128"
+   "id": "k1-bahasa_bali-133"
   },
   {
    "level": 3,
@@ -2085,7 +2185,7 @@
    "body": "entud",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-129"
+   "id": "k1-bahasa_bali-134"
   },
   {
    "level": 1,
@@ -2102,7 +2202,7 @@
    "body": "batis",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-130"
+   "id": "k1-bahasa_bali-135"
   },
   {
    "level": 2,
@@ -2119,7 +2219,7 @@
    "body": "jeriji batis",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-131"
+   "id": "k1-bahasa_bali-136"
   },
   {
    "level": 2,
@@ -2137,7 +2237,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-132"
+   "id": "k1-bahasa_bali-137"
   },
   {
    "level": 2,
@@ -2155,7 +2255,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-133"
+   "id": "k1-bahasa_bali-138"
   },
   {
    "level": 2,
@@ -2173,7 +2273,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-134"
+   "id": "k1-bahasa_bali-139"
   },
   {
    "level": 2,
@@ -2191,7 +2291,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-135"
+   "id": "k1-bahasa_bali-140"
   },
   {
    "level": 2,
@@ -2209,7 +2309,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-136"
+   "id": "k1-bahasa_bali-141"
   },
   {
    "level": 2,
@@ -2227,7 +2327,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-137"
+   "id": "k1-bahasa_bali-142"
   },
   {
    "level": 2,
@@ -2245,7 +2345,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-138"
+   "id": "k1-bahasa_bali-143"
   },
   {
    "level": 2,
@@ -2263,7 +2363,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-139"
+   "id": "k1-bahasa_bali-144"
   },
   {
    "level": 2,
@@ -2281,7 +2381,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-140"
+   "id": "k1-bahasa_bali-145"
   },
   {
    "level": 1,
@@ -2299,7 +2399,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-141"
+   "id": "k1-bahasa_bali-146"
   },
   {
    "level": 1,
@@ -2317,7 +2417,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-142"
+   "id": "k1-bahasa_bali-147"
   },
   {
    "level": 1,
@@ -2335,7 +2435,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-143"
+   "id": "k1-bahasa_bali-148"
   },
   {
    "level": 1,
@@ -2353,7 +2453,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-144"
+   "id": "k1-bahasa_bali-149"
   },
   {
    "level": 1,
@@ -2371,7 +2471,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-145"
+   "id": "k1-bahasa_bali-150"
   },
   {
    "level": 2,
@@ -2389,7 +2489,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-146"
+   "id": "k1-bahasa_bali-151"
   },
   {
    "level": 2,
@@ -2407,7 +2507,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-147"
+   "id": "k1-bahasa_bali-152"
   },
   {
    "level": 2,
@@ -2425,7 +2525,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-148"
+   "id": "k1-bahasa_bali-153"
   },
   {
    "level": 2,
@@ -2441,7 +2541,7 @@
    "explain": "Di atas paningalan ada alis.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-149"
+   "id": "k1-bahasa_bali-154"
   },
   {
    "level": 2,
@@ -2458,7 +2558,7 @@
    "body": "duur",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-150"
+   "id": "k1-bahasa_bali-155"
   },
   {
    "level": 2,
@@ -2475,7 +2575,7 @@
    "body": "paningalan",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-151"
+   "id": "k1-bahasa_bali-156"
   },
   {
    "level": 3,
@@ -2493,7 +2593,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-152"
+   "id": "k1-bahasa_bali-157"
   },
   {
    "level": 3,
@@ -2511,7 +2611,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-153"
+   "id": "k1-bahasa_bali-158"
   },
   {
    "level": 3,
@@ -2529,7 +2629,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-154"
+   "id": "k1-bahasa_bali-159"
   },
   {
    "level": 3,
@@ -2547,7 +2647,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-155"
+   "id": "k1-bahasa_bali-160"
   },
   {
    "level": 3,
@@ -2563,7 +2663,7 @@
    "explain": "Duur → alusné prabu.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-156"
+   "id": "k1-bahasa_bali-161"
   },
   {
    "level": 3,
@@ -2579,7 +2679,7 @@
    "explain": "Batis → alusné cokor.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-157"
+   "id": "k1-bahasa_bali-162"
   },
   {
    "level": 3,
@@ -2595,7 +2695,7 @@
    "explain": "Kuping → alusné karna.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-158"
+   "id": "k1-bahasa_bali-163"
   },
   {
    "level": 1,
@@ -2607,7 +2707,7 @@
    "explain": "Kepala = duur.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-159"
+   "id": "k1-bahasa_bali-164"
   },
   {
    "level": 2,
@@ -2619,7 +2719,7 @@
    "explain": "Mata = paningalan.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-160"
+   "id": "k1-bahasa_bali-165"
   },
   {
    "level": 2,
@@ -2631,7 +2731,7 @@
    "explain": "Pusar = pungsed.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-161"
+   "id": "k1-bahasa_bali-166"
   },
   {
    "level": 3,
@@ -2643,7 +2743,7 @@
    "explain": "Lutut = entud.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-162"
+   "id": "k1-bahasa_bali-167"
   },
   {
    "level": 3,
@@ -2655,7 +2755,7 @@
    "explain": "Dagu = jagut.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-163"
+   "id": "k1-bahasa_bali-168"
   },
   {
    "level": 3,
@@ -2690,7 +2790,7 @@
    ],
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-164"
+   "id": "k1-bahasa_bali-169"
   },
   {
    "level": 2,
@@ -2709,7 +2809,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-165"
+   "id": "k1-bahasa_bali-170"
   },
   {
    "level": 3,
@@ -2728,7 +2828,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-166"
+   "id": "k1-bahasa_bali-171"
   },
   {
    "level": 1,
@@ -2747,7 +2847,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-167"
+   "id": "k1-bahasa_bali-172"
   },
   {
    "level": 2,
@@ -2766,7 +2866,7 @@
    "choiceLang": "id",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-168"
+   "id": "k1-bahasa_bali-173"
   },
   {
    "level": 1,
@@ -2784,7 +2884,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-169"
+   "id": "k1-bahasa_bali-174"
   },
   {
    "level": 1,
@@ -2802,7 +2902,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-170"
+   "id": "k1-bahasa_bali-175"
   },
   {
    "level": 2,
@@ -2820,7 +2920,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-171"
+   "id": "k1-bahasa_bali-176"
   },
   {
    "level": 2,
@@ -2838,7 +2938,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-172"
+   "id": "k1-bahasa_bali-177"
   },
   {
    "level": 2,
@@ -2856,7 +2956,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-173"
+   "id": "k1-bahasa_bali-178"
   },
   {
    "level": 2,
@@ -2874,7 +2974,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-174"
+   "id": "k1-bahasa_bali-179"
   },
   {
    "level": 2,
@@ -2892,7 +2992,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-175"
+   "id": "k1-bahasa_bali-180"
   },
   {
    "level": 2,
@@ -2910,7 +3010,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-176"
+   "id": "k1-bahasa_bali-181"
   },
   {
    "level": 3,
@@ -2928,7 +3028,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-177"
+   "id": "k1-bahasa_bali-182"
   },
   {
    "level": 3,
@@ -2946,7 +3046,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-178"
+   "id": "k1-bahasa_bali-183"
   },
   {
    "level": 3,
@@ -2964,7 +3064,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-179"
+   "id": "k1-bahasa_bali-184"
   },
   {
    "level": 1,
@@ -2976,7 +3076,7 @@
    "explain": "Biru = pelung.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-180"
+   "id": "k1-bahasa_bali-185"
   },
   {
    "level": 2,
@@ -2988,7 +3088,7 @@
    "explain": "Ungu = tangi.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-181"
+   "id": "k1-bahasa_bali-186"
   },
   {
    "level": 3,
@@ -3000,7 +3100,7 @@
    "explain": "Hitam = selem.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-182"
+   "id": "k1-bahasa_bali-187"
   },
   {
    "level": 3,
@@ -3020,7 +3120,7 @@
    ],
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-183"
+   "id": "k1-bahasa_bali-188"
   },
   {
    "level": 1,
@@ -3037,7 +3137,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-184"
+   "id": "k1-bahasa_bali-189"
   },
   {
    "level": 2,
@@ -3054,7 +3154,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-185"
+   "id": "k1-bahasa_bali-190"
   },
   {
    "level": 3,
@@ -3071,7 +3171,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-186"
+   "id": "k1-bahasa_bali-191"
   },
   {
    "level": 1,
@@ -3088,7 +3188,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-187"
+   "id": "k1-bahasa_bali-192"
   },
   {
    "level": 2,
@@ -3105,7 +3205,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-188"
+   "id": "k1-bahasa_bali-193"
   },
   {
    "level": 3,
@@ -3122,7 +3222,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-189"
+   "id": "k1-bahasa_bali-194"
   },
   {
    "level": 1,
@@ -3139,7 +3239,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-190"
+   "id": "k1-bahasa_bali-195"
   },
   {
    "level": 2,
@@ -3155,7 +3255,7 @@
    "explain": "Senin = Soma.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-191"
+   "id": "k1-bahasa_bali-196"
   },
   {
    "level": 2,
@@ -3171,7 +3271,7 @@
    "explain": "Minggu = Redité.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-192"
+   "id": "k1-bahasa_bali-197"
   },
   {
    "level": 2,
@@ -3187,7 +3287,7 @@
    "explain": "Rabu = Buda.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-193"
+   "id": "k1-bahasa_bali-198"
   },
   {
    "level": 2,
@@ -3205,7 +3305,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-194"
+   "id": "k1-bahasa_bali-199"
   },
   {
    "level": 2,
@@ -3221,7 +3321,7 @@
    "explain": "Wraspati (Kamis) memakai baju adat Bali.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-195"
+   "id": "k1-bahasa_bali-200"
   },
   {
    "level": 2,
@@ -3237,7 +3337,7 @@
    "explain": "Saniscara murid tidak masuk sekolah.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-196"
+   "id": "k1-bahasa_bali-201"
   },
   {
    "level": 3,
@@ -3253,7 +3353,7 @@
    "explain": "Redité → besok Soma.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-197"
+   "id": "k1-bahasa_bali-202"
   },
   {
    "level": 3,
@@ -3269,7 +3369,7 @@
    "explain": "Seminggu lagi harinya sama: Buda.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-198"
+   "id": "k1-bahasa_bali-203"
   },
   {
    "level": 3,
@@ -3285,7 +3385,7 @@
    "explain": "Sebelum Anggara adalah Soma.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-199"
+   "id": "k1-bahasa_bali-204"
   },
   {
    "level": 3,
@@ -3301,7 +3401,7 @@
    "explain": "Setelah Sukra adalah Saniscara.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-200"
+   "id": "k1-bahasa_bali-205"
   },
   {
    "level": 3,
@@ -3318,7 +3418,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-201"
+   "id": "k1-bahasa_bali-206"
   },
   {
    "level": 3,
@@ -3334,7 +3434,7 @@
    "explain": "Redité, Soma, Anggara, Buda, Wraspati, Sukra, Saniscara.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-202"
+   "id": "k1-bahasa_bali-207"
   },
   {
    "level": 3,
@@ -3350,7 +3450,7 @@
    "explain": "Saniscara (Sabtu) → Redité (Minggu).",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-203"
+   "id": "k1-bahasa_bali-208"
   },
   {
    "level": 3,
@@ -3367,7 +3467,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-204"
+   "id": "k1-bahasa_bali-209"
   },
   {
    "level": 1,
@@ -3379,7 +3479,7 @@
    "explain": "Rabu = Buda.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-205"
+   "id": "k1-bahasa_bali-210"
   },
   {
    "level": 2,
@@ -3391,7 +3491,7 @@
    "explain": "Jumat = Sukra.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-206"
+   "id": "k1-bahasa_bali-211"
   },
   {
    "level": 3,
@@ -3405,7 +3505,7 @@
    "explain": "Kamis = Wraspati.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-207"
+   "id": "k1-bahasa_bali-212"
   },
   {
    "level": 3,
@@ -3417,7 +3517,7 @@
    "explain": "Setelah Redité adalah Soma.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-208"
+   "id": "k1-bahasa_bali-213"
   },
   {
    "level": 3,
@@ -3437,7 +3537,7 @@
    ],
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-209"
+   "id": "k1-bahasa_bali-214"
   },
   {
    "level": 1,
@@ -3455,7 +3555,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-210"
+   "id": "k1-bahasa_bali-215"
   },
   {
    "level": 2,
@@ -3473,7 +3573,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-211"
+   "id": "k1-bahasa_bali-216"
   },
   {
    "level": 3,
@@ -3491,7 +3591,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-212"
+   "id": "k1-bahasa_bali-217"
   },
   {
    "level": 1,
@@ -3509,7 +3609,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-213"
+   "id": "k1-bahasa_bali-218"
   },
   {
    "level": 2,
@@ -3527,7 +3627,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-214"
+   "id": "k1-bahasa_bali-219"
   },
   {
    "level": 3,
@@ -3545,7 +3645,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-215"
+   "id": "k1-bahasa_bali-220"
   },
   {
    "level": 1,
@@ -3563,7 +3663,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-216"
+   "id": "k1-bahasa_bali-221"
   },
   {
    "level": 2,
@@ -3581,7 +3681,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-217"
+   "id": "k1-bahasa_bali-222"
   },
   {
    "level": 3,
@@ -3599,7 +3699,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-218"
+   "id": "k1-bahasa_bali-223"
   },
   {
    "level": 1,
@@ -3617,7 +3717,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-219"
+   "id": "k1-bahasa_bali-224"
   },
   {
    "level": 1,
@@ -3633,7 +3733,7 @@
    "explain": "Yang kita sukai = dedemenan (kegemaran).",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-220"
+   "id": "k1-bahasa_bali-225"
   },
   {
    "level": 2,
@@ -3650,7 +3750,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-221"
+   "id": "k1-bahasa_bali-226"
   },
   {
    "level": 2,
@@ -3668,7 +3768,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-222"
+   "id": "k1-bahasa_bali-227"
   },
   {
    "level": 2,
@@ -3686,7 +3786,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-223"
+   "id": "k1-bahasa_bali-228"
   },
   {
    "level": 3,
@@ -3704,7 +3804,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-224"
+   "id": "k1-bahasa_bali-229"
   },
   {
    "level": 3,
@@ -3722,7 +3822,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-225"
+   "id": "k1-bahasa_bali-230"
   },
   {
    "level": 1,
@@ -3739,7 +3839,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-226"
+   "id": "k1-bahasa_bali-231"
   },
   {
    "level": 1,
@@ -3755,7 +3855,7 @@
    "explain": "Selamat pagi = Rahajeng semeng.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-227"
+   "id": "k1-bahasa_bali-232"
   },
   {
    "level": 2,
@@ -3772,7 +3872,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-228"
+   "id": "k1-bahasa_bali-233"
   },
   {
    "level": 2,
@@ -3788,7 +3888,7 @@
    "explain": "Selamat siang = Rahajeng tengai.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-229"
+   "id": "k1-bahasa_bali-234"
   },
   {
    "level": 1,
@@ -3805,7 +3905,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-230"
+   "id": "k1-bahasa_bali-235"
   },
   {
    "level": 3,
@@ -3821,7 +3921,7 @@
    "explain": "Selamat sore = Rahajeng sanja.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-231"
+   "id": "k1-bahasa_bali-236"
   },
   {
    "level": 2,
@@ -3838,7 +3938,7 @@
    "choiceLang": "id",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-232"
+   "id": "k1-bahasa_bali-237"
   },
   {
    "level": 1,
@@ -3854,7 +3954,7 @@
    "explain": "Selamat malam = Rahajeng wengi.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-233"
+   "id": "k1-bahasa_bali-238"
   },
   {
    "level": 2,
@@ -3872,7 +3972,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-234"
+   "id": "k1-bahasa_bali-239"
   },
   {
    "level": 2,
@@ -3890,7 +3990,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-235"
+   "id": "k1-bahasa_bali-240"
   },
   {
    "level": 3,
@@ -3908,7 +4008,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-236"
+   "id": "k1-bahasa_bali-241"
   },
   {
    "level": 3,
@@ -3926,7 +4026,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-237"
+   "id": "k1-bahasa_bali-242"
   },
   {
    "level": 1,
@@ -3938,7 +4038,7 @@
    "explain": "Selamat pagi = Rahajeng semeng.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-238"
+   "id": "k1-bahasa_bali-243"
   },
   {
    "level": 2,
@@ -3950,7 +4050,7 @@
    "explain": "Selamat malam = Rahajeng wengi.",
    "bab": "Bab 4 Adan-adan Dina (Nama Hari)",
    "fromSource": true,
-   "id": "k1-bahasa_bali-239"
+   "id": "k1-bahasa_bali-244"
   },
   {
    "level": 1,
@@ -3968,7 +4068,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-240"
+   "id": "k1-bahasa_bali-245"
   },
   {
    "level": 1,
@@ -3984,7 +4084,7 @@
    "explain": "Pengapus = penghapus.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-241"
+   "id": "k1-bahasa_bali-246"
   },
   {
    "level": 1,
@@ -4002,7 +4102,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-242"
+   "id": "k1-bahasa_bali-247"
   },
   {
    "level": 1,
@@ -4020,7 +4120,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-243"
+   "id": "k1-bahasa_bali-248"
   },
   {
    "level": 1,
@@ -4038,7 +4138,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-244"
+   "id": "k1-bahasa_bali-249"
   },
   {
    "level": 2,
@@ -4054,7 +4154,7 @@
    "explain": "Pengerot = rautan pensil.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-245"
+   "id": "k1-bahasa_bali-250"
   },
   {
    "level": 2,
@@ -4072,7 +4172,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-246"
+   "id": "k1-bahasa_bali-251"
   },
   {
    "level": 2,
@@ -4088,7 +4188,7 @@
    "explain": "Buku untuk menulis halus = buku garis telu.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-247"
+   "id": "k1-bahasa_bali-252"
   },
   {
    "level": 2,
@@ -4106,7 +4206,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-248"
+   "id": "k1-bahasa_bali-253"
   },
   {
    "level": 2,
@@ -4122,7 +4222,7 @@
    "explain": "Stapler untuk ngacip (menjepret) kertas.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-249"
+   "id": "k1-bahasa_bali-254"
   },
   {
    "level": 2,
@@ -4140,7 +4240,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-250"
+   "id": "k1-bahasa_bali-255"
   },
   {
    "level": 3,
@@ -4158,7 +4258,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-251"
+   "id": "k1-bahasa_bali-256"
   },
   {
    "level": 3,
@@ -4176,7 +4276,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-252"
+   "id": "k1-bahasa_bali-257"
   },
   {
    "level": 3,
@@ -4194,7 +4294,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-253"
+   "id": "k1-bahasa_bali-258"
   },
   {
    "level": 3,
@@ -4212,7 +4312,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-254"
+   "id": "k1-bahasa_bali-259"
   },
   {
    "level": 1,
@@ -4226,7 +4326,7 @@
    "explain": "Pensil = potlot.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-255"
+   "id": "k1-bahasa_bali-260"
   },
   {
    "level": 2,
@@ -4240,7 +4340,7 @@
    "explain": "Penghapus = pengapus.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-256"
+   "id": "k1-bahasa_bali-261"
   },
   {
    "level": 3,
@@ -4262,7 +4362,7 @@
    ],
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-257"
+   "id": "k1-bahasa_bali-262"
   },
   {
    "level": 1,
@@ -4281,7 +4381,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-258"
+   "id": "k1-bahasa_bali-263"
   },
   {
    "level": 1,
@@ -4300,7 +4400,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-259"
+   "id": "k1-bahasa_bali-264"
   },
   {
    "level": 2,
@@ -4318,7 +4418,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-260"
+   "id": "k1-bahasa_bali-265"
   },
   {
    "level": 2,
@@ -4336,7 +4436,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-261"
+   "id": "k1-bahasa_bali-266"
   },
   {
    "level": 2,
@@ -4354,7 +4454,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-262"
+   "id": "k1-bahasa_bali-267"
   },
   {
    "level": 3,
@@ -4370,7 +4470,7 @@
    "explain": "Senang = liang.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-263"
+   "id": "k1-bahasa_bali-268"
   },
   {
    "level": 3,
@@ -4386,7 +4486,7 @@
    "explain": "Sedih = sebet.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-264"
+   "id": "k1-bahasa_bali-269"
   },
   {
    "level": 2,
@@ -4400,7 +4500,7 @@
    "explain": "Senang = liang.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-265"
+   "id": "k1-bahasa_bali-270"
   },
   {
    "level": 3,
@@ -4412,7 +4512,7 @@
    "explain": "Sedih = sebet.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-266"
+   "id": "k1-bahasa_bali-271"
   },
   {
    "level": 1,
@@ -4430,7 +4530,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-267"
+   "id": "k1-bahasa_bali-272"
   },
   {
    "level": 1,
@@ -4448,7 +4548,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-268"
+   "id": "k1-bahasa_bali-273"
   },
   {
    "level": 2,
@@ -4465,7 +4565,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-269"
+   "id": "k1-bahasa_bali-274"
   },
   {
    "level": 2,
@@ -4482,7 +4582,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-270"
+   "id": "k1-bahasa_bali-275"
   },
   {
    "level": 2,
@@ -4498,7 +4598,7 @@
    "explain": "Rautan pensil = pengerot.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-271"
+   "id": "k1-bahasa_bali-276"
   },
   {
    "level": 2,
@@ -4516,7 +4616,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-272"
+   "id": "k1-bahasa_bali-277"
   },
   {
    "level": 1,
@@ -4532,7 +4632,7 @@
    "explain": "Dapat hadiah → liang.",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-273"
+   "id": "k1-bahasa_bali-278"
   },
   {
    "level": 2,
@@ -4550,7 +4650,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-274"
+   "id": "k1-bahasa_bali-279"
   },
   {
    "level": 2,
@@ -4568,7 +4668,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-275"
+   "id": "k1-bahasa_bali-280"
   },
   {
    "level": 2,
@@ -4586,7 +4686,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-276"
+   "id": "k1-bahasa_bali-281"
   },
   {
    "level": 3,
@@ -4604,7 +4704,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-277"
+   "id": "k1-bahasa_bali-282"
   },
   {
    "level": 3,
@@ -4623,7 +4723,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-278"
+   "id": "k1-bahasa_bali-283"
   },
   {
    "level": 3,
@@ -4642,7 +4742,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-279"
+   "id": "k1-bahasa_bali-284"
   },
   {
    "level": 3,
@@ -4661,7 +4761,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-280"
+   "id": "k1-bahasa_bali-285"
   },
   {
    "level": 2,
@@ -4677,7 +4777,7 @@
    "explain": "Paha = pupu.",
    "bab": "Bab 3 Anggan Awak, Warna & Wewalungan",
    "fromSource": true,
-   "id": "k1-bahasa_bali-281"
+   "id": "k1-bahasa_bali-286"
   },
   {
    "level": 2,
@@ -4696,7 +4796,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-282"
+   "id": "k1-bahasa_bali-287"
   },
   {
    "level": 2,
@@ -4715,7 +4815,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-283"
+   "id": "k1-bahasa_bali-288"
   },
   {
    "level": 2,
@@ -4734,7 +4834,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-284"
+   "id": "k1-bahasa_bali-289"
   },
   {
    "level": 3,
@@ -4753,7 +4853,7 @@
    "imgType": "passage",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-285"
+   "id": "k1-bahasa_bali-290"
   },
   {
    "level": 3,
@@ -4771,7 +4871,7 @@
    "imgSpeak": "",
    "bab": "Bab 5 Piranti Sekolah & Liang lan Sebet",
    "fromSource": true,
-   "id": "k1-bahasa_bali-286"
+   "id": "k1-bahasa_bali-291"
   }
  ],
  "semesters": {

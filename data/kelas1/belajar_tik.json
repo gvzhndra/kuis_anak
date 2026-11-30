@@ -1,7 +1,7 @@
 {
  "title": "Belajar Dulu",
  "lang": "id",
- "note": "Materi singkat Informatika: pola, algoritma, dan data. Ketuk kartu untuk mendengar penjelasannya.",
+ "note": "Materi singkat Informatika: TIK, bagian komputer, data, pola, algoritma. Ketuk kartu untuk mendengar penjelasannya.",
  "topics": [
   {
    "id": "pola",
@@ -627,6 +627,593 @@
      ],
      "answer": 0,
      "explain": "Data = keterangan yang dikumpulkan."
+    }
+   ]
+  },
+  {
+   "id": "tikdulu",
+   "icon": "📡",
+   "color": "var(--c5)",
+   "title": "TIK Dulu & Sekarang",
+   "sub": "alat komunikasi tradisional & modern",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "TIK = Teknologi Informasi dan Komunikasi",
+     "rows": [
+      {
+       "pic": "🗣️",
+       "a": "Komunikasi",
+       "b": "berbicara, bertegur sapa, berkirim kabar"
+      },
+      {
+       "pic": "🪘",
+       "a": "Tradisional",
+       "b": "cara lama, tanpa listrik"
+      },
+      {
+       "pic": "📱",
+       "a": "Modern",
+       "b": "memakai listrik atau baterai"
+      }
+     ],
+     "say": [
+      {
+       "text": "TIK = Teknologi Informasi dan Komunikasi. Komunikasi, berbicara, bertegur sapa, berkirim kabar. Tradisional, cara lama, tanpa listrik. Modern, memakai listrik atau baterai",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "kentongan / kulkul",
+     "id": "tradisional — dipukul untuk memberi tanda",
+     "pic": "🪘"
+    },
+    {
+     "en": "asap api",
+     "id": "tradisional — tanda dari jauh",
+     "pic": "🔥💨"
+    },
+    {
+     "en": "surat",
+     "id": "tradisional — diantar pak pos",
+     "pic": "✉️"
+    },
+    {
+     "en": "terompet",
+     "id": "tradisional — ditiup",
+     "pic": "📯"
+    },
+    {
+     "en": "telepon",
+     "id": "modern — bicara jarak jauh",
+     "pic": "☎️"
+    },
+    {
+     "en": "HP",
+     "id": "modern — telepon dan kirim pesan",
+     "pic": "📱"
+    },
+    {
+     "en": "komputer & laptop",
+     "id": "modern",
+     "pic": "💻"
+    },
+    {
+     "en": "radio & kamera",
+     "id": "modern",
+     "pic": "📻📷"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "TIK adalah singkatan dari …",
+     "choices": [
+      "Teknologi Informasi dan Komunikasi",
+      "Tetikus Komputer",
+      "Tombol Internet Komputer"
+     ],
+     "answer": 0,
+     "explain": "TIK = Teknologi Informasi dan Komunikasi."
+    },
+    {
+     "q": "Asap api dan daun lontar adalah alat komunikasi …",
+     "choices": [
+      "tradisional",
+      "modern",
+      "listrik"
+     ],
+     "answer": 0,
+     "explain": "Cara lama = tradisional.",
+     "img": "🔥💨"
+    },
+    {
+     "q": "Alat komunikasi modern butuh … supaya menyala.",
+     "choices": [
+      "listrik",
+      "api",
+      "air"
+     ],
+     "answer": 0,
+     "explain": "Listrik atau baterai.",
+     "img": "🔌"
+    },
+    {
+     "q": "Yang termasuk alat komunikasi modern adalah …",
+     "choices": [
+      "HP",
+      "kentongan",
+      "surat"
+     ],
+     "answer": 0,
+     "explain": "HP = modern.",
+     "img": "📱"
+    },
+    {
+     "q": "Mengirim pesan tertulis ke nenek yang jauh paling cepat memakai …",
+     "choices": [
+      "telepon genggam",
+      "kentongan",
+      "terompet"
+     ],
+     "answer": 0,
+     "explain": "Pesan HP sampai dalam hitungan detik."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "komputer",
+   "icon": "🖥️",
+   "color": "var(--c1)",
+   "title": "Bagian Komputer",
+   "sub": "monitor, CPU, keyboard, mouse",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "monitor",
+     "id": "layar, menampilkan gambar dan tulisan",
+     "pic": "🖥️"
+    },
+    {
+     "en": "CPU",
+     "id": "kotak 'otak' komputer, ada tombol power",
+     "svg": "cpu"
+    },
+    {
+     "en": "keyboard",
+     "id": "papan ketik untuk mengetik",
+     "pic": "⌨️"
+    },
+    {
+     "en": "mouse",
+     "id": "tetikus, menggerakkan kursor berbentuk panah",
+     "pic": "🖱️"
+    },
+    {
+     "type": "rule",
+     "title": "Hardware, software, brainware",
+     "rows": [
+      {
+       "pic": "🖥️",
+       "a": "Hardware",
+       "b": "perangkat yang bisa dipegang"
+      },
+      {
+       "pic": "💿",
+       "a": "Software",
+       "b": "program / aplikasi"
+      },
+      {
+       "pic": "🧑‍💻",
+       "a": "Brainware",
+       "b": "orang yang memakai komputer"
+      }
+     ],
+     "say": [
+      {
+       "text": "Hardware, software, brainware. Hardware, perangkat yang bisa dipegang. Software, program / aplikasi. Brainware, orang yang memakai komputer",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Jaga komputer",
+     "rows": [
+      {
+       "pic": "🔌",
+       "a": "Jangan cabut kabel",
+       "b": "saat komputer menyala, bisa rusak"
+      },
+      {
+       "pic": "🍫",
+       "a": "Jangan makan-minum",
+       "b": "di dekat komputer"
+      }
+     ],
+     "say": [
+      {
+       "text": "Jaga komputer. Jangan cabut kabel, saat komputer menyala, bisa rusak. Jangan makan-minum, di dekat komputer",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bagian komputer yang menampilkan gambar adalah …",
+     "choices": [
+      "monitor",
+      "mouse",
+      "keyboard"
+     ],
+     "answer": 0,
+     "explain": "Monitor = layar.",
+     "img": "🖥️"
+    },
+    {
+     "q": "Benda ini disebut …",
+     "choices": [
+      "keyboard",
+      "monitor",
+      "mouse"
+     ],
+     "answer": 0,
+     "explain": "Papan ketik.",
+     "img": "⌨️"
+    },
+    {
+     "q": "Orang yang memakai komputer disebut …",
+     "choices": [
+      "brainware",
+      "hardware",
+      "software"
+     ],
+     "answer": 0,
+     "explain": "Brainware = pengguna."
+    },
+    {
+     "q": "Kursor mouse berbentuk gambar …",
+     "choices": [
+      "panah",
+      "bintang",
+      "bulan"
+     ],
+     "answer": 0,
+     "explain": "Panah.",
+     "img": "🖱️"
+    },
+    {
+     "q": "Langkah PERTAMA menyalakan komputer adalah …",
+     "choices": [
+      "colokkan kabel ke listrik",
+      "tekan power monitor",
+      "tunggu menyala"
+     ],
+     "answer": 0,
+     "explain": "Kabel dulu, baru tombol power.",
+     "img": "🔌"
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true,
+   "orders": [
+    {
+     "title": "Menyalakan komputer",
+     "icon": "🖥️",
+     "steps": [
+      {
+       "pic": "🔌",
+       "t": "colokkan kabel ke listrik"
+      },
+      {
+       "pic": "🔘",
+       "t": "tekan tombol power CPU"
+      },
+      {
+       "pic": "🖥️",
+       "t": "tekan tombol power monitor"
+      },
+      {
+       "pic": "⏳",
+       "t": "tunggu sampai menyala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bandingkan",
+   "icon": "⚖️",
+   "color": "var(--c3)",
+   "title": "Membandingkan, Mengelompokkan, Mengurutkan",
+   "sub": "cara mengolah data",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Tiga cara mengolah data",
+     "rows": [
+      {
+       "pic": "⚖️",
+       "a": "Membandingkan",
+       "b": "mencari perbedaan: lebih besar, lebih kecil, lebih banyak, sama"
+      },
+      {
+       "pic": "🧺",
+       "a": "Mengelompokkan",
+       "b": "memisahkan yang sama: warna, bentuk, jenis"
+      },
+      {
+       "pic": "🔢",
+       "a": "Mengurutkan",
+       "b": "menyusun rapi: 1-2-3, A-B-C, kecil ke besar"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tiga cara mengolah data. Membandingkan, mencari perbedaan: lebih besar, lebih kecil, lebih banyak, sama. Mengelompokkan, memisahkan yang sama: warna, bentuk, jenis. Mengurutkan, menyusun rapi: 1-2-3, A-B-C, kecil ke besar",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "lebih besar",
+     "id": "🏀 lebih besar daripada ⚽",
+     "pic": "🏀⚽"
+    },
+    {
+     "en": "lebih banyak",
+     "id": "5 es krim lebih banyak dari 3",
+     "pic": "🍦🍦🍦🍦🍦"
+    },
+    {
+     "en": "sama banyak",
+     "id": "6 ikan dan 6 ikan",
+     "pic": "🐟🐟🐟"
+    },
+    {
+     "en": "kelompok buah",
+     "id": "pepaya, pisang — wortel itu sayur",
+     "pic": "🍌🥭"
+    },
+    {
+     "en": "urut angka",
+     "id": "1, 2, 3, 6 (kecil ke besar)",
+     "pic": "1️⃣2️⃣3️⃣"
+    },
+    {
+     "en": "urut huruf",
+     "id": "a, b, c, d, e",
+     "pic": "🔤"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Menemukan perbedaan beberapa data disebut …",
+     "choices": [
+      "membandingkan data",
+      "mengelompokkan data",
+      "mengurutkan data"
+     ],
+     "answer": 0,
+     "explain": "Mencari beda."
+    },
+    {
+     "q": "Krayon ungu di kotak A, krayon biru di kotak B. Itu …",
+     "choices": [
+      "mengelompokkan",
+      "mengurutkan",
+      "mengacak"
+     ],
+     "answer": 0,
+     "explain": "Dipisah menurut warna.",
+     "img": "🖍️"
+    },
+    {
+     "q": "A – B – C – D – E adalah contoh …",
+     "choices": [
+      "mengurutkan data",
+      "mengacak data",
+      "membandingkan data"
+     ],
+     "answer": 0,
+     "explain": "Urut abjad."
+    },
+    {
+     "q": "1, 3, 2 diurutkan dari terkecil menjadi …",
+     "choices": [
+      "1, 2, 3",
+      "3, 2, 1",
+      "2, 1, 3"
+     ],
+     "answer": 0,
+     "explain": "Kecil ke besar."
+    },
+    {
+     "q": "Pepaya, pisang, wortel. Yang bukan buah adalah …",
+     "choices": [
+      "wortel",
+      "pepaya",
+      "pisang"
+     ],
+     "answer": 0,
+     "explain": "Wortel sayur.",
+     "img": "🥕"
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "komputasional",
+   "icon": "🧠",
+   "color": "var(--c2)",
+   "title": "Berpikir Komputasional",
+   "sub": "mengurai tugas besar jadi tugas kecil",
+   "steps": [
+    "cards",
+    "order",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Berpikir komputasional",
+     "rows": [
+      {
+       "pic": "🧠",
+       "a": "Artinya",
+       "b": "berpikir runtut dan logis"
+      },
+      {
+       "pic": "🧩",
+       "a": "Mengurai",
+       "b": "tugas besar dipecah jadi tugas kecil"
+      },
+      {
+       "pic": "🔁",
+       "a": "Pola",
+       "b": "yang berulang teratur"
+      },
+      {
+       "pic": "📝",
+       "a": "Algoritma",
+       "b": "urutan langkah"
+      }
+     ],
+     "say": [
+      {
+       "text": "Berpikir komputasional. Artinya, berpikir runtut dan logis. Mengurai, tugas besar dipecah jadi tugas kecil. Pola, yang berulang teratur. Algoritma, urutan langkah",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "tugas besar: mandi pagi",
+     "id": "tugas kecil: menggosok gigi, memakai sabun",
+     "pic": "🛁"
+    },
+    {
+     "en": "tugas besar: merapikan kamar",
+     "id": "masukkan mainan ke kotak, menyapu, rapikan buku",
+     "pic": "🧸📦"
+    },
+    {
+     "en": "teh manis",
+     "id": "ambil gelas → masukkan gula → tuang air panas",
+     "pic": "🍵"
+    },
+    {
+     "en": "memakai sepatu",
+     "id": "kaus kaki → sepatu → ikat tali",
+     "pic": "👟"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Cara berpikir yang terstruktur dan logis disebut …",
+     "choices": [
+      "berpikir komputasional",
+      "pola",
+      "data"
+     ],
+     "answer": 0,
+     "explain": "Berpikir komputasional."
+    },
+    {
+     "q": "Salah satu tugas kecil dari mandi pagi adalah …",
+     "choices": [
+      "menggosok gigi",
+      "memakai sepatu",
+      "bermain bola"
+     ],
+     "answer": 0,
+     "explain": "Bagian dari mandi."
+    },
+    {
+     "q": "Agar tugas besar terasa ringan, kita …",
+     "choices": [
+      "mengurainya menjadi tugas kecil",
+      "menangis",
+      "membiarkannya"
+     ],
+     "answer": 0,
+     "explain": "Dipecah jadi kecil-kecil."
+    },
+    {
+     "q": "Membuat teh manis: langkah pertama …",
+     "choices": [
+      "ambil gelas",
+      "tuang air panas",
+      "minum teh"
+     ],
+     "answer": 0,
+     "explain": "Siapkan gelas dulu.",
+     "img": "🍵"
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true,
+   "orders": [
+    {
+     "title": "Merapikan kamar",
+     "icon": "🛏️",
+     "steps": [
+      {
+       "pic": "🧸",
+       "t": "masukkan mainan ke kotak"
+      },
+      {
+       "pic": "📚",
+       "t": "rapikan buku di rak"
+      },
+      {
+       "pic": "🧹",
+       "t": "sapu lantai"
+      },
+      {
+       "pic": "✨",
+       "t": "kamar bersih dan rapi"
+      }
+     ]
+    },
+    {
+     "title": "Mencuci tangan",
+     "icon": "🧼",
+     "steps": [
+      {
+       "pic": "🧼",
+       "t": "pakai sabun di telapak tangan"
+      },
+      {
+       "pic": "👐",
+       "t": "gosok tangan dan sela jari"
+      },
+      {
+       "pic": "🚿",
+       "t": "bilas dengan air bersih"
+      },
+      {
+       "pic": "🧻",
+       "t": "keringkan tangan"
+      }
+     ]
     }
    ]
   }

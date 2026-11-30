@@ -1,0 +1,521 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Seni Rupa kelas 1, diringkas dari penilaian sumatif sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "alat",
+   "icon": "✏️",
+   "color": "var(--c1)",
+   "title": "Alat Menggambar",
+   "sub": "pensil, penghapus, penggaris …",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "pensil grafit",
+     "id": "untuk membuat sketsa; isinya hitam, luarnya kayu",
+     "pic": "✏️"
+    },
+    {
+     "en": "penghapus",
+     "id": "menghapus garis yang salah",
+     "svg": "eraser"
+    },
+    {
+     "en": "penggaris",
+     "id": "membuat garis lurus",
+     "pic": "📏"
+    },
+    {
+     "en": "rautan",
+     "id": "meruncingkan pensil",
+     "svg": "sharpener"
+    },
+    {
+     "en": "spidol",
+     "id": "menebalkan gambar",
+     "pic": "🖊️"
+    },
+    {
+     "en": "lem",
+     "id": "merekatkan kertas",
+     "svg": "glue"
+    },
+    {
+     "en": "gunting",
+     "id": "memotong (bukan alat tulis)",
+     "pic": "✂️"
+    },
+    {
+     "type": "rule",
+     "title": "Cara menggambar yang benar",
+     "rows": [
+      {
+       "pic": "🪑",
+       "a": "Duduk tegak",
+       "b": "jangan bungkuk"
+      },
+      {
+       "pic": "✍️",
+       "a": "Pegang pensil",
+       "b": "dengan tiga jari"
+      },
+      {
+       "pic": "💡",
+       "a": "Tempat terang",
+       "b": "agar mata sehat"
+      }
+     ],
+     "say": [
+      {
+       "text": "Cara menggambar yang benar. Duduk tegak, jangan bungkuk. Pegang pensil, dengan tiga jari. Tempat terang, agar mata sehat",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Alat untuk membuat garis lurus adalah …",
+     "choices": [
+      "penggaris",
+      "penghapus",
+      "lem"
+     ],
+     "answer": 0,
+     "explain": "Penggaris.",
+     "img": "📏"
+    },
+    {
+     "q": "Pensil grafit berwarna …",
+     "choices": [
+      "hitam",
+      "putih",
+      "merah"
+     ],
+     "answer": 0,
+     "explain": "Grafit hitam."
+    },
+    {
+     "q": "Untuk menebalkan gambar kita pakai …",
+     "choices": [
+      "spidol",
+      "rautan",
+      "penghapus"
+     ],
+     "answer": 0,
+     "explain": "Spidol."
+    },
+    {
+     "q": "Posisi duduk saat menggambar sebaiknya …",
+     "choices": [
+      "tegak",
+      "bungkuk",
+      "jongkok"
+     ],
+     "answer": 0,
+     "explain": "Duduk tegak."
+    },
+    {
+     "q": "Benda untuk merekatkan kertas adalah …",
+     "choices": [
+      "lem",
+      "gunting",
+      "rautan"
+     ],
+     "answer": 0,
+     "explain": "Lem."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "pewarna",
+   "icon": "🖍️",
+   "color": "var(--c4)",
+   "title": "Pewarna Kering & Basah",
+   "sub": "krayon, pensil warna, cat air",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Dua jenis pewarna",
+     "rows": [
+      {
+       "pic": "🖍️",
+       "a": "Pewarna kering",
+       "b": "tidak memakai air: krayon, pensil warna, pastel"
+      },
+      {
+       "pic": "🎨",
+       "a": "Pewarna basah",
+       "b": "memakai air: cat air, cat akrilik, cat poster"
+      }
+     ],
+     "say": [
+      {
+       "text": "Dua jenis pewarna. Pewarna kering, tidak memakai air: krayon, pensil warna, pastel. Pewarna basah, memakai air: cat air, cat akrilik, cat poster",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "krayon",
+     "id": "pastel minyak dari lilin, warnanya sedikit berminyak",
+     "pic": "🖍️"
+    },
+    {
+     "en": "pensil warna",
+     "id": "pewarna kering",
+     "pic": "✏️🌈"
+    },
+    {
+     "en": "cat air",
+     "id": "pewarna basah, dipakai dengan kuas",
+     "pic": "🎨🖌️"
+    },
+    {
+     "type": "rule",
+     "title": "Teknik mewarnai",
+     "rows": [
+      {
+       "pic": "▦",
+       "a": "Arsir",
+       "b": "garis-garis berulang yang rapat"
+      },
+      {
+       "pic": "⬛",
+       "a": "Blok",
+       "b": "warna pekat dan penuh"
+      }
+     ],
+     "tip": "Pilih warna yang cocok: pisang 🍌 kuning, daun 🍃 hijau, langit biru.",
+     "say": [
+      {
+       "text": "Teknik mewarnai. Arsir, garis-garis berulang yang rapat. Blok, warna pekat dan penuh",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Krayon disebut juga …",
+     "choices": [
+      "pastel minyak",
+      "grafit",
+      "cat air"
+     ],
+     "answer": 0,
+     "explain": "Pastel minyak.",
+     "img": "🖍️"
+    },
+    {
+     "q": "Pewarna kering tidak memerlukan …",
+     "choices": [
+      "air",
+      "warna",
+      "kertas"
+     ],
+     "answer": 0,
+     "explain": "Tanpa air."
+    },
+    {
+     "q": "Yang termasuk pewarna basah adalah …",
+     "choices": [
+      "cat air",
+      "krayon",
+      "pensil warna"
+     ],
+     "answer": 0,
+     "explain": "Cat air pakai air.",
+     "img": "🎨"
+    },
+    {
+     "q": "Mewarnai secara pekat dan penuh disebut teknik …",
+     "choices": [
+      "blok",
+      "arsir",
+      "lipat"
+     ],
+     "answer": 0,
+     "explain": "Blok."
+    },
+    {
+     "q": "Pisang sebaiknya diwarnai …",
+     "choices": [
+      "kuning",
+      "biru",
+      "ungu"
+     ],
+     "answer": 0,
+     "explain": "Pisang matang kuning.",
+     "img": "🍌"
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "kolase",
+   "icon": "🍂",
+   "color": "var(--c3)",
+   "title": "Kolase Bahan Alam",
+   "sub": "menempel biji, daun, ranting",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Bahan alam",
+     "rows": [
+      {
+       "pic": "🌍",
+       "a": "Berasal dari alam",
+       "b": "ciptaan Tuhan, bukan buatan pabrik"
+      },
+      {
+       "pic": "🧩",
+       "a": "Kolase",
+       "b": "karya dengan cara menempelkan bahan"
+      },
+      {
+       "pic": "📌",
+       "a": "Alat menempel",
+       "b": "lem"
+      }
+     ],
+     "tip": "Plastisin BUKAN bahan alam (buatan pabrik). Tanah liat bahan alam yang lunak.",
+     "say": [
+      {
+       "text": "Bahan alam. Berasal dari alam, ciptaan Tuhan, bukan buatan pabrik. Kolase, karya dengan cara menempelkan bahan. Alat menempel, lem",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "biji-bijian",
+     "id": "kacang hijau, jagung, beras",
+     "pic": "🫘🌽"
+    },
+    {
+     "en": "daun kering",
+     "id": "warnanya cokelat",
+     "pic": "🍂"
+    },
+    {
+     "en": "ranting kering",
+     "id": "berasal dari tumbuhan",
+     "pic": "🌿"
+    },
+    {
+     "en": "tanah liat",
+     "id": "lunak, mudah dibentuk",
+     "pic": "🟤"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Karya seni dengan cara menempelkan bahan disebut …",
+     "choices": [
+      "kolase",
+      "lukisan",
+      "patung"
+     ],
+     "answer": 0,
+     "explain": "Kolase."
+    },
+    {
+     "q": "Yang merupakan bahan alam adalah …",
+     "choices": [
+      "daun kering",
+      "plastisin",
+      "kertas warna"
+     ],
+     "answer": 0,
+     "explain": "Daun dari tumbuhan.",
+     "img": "🍂"
+    },
+    {
+     "q": "Bahan alam yang lunak dan mudah dibentuk adalah …",
+     "choices": [
+      "tanah liat",
+      "batu bata",
+      "ranting"
+     ],
+     "answer": 0,
+     "explain": "Tanah liat."
+    },
+    {
+     "q": "Kacang hijau termasuk bahan alam jenis …",
+     "choices": [
+      "biji-bijian",
+      "daun",
+      "ranting"
+     ],
+     "answer": 0,
+     "explain": "Biji.",
+     "img": "🫘"
+    },
+    {
+     "q": "Bahan alam merupakan ciptaan …",
+     "choices": [
+      "Tuhan",
+      "pabrik",
+      "manusia"
+     ],
+     "answer": 0,
+     "explain": "Ciptaan Tuhan."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "lembaran",
+   "icon": "📄",
+   "color": "var(--c5)",
+   "title": "Bahan Lembaran",
+   "sub": "kertas, kain, plastik",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Bahan lembaran = bisa dipotong, dilipat, ditempel",
+     "rows": [
+      {
+       "pic": "📄",
+       "a": "Kertas",
+       "b": "dari serat kayu"
+      },
+      {
+       "pic": "🧵",
+       "a": "Kain",
+       "b": "dari kapas atau wol, misalnya flanel"
+      },
+      {
+       "pic": "🛍️",
+       "a": "Plastik",
+       "b": "sulit terurai, misalnya pipet"
+      }
+     ],
+     "say": [
+      {
+       "text": "Bahan lembaran = bisa dipotong, dilipat, ditempel. Kertas, dari serat kayu. Kain, dari kapas atau wol, misalnya flanel. Plastik, sulit terurai, misalnya pipet",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "origami",
+     "id": "seni melipat kertas",
+     "pic": "🦢"
+    },
+    {
+     "en": "batik tulis",
+     "id": "digambar di kain dengan canting dan lilin",
+     "pic": "🖌️🧵"
+    },
+    {
+     "en": "canting",
+     "id": "alat berisi lilin cair untuk membatik",
+     "svg": "canting"
+    },
+    {
+     "type": "rule",
+     "title": "Teknik rintang warna",
+     "rows": [
+      {
+       "pic": "🕯️",
+       "a": "Lilin",
+       "b": "menahan (merintangi) warna"
+      },
+      {
+       "pic": "👕",
+       "a": "Bisa di kain dan kertas",
+       "b": "tidak bisa di plastik"
+      }
+     ],
+     "say": [
+      {
+       "text": "Teknik rintang warna. Lilin, menahan (merintangi) warna. Bisa di kain dan kertas, tidak bisa di plastik",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Seni melipat kertas disebut …",
+     "choices": [
+      "origami",
+      "kolase",
+      "batik"
+     ],
+     "answer": 0,
+     "explain": "Origami.",
+     "img": "🦢"
+    },
+    {
+     "q": "Bahan lembaran ada … jenis.",
+     "choices": [
+      "tiga",
+      "dua",
+      "lima"
+     ],
+     "answer": 0,
+     "explain": "Kertas, kain, plastik."
+    },
+    {
+     "q": "Kertas berasal dari …",
+     "choices": [
+      "serat kayu",
+      "plastik",
+      "wol"
+     ],
+     "answer": 0,
+     "explain": "Serat kayu."
+    },
+    {
+     "q": "Batik tulis dibuat dengan …",
+     "choices": [
+      "canting dan lilin",
+      "gunting dan lem",
+      "krayon"
+     ],
+     "answer": 0,
+     "explain": "Canting + lilin."
+    },
+    {
+     "q": "Pipet berasal dari bahan lembaran …",
+     "choices": [
+      "plastik",
+      "kain",
+      "kertas"
+     ],
+     "answer": 0,
+     "explain": "Plastik.",
+     "img": "🥤"
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  }
+ ]
+}

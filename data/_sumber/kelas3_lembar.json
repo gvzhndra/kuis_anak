@@ -1,0 +1,1032 @@
+{
+ "bahasa_bali": [
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "sampi",
+    "kambing",
+    "celeng",
+    "jaran"
+   ],
+   "answer": 0,
+   "explain": "🐂 = sampi.",
+   "img": "🐂",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "kambing",
+    "sampi",
+    "cicing",
+    "meong"
+   ],
+   "answer": 0,
+   "explain": "🐐 = kambing.",
+   "img": "🐐",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "kedis",
+    "siap",
+    "bebek",
+    "bikul"
+   ],
+   "answer": 0,
+   "explain": "🐦 = kedis.",
+   "img": "🐦",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "cicing",
+    "meong",
+    "bikul",
+    "kambing"
+   ],
+   "answer": 0,
+   "explain": "🐕 = cicing.",
+   "img": "🐕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "meong",
+    "cicing",
+    "bikul",
+    "bojog"
+   ],
+   "answer": 0,
+   "explain": "🐈 = meong.",
+   "img": "🐈",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "siap",
+    "kedis",
+    "bebek",
+    "celeng"
+   ],
+   "answer": 0,
+   "explain": "🐓 = siap.",
+   "img": "🐓",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "bikul",
+    "meong",
+    "cicing",
+    "bojog"
+   ],
+   "answer": 0,
+   "explain": "🐀 = bikul.",
+   "img": "🐀",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "celeng",
+    "sampi",
+    "kambing",
+    "bikul"
+   ],
+   "answer": 0,
+   "explain": "🐖 = celeng.",
+   "img": "🐖",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "bojog",
+    "bikul",
+    "meong",
+    "cicing"
+   ],
+   "answer": 0,
+   "explain": "🐒 = bojog.",
+   "img": "🐒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Adan buron puniki (nama hewan ini) dalam bahasa Bali …",
+   "choices": [
+    "bebek",
+    "siap",
+    "kedis",
+    "celeng"
+   ],
+   "answer": 0,
+   "explain": "🦆 = bebek.",
+   "img": "🦆",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buron kambing tata cara endahne (cara berkembang biaknya) …",
+   "choices": [
+    "memanak (melahirkan)",
+    "mataluh (bertelur)",
+    "makeber (terbang)",
+    "ngamah (makan)"
+   ],
+   "answer": 0,
+   "explain": "Kambing memanak.",
+   "img": "🐐",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Kedis tata cara endahne …",
+   "choices": [
+    "mataluh (bertelur)",
+    "memanak (melahirkan)",
+    "nglangi (berenang)",
+    "malaib (berlari)"
+   ],
+   "answer": 0,
+   "explain": "Kedis mataluh.",
+   "img": "🐦",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Buron bojog amahane (makanannya) …",
+   "choices": [
+    "biu (pisang)",
+    "tulang",
+    "padang",
+    "be"
+   ],
+   "answer": 0,
+   "explain": "Bojog demen biu.",
+   "img": "🐒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Amah-amahan kambinge …",
+   "choices": [
+    "don-donan (daun-daunan)",
+    "be (ikan)",
+    "tulang",
+    "jagung"
+   ],
+   "answer": 0,
+   "explain": "Kambing ngamah don-donan.",
+   "img": "🐐",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Buron kambing tata cara endahne …",
+   "answer": "memanak",
+   "accept": [
+    "manak",
+    "melahirkan"
+   ],
+   "explain": "Kambing memanak.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Buron bojog amahane …",
+   "answer": "biu",
+   "accept": [
+    "pisang"
+   ],
+   "explain": "Biu.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "type": "input",
+   "q": "Akuda liune soroh entik-entikan (pala)?",
+   "answer": "4",
+   "accept": [
+    "papat",
+    "empat"
+   ],
+   "explain": "Pala bungkah, gantung, wija, rambat.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 27 dalam bahasa Bali adalah …",
+   "choices": [
+    "pitu likur",
+    "selikur",
+    "nem likur",
+    "telung dasa pitu"
+   ],
+   "answer": 0,
+   "explain": "27 = pitu likur.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 35 dalam bahasa Bali adalah …",
+   "choices": [
+    "telung dasa lima",
+    "selae",
+    "petang dasa lima",
+    "telung dasa"
+   ],
+   "answer": 0,
+   "explain": "35 = telung dasa lima.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Angka 45 dalam bahasa Bali adalah …",
+   "choices": [
+    "petang dasa lima",
+    "telung dasa lima",
+    "seket",
+    "petang dasa"
+   ],
+   "answer": 0,
+   "explain": "45 = petang dasa lima.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Selikur\" adalah angka …",
+   "choices": [
+    "21",
+    "20",
+    "25",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "selikur = 21.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Nem likur\" adalah angka …",
+   "choices": [
+    "26",
+    "16",
+    "36",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "nem likur = 26.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Telung dasa kutus\" adalah angka …",
+   "choices": [
+    "38",
+    "28",
+    "33",
+    "48"
+   ],
+   "answer": 0,
+   "explain": "telung dasa kutus = 38.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Petang dasa pat\" adalah angka …",
+   "choices": [
+    "44",
+    "40",
+    "34",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "petang dasa pat = 44.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Tulis adan angka 25 dalam bahasa Bali!",
+   "answer": "selae",
+   "accept": [],
+   "explain": "25 = selae.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Tulis adan angka 27 dalam bahasa Bali!",
+   "answer": "pitu likur",
+   "accept": [
+    "pitulikur"
+   ],
+   "explain": "27 = pitu likur.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Tulis adan angka 35 dalam bahasa Bali!",
+   "answer": "telung dasa lima",
+   "accept": [
+    "tigang dasa lima"
+   ],
+   "explain": "35 = telung dasa lima.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Tulis adan angka 40 dalam bahasa Bali!",
+   "answer": "petang dasa",
+   "accept": [
+    "petangdasa"
+   ],
+   "explain": "40 = petang dasa.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Tulis adan angka 45 dalam bahasa Bali!",
+   "answer": "petang dasa lima",
+   "accept": [],
+   "explain": "45 = petang dasa lima.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "\"Selikur\" angkanya …",
+   "answer": "21",
+   "accept": [],
+   "explain": "Selikur = 21.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "\"Nem likur\" angkanya …",
+   "answer": "26",
+   "accept": [],
+   "explain": "Nem likur = 26.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "\"Telung dasa kutus\" angkanya …",
+   "answer": "38",
+   "accept": [],
+   "explain": "Telung dasa kutus = 38.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "\"Petang dasa pat\" angkanya …",
+   "answer": "44",
+   "accept": [],
+   "explain": "Petang dasa pat = 44.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "\"Seket\" angkanya …",
+   "answer": "50",
+   "accept": [],
+   "explain": "Seket = 50.",
+   "lembar": true
+  }
+ ],
+ "bahasa_indonesia": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat yang memakai huruf kapital dengan tepat di awal kalimat adalah …",
+   "choices": [
+    "Anak-anak bermain di halaman sekolah.",
+    "Anak-Anak bermain di halaman sekolah.",
+    "Anak-anak Bermain di halaman sekolah.",
+    "anak-anak bermain di halaman sekolah."
+   ],
+   "answer": 0,
+   "explain": "Huruf kapital hanya di awal kalimat.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Penulisan nama orang yang benar adalah …",
+   "choices": [
+    "Eko Prasetyo",
+    "eko Prasetyo",
+    "eko prasetyo",
+    "Eko prasetyo"
+   ],
+   "answer": 0,
+   "explain": "Setiap kata nama orang diawali huruf kapital.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Penulisan nama hari yang benar di tengah kalimat adalah …",
+   "choices": [
+    "Kami libur pada hari Senin.",
+    "Kami libur pada Hari senin.",
+    "Kami libur pada hari senin.",
+    "Kami libur pada Hari Senin."
+   ],
+   "answer": 0,
+   "explain": "Nama hari (Senin) diawali kapital; kata \"hari\" tidak.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Penulisan nama bulan yang benar adalah …",
+   "choices": [
+    "Pamanku akan datang pada bulan Agustus.",
+    "pamanku akan datang pada Bulan Agustus.",
+    "Pamanku akan datang pada Bulan agustus.",
+    "Pamanku akan datang pada bulan agustus."
+   ],
+   "answer": 0,
+   "explain": "Nama bulan diawali kapital; kata \"bulan\" tidak.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Penulisan nama tempat (geografi) yang benar adalah …",
+   "choices": [
+    "Siti berlibur ke kota Bandung.",
+    "Siti berlibur ke Kota bandung.",
+    "Siti berlibur ke kota bandung.",
+    "siti berlibur ke kota Bandung."
+   ],
+   "answer": 0,
+   "explain": "Nama kota (Bandung) diawali kapital.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tanda titik (.) pada akhir kalimat digunakan untuk …",
+   "choices": [
+    "mengakhiri kalimat berita/pernyataan",
+    "menanyakan sesuatu",
+    "menunjukkan rasa kaget",
+    "memisahkan kata"
+   ],
+   "answer": 0,
+   "explain": "Titik untuk kalimat berita.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kalimat yang menggunakan tanda baca dengan benar adalah …",
+   "choices": [
+    "Wah, indah sekali pemandangan ini!",
+    "Siapa nama guru barumu.",
+    "Tolong ambilkan buku itu?",
+    "Di mana kamu tinggal!"
+   ],
+   "answer": 0,
+   "explain": "Kalimat seruan diakhiri tanda seru.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Tolong tutup pintu itu …\" Tanda baca yang tepat untuk kalimat perintah tersebut adalah …",
+   "choices": [
+    "tanda seru (!)",
+    "tanda titik dua (:)",
+    "tanda koma (,)",
+    "tanda tanya (?)"
+   ],
+   "answer": 0,
+   "explain": "Kalimat perintah diakhiri tanda seru.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kalimat yang membutuhkan tanda tanya (?) di akhir adalah …",
+   "choices": [
+    "Berapa harga buku tulis ini",
+    "Kakak sedang membaca buku di kamar",
+    "Jangan bermain di tepi jalan",
+    "Alangkah bersihnya kelas kita"
+   ],
+   "answer": 0,
+   "explain": "Ada kata tanya \"berapa\".",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Aduh … kakiku sakit sekali!\" Tanda seru pada kalimat itu mengungkapkan perasaan …",
+   "choices": [
+    "sedih dan kesakitan",
+    "gembira dan senang",
+    "bingung dan bertanya",
+    "biasa saja"
+   ],
+   "answer": 0,
+   "explain": "Kata \"aduh\" dan \"sakit\".",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Ciri kalimat fakta adalah …",
+   "choices": [
+    "benar-benar terjadi dan dapat dibuktikan",
+    "memakai kata-kata ajaib",
+    "berdasarkan imajinasi",
+    "menceritakan hal yang mustahil"
+   ],
+   "answer": 0,
+   "explain": "Fakta = kenyataan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat berikut yang termasuk fakta adalah …",
+   "choices": [
+    "Matahari terbit di sebelah timur.",
+    "Pohon kelapa itu berlari menyeberang jalan.",
+    "Kucing itu bisa berbicara bahasa manusia.",
+    "Awan di langit tersenyum kepada kita."
+   ],
+   "answer": 0,
+   "explain": "Itu kenyataan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Pengertian kalimat fiksi yang tepat adalah …",
+   "choices": [
+    "kalimat rekaan atau khayalan penulis",
+    "kalimat yang memuat data dan angka",
+    "kalimat berita di koran",
+    "kalimat berisi kenyataan hidup"
+   ],
+   "answer": 0,
+   "explain": "Fiksi = khayalan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Burung merpati mempunyai dua sayap untuk terbang.\" Kalimat tersebut termasuk kalimat …",
+   "choices": [
+    "fakta",
+    "fiksi",
+    "tanya",
+    "perintah"
+   ],
+   "answer": 0,
+   "explain": "Merpati memang bersayap dua.",
+   "img": "🕊️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Contoh kalimat fiksi adalah …",
+   "choices": [
+    "Naga hijau itu bernapas mengeluarkan api.",
+    "Air mengalir dari tempat tinggi ke rendah.",
+    "Ikan bernapas menggunakan insang.",
+    "Siswa kelas 3 belajar di kelas."
+   ],
+   "answer": 0,
+   "explain": "Naga hanya ada di khayalan.",
+   "img": "🐉",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Jenis teks yang biasanya berisi kalimat fakta adalah …",
+   "choices": [
+    "laporan hasil pengamatan",
+    "dongeng kancil dan buaya",
+    "kisah penyihir terbang",
+    "cerita fabel"
+   ],
+   "answer": 0,
+   "explain": "Laporan pengamatan berisi kenyataan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Ibu memasak nasi di dapur dengan penanak nasi listrik.\" Kalimat itu fakta karena …",
+   "choices": [
+    "kejadiannya biasa terjadi dalam kehidupan nyata",
+    "ceritanya di negeri awan",
+    "penanak nasinya bisa menari",
+    "tokohnya bisa menghilang"
+   ],
+   "answer": 0,
+   "explain": "Bisa terjadi sungguhan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat yang menceritakan hal fiksi adalah …",
+   "choices": [
+    "Putri duyung berenang bersama ikan paus di dasar laut.",
+    "Kelinci memiliki dua telinga yang panjang.",
+    "Ayah mengendarai sepeda motor ke kantor.",
+    "Buku tulis digunakan untuk mencatat."
+   ],
+   "answer": 0,
+   "explain": "Putri duyung tokoh khayalan.",
+   "img": "🧜",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Pohon pisang itu menangis saat buahnya dipetik.\" Kalimat ini fiksi karena …",
+   "choices": [
+    "tumbuhan tidak bisa menangis seperti manusia",
+    "pohon pisang memang bisa berbuah",
+    "buah pisang rasanya manis",
+    "pohon pisang tumbuh di kebun"
+   ],
+   "answer": 0,
+   "explain": "Menangis hanya ada dalam khayalan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat yang memuat fakta tentang hewan adalah …",
+   "choices": [
+    "Sapi adalah hewan pemakan tumbuhan.",
+    "Ayam memakai sepatu saat berjalan.",
+    "Kambing itu bernyanyi merdu di panggung.",
+    "Semut membangun istana dari emas."
+   ],
+   "answer": 0,
+   "explain": "Sapi memang herbivora.",
+   "img": "🐄",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Contoh kalimat tunggal adalah …",
+   "choices": [
+    "Siti menyiram bunga.",
+    "Siti menyiram bunga dan ibu menyapu.",
+    "Siti menyiram bunga ketika hujan turun.",
+    "Siti menyiram bunga sebab tanamannya layu."
+   ],
+   "answer": 0,
+   "explain": "Satu subjek, satu predikat.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Budi membaca buku cerita di perpustakaan.\" Kalimat ini kalimat tunggal karena …",
+   "choices": [
+    "memiliki satu gagasan atau peristiwa",
+    "mempunyai dua kegiatan",
+    "memiliki kata hubung",
+    "terdiri atas dua klausa"
+   ],
+   "answer": 0,
+   "explain": "Hanya satu peristiwa.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kalimat tunggal di bawah ini adalah …",
+   "choices": [
+    "Dini menggambar pemandangan.",
+    "Ayah membaca koran dan ibu memasak.",
+    "Kucing itu tidur dan berguling.",
+    "Edo tidak sekolah karena sakit."
+   ],
+   "answer": 0,
+   "explain": "Tanpa kata hubung.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "1. Reno bermain bola.  2. Reno bermain di lapangan.\nGabungan menjadi kalimat tunggal yang tepat adalah …",
+   "choices": [
+    "Reno bermain bola di lapangan.",
+    "Reno bermain bola lalu ke lapangan.",
+    "Reno bermain bola sebab di lapangan.",
+    "Reno bermain bola dan di lapangan."
+   ],
+   "answer": 0,
+   "explain": "Keterangan tempat digabung tanpa kata hubung.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Dona memetik bunga di kebun.\" Kata yang menempati subjek adalah …",
+   "choices": [
+    "Dona",
+    "memetik",
+    "bunga",
+    "di kebun"
+   ],
+   "answer": 0,
+   "explain": "Subjek = pelaku.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Kelinci adalah hewan yang sangat lincah. Hewan ini menggunakan keempat kakinya untuk melompat ke sana kemari. Kelinci juga suka memakan wortel segar.\"\nIde pokok paragraf tersebut adalah …",
+   "choices": [
+    "Kelinci adalah hewan yang lincah.",
+    "Kelinci suka makan wortel.",
+    "Kelinci menggunakan empat kaki.",
+    "Kelinci melompat ke sana kemari."
+   ],
+   "answer": 0,
+   "explain": "Ide pokok ada di kalimat pertama.",
+   "img": "🐇",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "\"Setiap hari Minggu, keluarga Rudi selalu kerja bakti membersihkan rumah. Ayah mengepel lantai, ibu menyapu halaman, dan rumah cepat selesai karena dikerjakan bersama.\"\nIde pokok terletak pada kalimat …",
+   "choices": [
+    "pertama",
+    "kedua",
+    "ketiga",
+    "terakhir"
+   ],
+   "answer": 0,
+   "explain": "Kalimat pertama berisi gagasan utama.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Hujan deras turun sejak sore hari. Air mulai menggenangi halaman rumah warga. Beberapa anak bermain air hujan dengan gembira.\"\nIde pokok teks tersebut adalah …",
+   "choices": [
+    "suasana saat turun hujan deras",
+    "anak-anak bermain air hujan",
+    "air menggenangi halaman",
+    "warga membersihkan halaman"
+   ],
+   "answer": 0,
+   "explain": "Semua kalimat menceritakan hujan deras.",
+   "img": "🌧️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Wortel adalah sayuran yang kaya akan vitamin A. Vitamin ini bermanfaat menjaga kesehatan mata. Oleh karena itu, kita dianjurkan rajin makan wortel.\"\nIde pokok paragraf tersebut adalah …",
+   "choices": [
+    "Wortel kaya akan vitamin A.",
+    "Vitamin A menyehatkan mata.",
+    "Kita dianjurkan makan wortel.",
+    "Manfaat sayuran bagi tubuh."
+   ],
+   "answer": 0,
+   "explain": "Kalimat utama di awal.",
+   "img": "🥕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Buah pisang sangat baik untuk kesehatan tubuh. Buah ini mengandung banyak vitamin dan mineral. Selain itu, pisang mudah dicerna.\"\nIde pokok paragraf tersebut adalah …",
+   "choices": [
+    "Buah pisang sangat baik untuk kesehatan tubuh.",
+    "Buah pisang mengandung banyak vitamin.",
+    "Pisang mudah dicerna.",
+    "Kandungan mineral pisang."
+   ],
+   "answer": 0,
+   "explain": "Kalimat pertama = ide pokok.",
+   "img": "🍌",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Huruf besar yang dipakai di awal kalimat, nama orang, hari, bulan, dan tempat disebut huruf …",
+   "answer": "kapital",
+   "accept": [],
+   "explain": "Huruf kapital.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Kata \"indonesia\" adalah nama negara, sehingga penulisan yang benar adalah …",
+   "answer": "Indonesia",
+   "accept": [],
+   "explain": "Nama negara diawali huruf kapital.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Kalimat perintah diakhiri dengan tanda …",
+   "answer": "seru",
+   "accept": [
+    "tanda seru",
+    "!",
+    "seru (!)"
+   ],
+   "explain": "Tanda seru (!).",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Bersifat khayalan dan tidak masuk akal di dunia nyata. Itu ciri kalimat …",
+   "answer": "fiksi",
+   "accept": [],
+   "explain": "Fiksi.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "\"Sekolahku terletak di Kabupaten Tabanan.\" Kalimat tersebut termasuk kalimat …",
+   "answer": "fakta",
+   "accept": [],
+   "explain": "Bisa dibuktikan = fakta.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "\"Wayan memasak sayur di dapur.\" Kata yang menempati predikat adalah …",
+   "answer": "memasak",
+   "accept": [],
+   "explain": "Predikat = kegiatan = memasak.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Ciri kalimat tunggal adalah memiliki satu kata …",
+   "answer": "kerja",
+   "accept": [
+    "predikat",
+    "kata kerja"
+   ],
+   "explain": "Satu predikat (kata kerja).",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Ide pokok disebut juga …",
+   "answer": "gagasan utama",
+   "accept": [
+    "gagasan pokok",
+    "ide utama",
+    "pikiran utama",
+    "gagasan"
+   ],
+   "explain": "Gagasan utama.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "type": "input",
+   "q": "Agar menemukan ide pokok, kita membaca teks dengan …",
+   "answer": "teliti",
+   "accept": [
+    "cermat",
+    "saksama",
+    "seksama"
+   ],
+   "explain": "Membaca dengan teliti.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "uraian",
+   "q": "Buatlah satu kalimat dengan menggunakan tanda baca koma!",
+   "answer": "Contoh: Ibu membeli apel, jeruk, dan pisang di pasar.",
+   "keywords": [
+    ","
+   ],
+   "lembar": true
+  }
+ ]
+}

@@ -26,6 +26,7 @@ CH1 = {
  "bahasa_inggris": ["Bab 1 Greetings & Names (Unit 1–3)", "Bab 2 Numbers & Things in the Classroom (Unit 4–5)", "Bab 3 Colors, Shapes & Sizes (Unit 6–7)",
                     "Bab 4 I Have… & At Cici's Farm (Unit 8–9)", "Bab 5 He/She & Aisyah's Family (Unit 10–11)", "Bab 6 Fruits: Have/Has & Like/Likes (Unit 12–13)"],
  "pjok": ["Bab 1 Serunya Gerak di Tempat", "Bab 2 Asyiknya Gerak Berpindah Tempat", "Bab 3 Bergerak Menggunakan Benda"],
+ "seni_rupa": ["Bab 1 Alat Menggambar", "Bab 2 Pewarna Kering & Basah", "Bab 3 Kolase Bahan Alam", "Bab 4 Bahan Lembaran"],
  "tik": ["Bab 1 Mengenal Komputer & Gawai", "Bab 2 Bagian-Bagian Komputer", "Bab 3 Mouse & Keyboard", "Bab 4 Aturan Memakai Komputer", "Bab 5 Data, Pola & Algoritma"],
 }
 TOPIC1 = {

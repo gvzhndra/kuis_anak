@@ -1,0 +1,796 @@
+{
+ "subject": "Seni Rupa",
+ "icon": "🎨",
+ "lessons": "belajar_seni_rupa",
+ "source": "Penilaian Sumatif Seni Rupa kelas 1 dari sekolah (4 lembar)",
+ "chapters": [
+  "Bab 1 Alat Menggambar",
+  "Bab 2 Pewarna Kering & Basah",
+  "Bab 3 Kolase Bahan Alam",
+  "Bab 4 Bahan Lembaran"
+ ],
+ "questions": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat yang biasa digunakan untuk membuat sketsa gambar adalah …",
+   "choices": [
+    "pensil grafit",
+    "sendok",
+    "gunting",
+    "lem"
+   ],
+   "answer": 0,
+   "explain": "Gambar dibuat dulu dengan pensil grafit.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-001"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Pensil grafit berwarna …",
+   "choices": [
+    "hitam",
+    "putih",
+    "warna-warni",
+    "merah"
+   ],
+   "answer": 0,
+   "explain": "Grafit menghasilkan warna hitam/abu-abu.",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-002"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian luar pensil grafit terbuat dari …",
+   "choices": [
+    "kayu",
+    "kertas",
+    "plastik",
+    "besi"
+   ],
+   "answer": 0,
+   "explain": "Pensil dibungkus kayu.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-003"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "(1) Pulpen  (2) Gunting  (3) Pensil\nBenda yang termasuk alat tulis terdapat pada nomor …",
+   "choices": [
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(2) dan (3)",
+    "hanya (2)"
+   ],
+   "answer": 0,
+   "explain": "Gunting alat potong, bukan alat tulis.",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-004"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat tulis yang digunakan untuk menebalkan gambar adalah …",
+   "choices": [
+    "spidol",
+    "rautan",
+    "penghapus",
+    "gunting"
+   ],
+   "answer": 0,
+   "explain": "Gambar ditebalkan dengan spidol.",
+   "img": "🖊️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-005"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Posisi duduk yang benar saat menggambar adalah …",
+   "choices": [
+    "tegak",
+    "bungkuk",
+    "jongkok",
+    "tiduran"
+   ],
+   "answer": 0,
+   "explain": "Duduk tegak agar punggung sehat.",
+   "img": "🪑",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-006"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat yang digunakan untuk membuat garis lurus adalah …",
+   "choices": [
+    "penggaris",
+    "rautan",
+    "penghapus",
+    "gunting"
+   ],
+   "answer": 0,
+   "explain": "Garis lurus → penggaris.",
+   "img": "📏",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-007"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Benda yang digunakan untuk merekatkan kertas adalah …",
+   "choices": [
+    "lem",
+    "gunting",
+    "rautan",
+    "penggaris"
+   ],
+   "answer": 0,
+   "explain": "Lem untuk merekatkan.",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-008"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Alat tajam untuk memotong kertas yang pisaunya bisa digeser keluar-masuk disebut …",
+   "choices": [
+    "cutter",
+    "penggaris",
+    "gunting",
+    "rautan"
+   ],
+   "answer": 0,
+   "explain": "Cutter (pisau lipat kertas). Hati-hati memakainya!",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-009"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bahan pembuat krayon adalah …",
+   "choices": [
+    "lilin",
+    "tepung",
+    "tanah liat",
+    "kayu"
+   ],
+   "answer": 0,
+   "explain": "Krayon dibuat dari lilin dan pewarna.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Alat Menggambar",
+   "fromSource": true,
+   "id": "k1-seni_rupa-010"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ada pewarna kering, ada juga pewarna …",
+   "choices": [
+    "basah",
+    "campuran",
+    "alami",
+    "panas"
+   ],
+   "answer": 0,
+   "explain": "Pewarna kering dan pewarna basah.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-011"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pewarna kering artinya pewarna yang tidak memerlukan …",
+   "choices": [
+    "air",
+    "waktu",
+    "warna",
+    "kertas"
+   ],
+   "answer": 0,
+   "explain": "Pewarna kering dipakai tanpa air.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-012"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Yang termasuk pewarna kering adalah …",
+   "choices": [
+    "pensil warna",
+    "cat akrilik",
+    "cat air",
+    "cat poster"
+   ],
+   "answer": 0,
+   "explain": "Pensil warna, krayon = pewarna kering.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-013"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Teknik arsir dilakukan dengan membuat …",
+   "choices": [
+    "garis-garis berulang",
+    "warna pekat penuh",
+    "satu titik besar",
+    "tempelan kertas"
+   ],
+   "answer": 0,
+   "explain": "Arsir = garis-garis rapat berulang.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-014"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Krayon disebut juga …",
+   "choices": [
+    "pastel minyak",
+    "grafit",
+    "spidol",
+    "cat air"
+   ],
+   "answer": 0,
+   "explain": "Krayon = pastel minyak.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-015"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Warna yang dihasilkan krayon …",
+   "choices": [
+    "sedikit berminyak",
+    "samar sekali",
+    "basah seperti air",
+    "tidak berwarna"
+   ],
+   "answer": 0,
+   "explain": "Krayon mengandung lilin/minyak.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-016"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Teknik mewarnai secara pekat dan penuh disebut teknik …",
+   "choices": [
+    "blok",
+    "arsir",
+    "menyilang",
+    "titik"
+   ],
+   "answer": 0,
+   "explain": "Blok = warna penuh dan pekat.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-017"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Agar terlihat indah, gambar sebaiknya diberi …",
+   "choices": [
+    "warna",
+    "uang",
+    "air",
+    "lem"
+   ],
+   "answer": 0,
+   "explain": "Gambar diwarnai agar indah.",
+   "img": "🎨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-018"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar adalah …",
+   "choices": [
+    "krayon",
+    "spidol",
+    "pensil warna",
+    "kuas"
+   ],
+   "answer": 0,
+   "explain": "Itu krayon.",
+   "img": "🖍️🖍️🖍️🖍️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-019"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gambar yang sebaiknya diberi warna kuning adalah …",
+   "choices": [
+    "🍌 pisang",
+    "🍓 stroberi",
+    "🍇 anggur",
+    "🥦 brokoli"
+   ],
+   "answer": 0,
+   "explain": "Pisang matang berwarna kuning.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-020"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam adalah bahan yang berasal dari …",
+   "choices": [
+    "alam",
+    "buatan manusia",
+    "pabrik",
+    "toko mainan"
+   ],
+   "answer": 0,
+   "explain": "Bahan alam dari alam sekitar.",
+   "img": "🍂",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-021"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam merupakan ciptaan …",
+   "choices": [
+    "Tuhan",
+    "manusia",
+    "pabrik",
+    "robot"
+   ],
+   "answer": 0,
+   "explain": "Diciptakan Tuhan.",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-022"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "(1) biji-bijian  (2) plastisin  (3) daun kering\nYang merupakan bahan alam adalah …",
+   "choices": [
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(2) dan (3)",
+    "hanya (2)"
+   ],
+   "answer": 0,
+   "explain": "Plastisin buatan pabrik.",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-023"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Karya seni yang dibuat dengan cara menempelkan bahan pada bidang gambar disebut …",
+   "choices": [
+    "kolase",
+    "lukisan",
+    "patung",
+    "origami"
+   ],
+   "answer": 0,
+   "explain": "Kolase = tempel-menempel.",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-024"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Alat yang digunakan untuk menempel bahan alam pada kertas adalah …",
+   "choices": [
+    "lem",
+    "gunting",
+    "penggaris",
+    "pensil"
+   ],
+   "answer": 0,
+   "explain": "Lem untuk menempel.",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-025"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam yang termasuk biji-bijian adalah …",
+   "choices": [
+    "kacang hijau",
+    "tanah liat",
+    "daun kering",
+    "ranting"
+   ],
+   "answer": 0,
+   "explain": "Kacang hijau = biji.",
+   "img": "🫘",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-026"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kolase bunga matahari dibuat dari biji jagung kuning dan biji kacang hijau. Bahannya adalah …",
+   "choices": [
+    "biji jagung dan biji kacang hijau",
+    "biji jagung dan bunga kering",
+    "lada hitam dan ranting kering",
+    "kertas dan plastik"
+   ],
+   "answer": 0,
+   "explain": "Lihat bahan bijinya.",
+   "img": "🌻",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-027"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Bahan alam yang lunak dan mudah dibentuk adalah …",
+   "choices": [
+    "tanah liat",
+    "batu bata",
+    "plastisin",
+    "ranting"
+   ],
+   "answer": 0,
+   "explain": "Tanah liat = bahan alam yang lunak. Plastisin buatan pabrik.",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-028"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kolase kupu-kupu berwarna cokelat dibuat dari …",
+   "choices": [
+    "daun kering",
+    "ranting kering",
+    "biji-bijian",
+    "kertas warna"
+   ],
+   "answer": 0,
+   "explain": "Daun kering berwarna cokelat.",
+   "img": "🦋🍂",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-029"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ranting kering adalah bahan alam yang berasal dari …",
+   "choices": [
+    "tumbuhan",
+    "hewan",
+    "tanah liat",
+    "batu"
+   ],
+   "answer": 0,
+   "explain": "Ranting dari pohon.",
+   "img": "🌿",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Kolase Bahan Alam",
+   "fromSource": true,
+   "id": "k1-seni_rupa-030"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Bahan yang bisa dipotong, dilipat, dan ditempel disebut bahan …",
+   "choices": [
+    "lembaran",
+    "alam",
+    "pewarna",
+    "cair"
+   ],
+   "answer": 0,
+   "explain": "Kertas, kain, plastik = bahan lembaran.",
+   "img": "📄",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-031"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahan lembaran ada … jenis (kertas, kain, plastik).",
+   "choices": [
+    "tiga",
+    "satu",
+    "dua",
+    "lima"
+   ],
+   "answer": 0,
+   "explain": "Kertas, kain, plastik.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-032"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Boneka sayur dan buah dari kain flanel terbuat dari bahan lembaran …",
+   "choices": [
+    "kain",
+    "plastik",
+    "kertas",
+    "kayu"
+   ],
+   "answer": 0,
+   "explain": "Flanel adalah kain.",
+   "img": "🥕🍓",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-033"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Seni melipat kertas disebut …",
+   "choices": [
+    "origami",
+    "onigiri",
+    "kolase",
+    "batik"
+   ],
+   "answer": 0,
+   "explain": "Origami = melipat kertas.",
+   "img": "🦢",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-034"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Ayu membuat bunga dari pipet warna-warni. Bahan lembaran yang sulit terurai itu adalah …",
+   "choices": [
+    "plastik",
+    "kertas",
+    "kain",
+    "daun"
+   ],
+   "answer": 0,
+   "explain": "Plastik sulit terurai.",
+   "img": "🥤",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-035"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Ibu menggambar dengan canting dan lilin di atas kain. Ibu sedang membuat …",
+   "choices": [
+    "batik tulis",
+    "origami",
+    "kolase",
+    "lukisan pasir"
+   ],
+   "answer": 0,
+   "explain": "Canting dipakai untuk membatik.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-036"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Salah satu cara mewarnai bahan lembaran (kain) disebut …",
+   "choices": [
+    "teknik rintang warna",
+    "teknik cetak pasir",
+    "teknik melipat kertas",
+    "teknik menggunting"
+   ],
+   "answer": 0,
+   "explain": "Rintang warna: lilin menahan warna.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-037"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Teknik rintang warna TIDAK dapat dilakukan pada media …",
+   "choices": [
+    "plastik",
+    "kain",
+    "kertas",
+    "kain katun"
+   ],
+   "answer": 0,
+   "explain": "Lilin dan pewarna tidak meresap di plastik.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-038"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Teknik rintang warna digunakan untuk membuat …",
+   "choices": [
+    "batik tulis",
+    "alat tulis",
+    "origami",
+    "kolase"
+   ],
+   "answer": 0,
+   "explain": "Batik = rintang warna dengan lilin.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-039"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahan lembaran yang berasal dari serat kayu adalah …",
+   "answer": "kertas",
+   "accept": [],
+   "explain": "Kertas dibuat dari serat kayu.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-040"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahan lembaran kain berasal dari wol atau …",
+   "answer": "kapas",
+   "accept": [
+    "benang",
+    "sutra",
+    "serat"
+   ],
+   "explain": "Kain dari kapas/wol.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-041"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Kain batik tulis digambar menggunakan …",
+   "answer": "canting",
+   "accept": [],
+   "explain": "Canting berisi lilin cair.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-042"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Krayon atau pastel termasuk pewarna …",
+   "answer": "kering",
+   "accept": [],
+   "explain": "Tidak memakai air.",
+   "lembar": true,
+   "bab": "Bab 2 Pewarna Kering & Basah",
+   "fromSource": true,
+   "id": "k1-seni_rupa-043"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Lilin pada batik tulis digunakan untuk … warna.",
+   "answer": "merintangi",
+   "accept": [
+    "menahan",
+    "menutup",
+    "menghalangi",
+    "rintang"
+   ],
+   "explain": "Lilin merintangi warna.",
+   "lembar": true,
+   "bab": "Bab 4 Bahan Lembaran",
+   "fromSource": true,
+   "id": "k1-seni_rupa-044"
+  }
+ ],
+ "semesters": {
+  "1": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "2": []
+ }
+}

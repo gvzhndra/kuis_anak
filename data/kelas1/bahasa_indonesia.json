@@ -887,6 +887,1212 @@
   },
   {
    "level": 1,
+   "ch": 2,
+   "q": "Suku kata \"bu\" terdapat pada gambar …",
+   "choices": [
+    "📚 buku",
+    "⚽ bola",
+    "🐖 babi",
+    "🍌 pisang"
+   ],
+   "answer": 0,
+   "explain": "bu-ku.",
+   "img": "⚽ 🐖 📚",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-059"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Penulisan huruf kapital b yang benar adalah …",
+   "choices": [
+    "B",
+    "D",
+    "P",
+    "b"
+   ],
+   "answer": 0,
+   "explain": "Huruf kapital b = B.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-060"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Kukuruyuk\" termasuk suara …",
+   "choices": [
+    "ayam jantan",
+    "ayam betina",
+    "bebek",
+    "kucing"
+   ],
+   "answer": 0,
+   "explain": "Ayam jantan berkokok kukuruyuk.",
+   "img": "🐓",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-061"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Yang pertama kali kita sebutkan saat berkenalan adalah …",
+   "choices": [
+    "nama",
+    "alamat",
+    "umur",
+    "hobi"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan: sebutkan nama dulu.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-062"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Huruf u – b – a – t disusun menjadi nama benda yang diawali huruf \"b\", yaitu …",
+   "choices": [
+    "batu",
+    "bola",
+    "ban",
+    "buku"
+   ],
+   "answer": 0,
+   "explain": "b-a-t-u = batu.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-063"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata dari kata \"boneka\" adalah …",
+   "choices": [
+    "bo-ne-ka",
+    "bon-e-ka",
+    "bone-ka",
+    "b-o-ne-ka"
+   ],
+   "answer": 0,
+   "explain": "bo-ne-ka (3 suku kata).",
+   "img": "🪆",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-064"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Sapi memiliki kaki empat. Sapi makan rumput. Warna kulitnya cokelat, putih, dan hitam. Suara sapi \"mooh\".\nMakanan sapi adalah …",
+   "choices": [
+    "rumput",
+    "cokelat, putih, dan hitam",
+    "empat",
+    "jagung"
+   ],
+   "answer": 0,
+   "explain": "\"Sapi makan rumput.\"",
+   "img": "🐄",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-065"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "(1) Letakkan pensil di antara ibu jari dan telunjuk.\n(2) Posisi badan ketika duduk harus tegak.\n(3) Ujung pensil dipegang dengan tiga jari.\nCara MEMEGANG pensil yang benar ditunjukkan nomor …",
+   "choices": [
+    "1 dan 3",
+    "1 dan 2",
+    "2 dan 3",
+    "hanya 2"
+   ],
+   "answer": 0,
+   "explain": "Nomor 2 tentang cara duduk, bukan cara memegang pensil.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-066"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata dirangkai menjadi …",
+   "choices": [
+    "kata",
+    "huruf",
+    "kalimat",
+    "angka"
+   ],
+   "answer": 0,
+   "explain": "Huruf → suku kata → kata → kalimat.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-067"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf besar disebut juga huruf …",
+   "choices": [
+    "kapital",
+    "vokal",
+    "konsonan",
+    "kecil"
+   ],
+   "answer": 0,
+   "explain": "Huruf besar = huruf kapital.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-068"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang sudah ada sejak dahulu disebut permainan …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "baru",
+    "online"
+   ],
+   "answer": 0,
+   "explain": "Permainan tradisional diwariskan turun-temurun.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-069"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Anak-anak melompat dengan satu kaki di kotak-kotak bernomor. Mereka sedang bermain …",
+   "choices": [
+    "engklek",
+    "lompat tali",
+    "egrang",
+    "congklak"
+   ],
+   "answer": 0,
+   "explain": "Engklek = melompat di kotak dengan satu kaki.",
+   "img": "🦶🔢",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-070"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang menggunakan biji dan papan, yaitu …",
+   "choices": [
+    "congklak",
+    "egrang",
+    "lompat tali",
+    "engklek"
+   ],
+   "answer": 0,
+   "explain": "Congklak: biji + papan berlubang.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-071"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "1. Saat bermain kita harus adil.\n2. Saat bermain kita boleh curang.\n3. Saat bermain kita harus tertib.\nBermain yang baik ditunjukkan oleh nomor …",
+   "choices": [
+    "1 dan 3",
+    "1 dan 2",
+    "2 dan 3",
+    "hanya 2"
+   ],
+   "answer": 0,
+   "explain": "Curang tidak baik.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-072"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pemenggalan suku kata \"cacing\" yang tepat adalah …",
+   "choices": [
+    "ca-cing",
+    "cac-ing",
+    "ca-ci-ng",
+    "c-acing"
+   ],
+   "answer": 0,
+   "explain": "ca-cing.",
+   "img": "🪱",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-073"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kata \"halaman\" dimulai dengan suku kata …",
+   "choices": [
+    "ha",
+    "ca",
+    "ka",
+    "la"
+   ],
+   "answer": 0,
+   "explain": "ha-la-man.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-074"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata \"ha-ri-mau\" memiliki … suku kata.",
+   "choices": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "ha · ri · mau = 3.",
+   "img": "🐯",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-075"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Siapa nama ibumu (…)\" Tanda baca yang tepat adalah tanda …",
+   "choices": [
+    "tanya (?)",
+    "titik (.)",
+    "koma (,)",
+    "seru (!)"
+   ],
+   "answer": 0,
+   "explain": "Kalimat tanya diakhiri tanda tanya.",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-076"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Supaya mahir, kita harus berlatih …",
+   "choices": [
+    "terus-menerus",
+    "satu kali saja",
+    "jarang-jarang",
+    "kalau ingat saja"
+   ],
+   "answer": 0,
+   "explain": "Rajin berlatih membuat kita mahir.",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-077"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Aldo pulang dengan tubuh kotor karena terjatuh di kubangan. Yang seharusnya dilakukan Aldo adalah …",
+   "choices": [
+    "mandi",
+    "makan",
+    "belajar",
+    "tidur"
+   ],
+   "answer": 0,
+   "explain": "Badan kotor → mandi.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-078"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Malas menggosok gigi mengakibatkan gigi …",
+   "choices": [
+    "berlubang",
+    "kuat",
+    "bersih",
+    "putih"
+   ],
+   "answer": 0,
+   "explain": "Kuman membuat gigi berlubang.",
+   "img": "🦷",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-079"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Makhluk hidup kecil yang tidak dapat dilihat mata disebut …",
+   "choices": [
+    "kuman",
+    "kuku",
+    "kuda",
+    "kupu-kupu"
+   ],
+   "answer": 0,
+   "explain": "Kuman sangat kecil.",
+   "img": "🦠",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-080"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "1. Menggosok gigi sebelum tidur\n2. Mandi sehari 2 kali\n3. Main hujan-hujanan\nKebiasaan yang baik ditunjukkan oleh nomor …",
+   "choices": [
+    "1 dan 2",
+    "1 dan 3",
+    "2 dan 3",
+    "hanya 3"
+   ],
+   "answer": 0,
+   "explain": "Main hujan-hujanan bisa membuat sakit.",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-081"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Sungai itu penuh sampah botol, plastik, dan kaleng. Kondisi sungai itu …",
+   "choices": [
+    "kotor",
+    "rapi",
+    "bersih",
+    "jernih"
+   ],
+   "answer": 0,
+   "explain": "Banyak sampah = kotor.",
+   "img": "🏞️🥤🛍️🥫",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-082"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Ada teman membuang sampah ke sungai. Sikap yang seharusnya kita lakukan adalah …",
+   "choices": [
+    "menegur dan membersihkan",
+    "diam saja dan ikut membuang sampah",
+    "mengabaikan",
+    "bermain di sungai itu"
+   ],
+   "answer": 0,
+   "explain": "Tegur dengan sopan dan ikut membersihkan.",
+   "lembar": true,
+   "bab": "Bab 3 Awas Kuman!",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-083"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"kemarin\" adalah …",
+   "choices": [
+    "ke",
+    "ka",
+    "ki",
+    "ko"
+   ],
+   "answer": 0,
+   "explain": "ke-ma-rin.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-084"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama hewan pada gambar adalah …",
+   "choices": [
+    "kuda nil",
+    "kucing",
+    "kuda",
+    "kura-kura"
+   ],
+   "answer": 0,
+   "explain": "Itu kuda nil.",
+   "img": "🦛",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-085"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Huruf vokal pada kata \"keledai\" adalah …",
+   "choices": [
+    "e, a, i",
+    "k, l, d",
+    "l, d, i",
+    "k, e, l"
+   ],
+   "answer": 0,
+   "explain": "k-E-l-E-d-A-I → vokalnya e, a, i.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-086"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Cara membaca suku kata \"katak\" adalah …",
+   "choices": [
+    "ka-tak",
+    "k-atak",
+    "kat-ak",
+    "ka-ta-k"
+   ],
+   "answer": 0,
+   "explain": "ka-tak.",
+   "img": "🐸",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-087"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Hewan yang diawali huruf \"l\" adalah …",
+   "choices": [
+    "🪰 lalat",
+    "🦎 cicak",
+    "🐍 ular",
+    "🐈 kucing"
+   ],
+   "answer": 0,
+   "explain": "l-a-l-a-t.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-088"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang dilakukan saat bermain engklek adalah …",
+   "choices": [
+    "melompat",
+    "berlari",
+    "berjalan",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Engklek = melompat.",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-089"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang biasa kamu lakukan untuk berpindah tempat adalah …",
+   "choices": [
+    "berjalan",
+    "melata",
+    "terbang",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Kita berjalan dengan kaki.",
+   "img": "🚶",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-090"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Hewan yang bergerak dengan cara melompat adalah …",
+   "choices": [
+    "kodok",
+    "burung",
+    "ikan",
+    "ular"
+   ],
+   "answer": 0,
+   "explain": "Kodok melompat.",
+   "img": "🐸",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-091"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "1. Berjalan  2. Melompat  3. Melata  4. Berlari  5. Terbang\nGerakan yang bisa kamu lakukan adalah nomor …",
+   "choices": [
+    "1, 2, dan 4",
+    "1, 3, dan 5",
+    "2, 3, dan 5",
+    "3 dan 5"
+   ],
+   "answer": 0,
+   "explain": "Manusia tidak bisa melata dan terbang.",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-092"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kalimat yang terdapat huruf \"l\" adalah …",
+   "choices": [
+    "Kakak lari pagi.",
+    "Adik senang.",
+    "Ayah potong rumput.",
+    "Ibu masak nasi."
+   ],
+   "answer": 0,
+   "explain": "La-ri ada huruf l.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-093"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Rangkaian suku kata dari \"berlari\" adalah …",
+   "choices": [
+    "ber-la-ri",
+    "be-r-la-ri",
+    "ber-lari",
+    "berla-ri"
+   ],
+   "answer": 0,
+   "explain": "ber-la-ri.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-094"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang dilakukan Doni pada gambar adalah …",
+   "choices": [
+    "berenang",
+    "berkuda",
+    "melompat",
+    "terbang"
+   ],
+   "answer": 0,
+   "explain": "Doni berenang.",
+   "img": "🏊",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-095"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Cara cicak bergerak adalah …",
+   "choices": [
+    "merayap",
+    "terbang",
+    "berenang",
+    "melompat"
+   ],
+   "answer": 0,
+   "explain": "Cicak merayap di dinding.",
+   "img": "🦎",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-096"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf kapital dari \"l\" adalah …",
+   "choices": [
+    "L",
+    "K",
+    "I",
+    "J"
+   ],
+   "answer": 0,
+   "explain": "l kecil → L besar.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-097"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Nama hewan yang berawalan suku kata la- adalah …",
+   "answer": "lalat",
+   "accept": [
+    "laba-laba",
+    "landak",
+    "lalat buah",
+    "lele"
+   ],
+   "explain": "Contoh: la-lat, la-ba-la-ba, lan-dak.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-098"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kata \"melompat\" terdiri dari … suku kata.",
+   "answer": "3",
+   "accept": [
+    "tiga"
+   ],
+   "explain": "me-lom-pat = 3.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-099"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Huruf vokal dari kata \"berlari\" adalah …",
+   "answer": "e, a, i",
+   "accept": [
+    "e a i",
+    "eai",
+    "e,a,i"
+   ],
+   "explain": "b-E-r-l-A-r-I.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-100"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf kedua dalam abjad adalah huruf …",
+   "choices": [
+    "b",
+    "d",
+    "a",
+    "c"
+   ],
+   "answer": 0,
+   "explain": "a, b, c … → b.",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-101"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Rangkaian huruf b-a-l-o-n membentuk kata …",
+   "choices": [
+    "balon",
+    "bola",
+    "bolan",
+    "label"
+   ],
+   "answer": 0,
+   "explain": "b-a-l-o-n = balon.",
+   "img": "🎈",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-102"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Nama hewan yang berawalan suku kata be- adalah …",
+   "choices": [
+    "beruang",
+    "burung",
+    "kucing",
+    "ayam"
+   ],
+   "answer": 0,
+   "explain": "be-ru-ang.",
+   "img": "🐻",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-103"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ibu suka makan belimbing. Kata \"belimbing\" diawali suku kata …",
+   "choices": [
+    "be",
+    "ba",
+    "bi",
+    "bel"
+   ],
+   "answer": 0,
+   "explain": "be-lim-bing.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-104"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pemisahan suku kata yang benar dari kata \"bulan\" adalah …",
+   "choices": [
+    "bu-lan",
+    "bul-an",
+    "b-ulan",
+    "bula-n"
+   ],
+   "answer": 0,
+   "explain": "bu-lan.",
+   "img": "🌙",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-105"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama benda pada gambar adalah …",
+   "choices": [
+    "bintang",
+    "binatang",
+    "bulan",
+    "bunga"
+   ],
+   "answer": 0,
+   "explain": "Itu bintang.",
+   "img": "⭐",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-106"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Suara hewan pada gambar adalah …",
+   "choices": [
+    "kwek kwek",
+    "krok krok",
+    "kukuruyuk",
+    "meong"
+   ],
+   "answer": 0,
+   "explain": "Bebek: kwek kwek.",
+   "img": "🦆",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-107"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Byur … byur … byur\" adalah bunyi …",
+   "choices": [
+    "ombak",
+    "angin",
+    "ayam",
+    "kereta api"
+   ],
+   "answer": 0,
+   "explain": "Ombak berbunyi byur.",
+   "img": "🌊",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-108"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Petok petok\" adalah suara ayam …",
+   "choices": [
+    "betina",
+    "jantan",
+    "kecil sekali",
+    "jago"
+   ],
+   "answer": 0,
+   "explain": "Ayam betina berkotek petok petok.",
+   "img": "🐔",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-109"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hidung\" adalah …",
+   "choices": [
+    "hi",
+    "ha",
+    "ho",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hidung: hi-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-110"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hujan\" adalah …",
+   "choices": [
+    "hu",
+    "he",
+    "ho",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hujan: hu-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-111"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hobi\" adalah …",
+   "choices": [
+    "ho",
+    "ha",
+    "he",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hobi: ho-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-112"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"cabai\" adalah …",
+   "choices": [
+    "ca",
+    "ci",
+    "cu",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "cabai: ca-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-113"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"celana\" adalah …",
+   "choices": [
+    "ce",
+    "ca",
+    "ci",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "celana: ce-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-114"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"coba\" adalah …",
+   "choices": [
+    "co",
+    "cu",
+    "ce",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "coba: co-…",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-115"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"he\" adalah …",
+   "choices": [
+    "hewan",
+    "hati",
+    "hujan",
+    "hobi"
+   ],
+   "answer": 0,
+   "explain": "he-wan.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-116"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan tradisional biasanya berasal dari …",
+   "choices": [
+    "daerah",
+    "luar angkasa",
+    "televisi",
+    "HP"
+   ],
+   "answer": 0,
+   "explain": "Setiap daerah punya permainan tradisional.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-117"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Contoh permainan tradisional adalah …",
+   "choices": [
+    "congklak",
+    "mobile legend",
+    "game di HP",
+    "video kartun"
+   ],
+   "answer": 0,
+   "explain": "Congklak = permainan tradisional.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-118"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan engklek dimainkan dengan cara …",
+   "choices": [
+    "melompat pada kotak",
+    "berenang",
+    "melempar bola",
+    "duduk diam"
+   ],
+   "answer": 0,
+   "explain": "Engklek: melompat pada kotak-kotak.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-119"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Congklak dimainkan menggunakan …",
+   "choices": [
+    "biji dan papan congklak",
+    "tali",
+    "bola",
+    "layang-layang"
+   ],
+   "answer": 0,
+   "explain": "Congklak: biji + papan.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-120"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain permainan tradisional bersama teman membuat kita belajar …",
+   "choices": [
+    "kerja sama",
+    "bertengkar",
+    "curang",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Bermain bersama melatih kerja sama.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-121"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Permainan tradisional adalah permainan yang diwariskan secara …",
+   "choices": [
+    "turun-temurun",
+    "punah",
+    "online",
+    "diam-diam"
+   ],
+   "answer": 0,
+   "explain": "Diwariskan dari orang tua ke anak = turun-temurun.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-122"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Permainan tradisional yang menggunakan papan berlubang adalah …",
+   "choices": [
+    "congklak",
+    "gobak sodor",
+    "engklek",
+    "petak umpet"
+   ],
+   "answer": 0,
+   "explain": "Papan congklak berlubang.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-123"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang dilakukan dengan melompat menggunakan satu kaki disebut …",
+   "choices": [
+    "engklek",
+    "congklak",
+    "kelereng",
+    "layang-layang"
+   ],
+   "answer": 0,
+   "explain": "Engklek.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-124"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Saat bermain bersama teman, kita harus menaati … permainan.",
+   "choices": [
+    "aturan",
+    "orang tua",
+    "hadiah",
+    "lawan"
+   ],
+   "answer": 0,
+   "explain": "Ikuti aturan permainan.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-125"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah selesai bermain, kita sebaiknya … alat permainan.",
+   "choices": [
+    "merapikan",
+    "membuang",
+    "merusak",
+    "menyembunyikan"
+   ],
+   "answer": 0,
+   "explain": "Rapikan kembali mainan.",
+   "lembar": true,
+   "bab": "Bab 2 Ayo, Bermain! (suku kata)",
+   "fromSource": true,
+   "id": "k1-bahasa_indonesia-126"
+  },
+  {
+   "level": 1,
    "ch": 1,
    "q": "Biodata berisi keterangan tentang …",
    "choices": [
@@ -899,7 +2105,7 @@
    "explain": "Biodata = keterangan tentang diri kita.",
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-059"
+   "id": "k1-bahasa_indonesia-127"
   },
   {
    "level": 2,
@@ -915,7 +2121,7 @@
    "explain": "Biodata: nama, tempat dan tanggal lahir, alamat, hobi, cita-cita.",
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-060"
+   "id": "k1-bahasa_indonesia-128"
   },
   {
    "level": 3,
@@ -931,7 +2137,7 @@
    "explain": "Tempat tinggal = alamat.",
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-061"
+   "id": "k1-bahasa_indonesia-129"
   },
   {
    "level": 3,
@@ -947,7 +2153,7 @@
    "explain": "Kegemaran = hobi.",
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-062"
+   "id": "k1-bahasa_indonesia-130"
   },
   {
    "level": 2,
@@ -961,7 +2167,7 @@
    "explain": "Biodata.",
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-063"
+   "id": "k1-bahasa_indonesia-131"
   },
   {
    "level": 3,
@@ -977,7 +2183,7 @@
    ],
    "bab": "Bab 1 Bunyi Apa? (huruf vokal & huruf awal)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-064"
+   "id": "k1-bahasa_indonesia-132"
   },
   {
    "level": 1,
@@ -993,7 +2199,7 @@
    "explain": "Engklek, congklak, petak umpet, gobak sodor = permainan tradisional.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-065"
+   "id": "k1-bahasa_indonesia-133"
   },
   {
    "level": 1,
@@ -1009,7 +2215,7 @@
    "explain": "Congklak dimainkan dengan biji dan papan berlubang.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-066"
+   "id": "k1-bahasa_indonesia-134"
   },
   {
    "level": 2,
@@ -1025,7 +2231,7 @@
    "explain": "Jangan bermain di jalan raya, sungai, atau dekat listrik.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-067"
+   "id": "k1-bahasa_indonesia-135"
   },
   {
    "level": 2,
@@ -1041,7 +2247,7 @@
    "explain": "Bisa tertabrak kendaraan.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-068"
+   "id": "k1-bahasa_indonesia-136"
   },
   {
    "level": 3,
@@ -1057,7 +2263,7 @@
    "explain": "Pilih tempat yang aman.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-069"
+   "id": "k1-bahasa_indonesia-137"
   },
   {
    "level": 1,
@@ -1073,7 +2279,7 @@
    "explain": "ha-ri.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-070"
+   "id": "k1-bahasa_indonesia-138"
   },
   {
    "level": 2,
@@ -1091,7 +2297,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-071"
+   "id": "k1-bahasa_indonesia-139"
   },
   {
    "level": 2,
@@ -1109,7 +2315,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-072"
+   "id": "k1-bahasa_indonesia-140"
   },
   {
    "level": 3,
@@ -1127,7 +2333,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-073"
+   "id": "k1-bahasa_indonesia-141"
   },
   {
    "level": 3,
@@ -1145,7 +2351,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-074"
+   "id": "k1-bahasa_indonesia-142"
   },
   {
    "level": 2,
@@ -1159,7 +2365,7 @@
    "explain": "ca-bai = cabai.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-075"
+   "id": "k1-bahasa_indonesia-143"
   },
   {
    "level": 3,
@@ -1171,7 +2377,7 @@
    "explain": "ha-ti.",
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-076"
+   "id": "k1-bahasa_indonesia-144"
   },
   {
    "level": 3,
@@ -1189,7 +2395,7 @@
    ],
    "bab": "Bab 2 Ayo, Bermain! (suku kata)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-077"
+   "id": "k1-bahasa_indonesia-145"
   },
   {
    "level": 1,
@@ -1207,7 +2413,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-078"
+   "id": "k1-bahasa_indonesia-146"
   },
   {
    "level": 2,
@@ -1225,7 +2431,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-079"
+   "id": "k1-bahasa_indonesia-147"
   },
   {
    "level": 2,
@@ -1243,7 +2449,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-080"
+   "id": "k1-bahasa_indonesia-148"
   },
   {
    "level": 3,
@@ -1261,7 +2467,7 @@
    "imgSpeak": "",
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-081"
+   "id": "k1-bahasa_indonesia-149"
   },
   {
    "level": 2,
@@ -1275,7 +2481,7 @@
    "explain": "Ikan berenang.",
    "bab": "Bab 4 Aku Bisa! (membaca & kalimat)",
    "fromSource": true,
-   "id": "k1-bahasa_indonesia-082"
+   "id": "k1-bahasa_indonesia-150"
   }
  ],
  "semesters": {

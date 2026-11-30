@@ -667,6 +667,974 @@
   {
    "level": 1,
    "ch": 1,
+   "q": "Keterangan diri seseorang disebut …",
+   "choices": [
+    "identitas",
+    "karakter",
+    "mainan",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Identitas = keterangan diri.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-045"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Yang merupakan identitas diri adalah …",
+   "choices": [
+    "nama",
+    "mobil",
+    "sepeda",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Nama adalah identitas.",
+   "img": "🪪",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-046"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat berkenalan, kita menyebutkan …",
+   "choices": [
+    "nama",
+    "jabat tangan",
+    "harga baju",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Sebutkan nama saat berkenalan.",
+   "img": "🤝",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-047"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Setiap orang memiliki nama yang diberikan oleh …",
+   "choices": [
+    "orang tua",
+    "Tuhan",
+    "teman",
+    "guru"
+   ],
+   "answer": 0,
+   "explain": "Nama diberikan orang tua.",
+   "img": "👨‍👩‍👧",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-048"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama memiliki arti, yaitu sebuah …",
+   "choices": [
+    "doa",
+    "mainan",
+    "hadiah",
+    "lagu"
+   ],
+   "answer": 0,
+   "explain": "Nama adalah doa dari orang tua.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-049"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tuhan menciptakan setiap orang …",
+   "choices": [
+    "berbeda",
+    "sama",
+    "kembar semua",
+    "tanpa nama"
+   ],
+   "answer": 0,
+   "explain": "Setiap orang unik.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-050"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Seragam anak SD berwarna putih dan …",
+   "choices": [
+    "merah",
+    "biru",
+    "hijau",
+    "cokelat"
+   ],
+   "answer": 0,
+   "explain": "Seragam SD putih merah.",
+   "img": "👕",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-051"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kelengkapan seragam yang dipakai di kepala disebut …",
+   "choices": [
+    "topi",
+    "sabuk",
+    "dasi",
+    "sepatu"
+   ],
+   "answer": 0,
+   "explain": "Topi di kepala.",
+   "img": "🧢",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-052"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Rok biasanya dipakai oleh anak …",
+   "choices": [
+    "perempuan",
+    "laki-laki",
+    "bayi",
+    "kakek"
+   ],
+   "answer": 0,
+   "explain": "Rok untuk anak perempuan.",
+   "img": "👗",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-053"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Aku dan teman-temanku berbeda. Sikap yang harus dimiliki adalah saling …",
+   "choices": [
+    "menghargai",
+    "mengejek",
+    "menjauhi",
+    "bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Perbedaan harus dihargai.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-054"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Memiliki teman membuat kita merasa …",
+   "choices": [
+    "senang",
+    "takut",
+    "sedih",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Berteman itu menyenangkan.",
+   "img": "😊",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-055"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Jika teman berbeda agama, kita harus …",
+   "choices": [
+    "menghormati",
+    "mengejek",
+    "menjauhi",
+    "memaksa"
+   ],
+   "answer": 0,
+   "explain": "Hormati perbedaan agama.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-056"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Contoh ciri fisik seseorang adalah …",
+   "choices": [
+    "berambut ikal",
+    "memakai celana",
+    "penyabar",
+    "suka menyanyi"
+   ],
+   "answer": 0,
+   "explain": "Ciri fisik = yang terlihat di tubuh (rambut, kulit, tinggi).",
+   "img": "👧",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-057"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Dika suka bermain bola. Itu adalah …",
+   "choices": [
+    "hobi",
+    "aturan",
+    "hukuman",
+    "suku"
+   ],
+   "answer": 0,
+   "explain": "Kegemaran = hobi.",
+   "img": "⚽",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-058"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Suku Loloan berasal dari …",
+   "choices": [
+    "Bali",
+    "Jakarta",
+    "Jawa",
+    "Papua"
+   ],
+   "answer": 0,
+   "explain": "Suku Loloan ada di Jembrana, Bali.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-059"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Setiap orang memiliki watak yang …",
+   "choices": [
+    "berbeda-beda",
+    "sama",
+    "sempurna",
+    "jahat"
+   ],
+   "answer": 0,
+   "explain": "Watak setiap orang berbeda.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-060"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Karina dari suku Gayo, Devika dari suku Jawa. Keberagaman mereka adalah …",
+   "choices": [
+    "suku",
+    "agama",
+    "hobi",
+    "umur"
+   ],
+   "answer": 0,
+   "explain": "Gayo dan Jawa adalah suku.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-061"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat bertemu guru pada pagi hari, kita mengucapkan …",
+   "choices": [
+    "selamat pagi",
+    "selamat makan",
+    "selamat tidur",
+    "selamat malam"
+   ],
+   "answer": 0,
+   "explain": "Pagi → selamat pagi.",
+   "img": "🌅",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-062"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kamu pandai melukis. Temanmu ingin belajar denganmu. Sebaiknya kamu …",
+   "choices": [
+    "mengajari",
+    "mengejek",
+    "menolak",
+    "pergi"
+   ],
+   "answer": 0,
+   "explain": "Berbagi ilmu dengan teman.",
+   "img": "🎨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-063"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat bangun tidur di pagi hari, kita sebaiknya …",
+   "choices": [
+    "merapikan tempat tidur",
+    "tidur lagi",
+    "bermain",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Rapikan tempat tidur.",
+   "img": "🛏️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-064"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum berangkat ke sekolah, kita harus …",
+   "choices": [
+    "berpamitan kepada orang tua",
+    "bermain di luar",
+    "langsung pergi",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Pamit dan salim orang tua.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-065"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat orang tua sedang berbicara, kita harus …",
+   "choices": [
+    "mendengarkan dengan baik",
+    "berteriak",
+    "menutup telinga",
+    "pergi begitu saja"
+   ],
+   "answer": 0,
+   "explain": "Dengarkan orang tua.",
+   "img": "👂",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-066"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat bermain bersama teman, kita harus mengikuti …",
+   "choices": [
+    "aturan",
+    "keinginan sendiri",
+    "kemauan teman saja",
+    "yang curang"
+   ],
+   "answer": 0,
+   "explain": "Bermain harus sesuai aturan.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-067"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Contoh permainan tradisional adalah …",
+   "choices": [
+    "congklak",
+    "bermain gawai",
+    "menonton televisi",
+    "game online"
+   ],
+   "answer": 0,
+   "explain": "Congklak = permainan tradisional.",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-068"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "(1) Mengikuti aturan saat bermain\n(2) Boleh merebut mainan teman\n(3) Bergiliran saat bermain\n(4) Boleh marah jika kalah\nPernyataan yang benar ditunjukkan nomor …",
+   "choices": [
+    "(1) dan (3)",
+    "(2) dan (4)",
+    "(1) dan (4)",
+    "(2) dan (3)"
+   ],
+   "answer": 0,
+   "explain": "Taat aturan dan bergiliran.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-069"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Devika suka bermain bola basket. Hobi Devika adalah …",
+   "choices": [
+    "olahraga",
+    "memasak",
+    "membaca",
+    "menari"
+   ],
+   "answer": 0,
+   "explain": "Basket = olahraga.",
+   "img": "🏀",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Aku dan Teman-Temanku",
+   "fromSource": true,
+   "id": "k1-pancasila-070"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat melaksanakan piket, kita harus …",
+   "choices": [
+    "bekerja sama",
+    "meninggalkan kelas",
+    "bermain",
+    "tidur"
+   ],
+   "answer": 0,
+   "explain": "Piket dikerjakan bersama.",
+   "img": "🧹",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-071"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Aturan di rumah harus kita …",
+   "choices": [
+    "patuhi",
+    "langgar",
+    "lupakan",
+    "ejek"
+   ],
+   "answer": 0,
+   "explain": "Aturan dipatuhi.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-072"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita tinggal bersama …",
+   "choices": [
+    "orang tua",
+    "sepupu",
+    "teman sekelas",
+    "guru"
+   ],
+   "answer": 0,
+   "explain": "Kita tinggal bersama orang tua.",
+   "img": "👨‍👩‍👧",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-073"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Aturan di rumah harus ditaati oleh …",
+   "choices": [
+    "semua anggota keluarga",
+    "ibu dan ayah saja",
+    "kakek dan nenek saja",
+    "adik saja"
+   ],
+   "answer": 0,
+   "explain": "Semua anggota keluarga.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-074"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah pulang sekolah, kita meletakkan sepatu di …",
+   "choices": [
+    "rak sepatu",
+    "atas meja makan",
+    "kamar ibu",
+    "tempat tidur"
+   ],
+   "answer": 0,
+   "explain": "Sepatu di rak sepatu.",
+   "img": "👟",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-075"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bangun kesiangan merupakan sikap …",
+   "choices": [
+    "tidak menaati aturan",
+    "disiplin",
+    "menaati aturan",
+    "rajin"
+   ],
+   "answer": 0,
+   "explain": "Kesiangan = tidak disiplin.",
+   "img": "⏰",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-076"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ketika orang tua memberi nasihat, kita tidak mendengarkan. Sikap ini termasuk …",
+   "choices": [
+    "tidak menaati aturan",
+    "sopan",
+    "baik",
+    "disiplin"
+   ],
+   "answer": 0,
+   "explain": "Harus mendengarkan nasihat.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-077"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Pada malam hari saat waktunya tidur, kita harus …",
+   "choices": [
+    "gosok gigi dan berdoa",
+    "bertengkar dengan adik",
+    "berteriak-teriak",
+    "bermain HP"
+   ],
+   "answer": 0,
+   "explain": "Gosok gigi dan berdoa sebelum tidur.",
+   "img": "🪥🙏",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-078"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Karina membuat kolase di teras, lalu langsung bermain dan lupa membersihkan sampahnya. Sikap Karina mencerminkan …",
+   "choices": [
+    "melanggar aturan",
+    "taat aturan",
+    "rajin",
+    "disiplin"
+   ],
+   "answer": 0,
+   "explain": "Harus membereskan sampah sendiri.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-079"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah bangun tidur, kita sebaiknya …",
+   "choices": [
+    "mandi",
+    "bermain",
+    "tidur lagi",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Pagi: mandi.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-080"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah pulang sekolah pada siang hari, kita sebaiknya …",
+   "choices": [
+    "meletakkan tas pada tempatnya",
+    "membuang tas",
+    "langsung bermain",
+    "melempar tas"
+   ],
+   "answer": 0,
+   "explain": "Tas diletakkan pada tempatnya.",
+   "img": "🎒",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-081"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum makan siang, kita harus …",
+   "choices": [
+    "mencuci tangan",
+    "bermain",
+    "tidur",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Cuci tangan sebelum makan.",
+   "img": "🧼",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-082"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pada malam hari setelah belajar, kita sebaiknya …",
+   "choices": [
+    "menyiapkan perlengkapan sekolah untuk besok",
+    "bermain sampai larut",
+    "berlari-lari",
+    "menonton TV sampai pagi"
+   ],
+   "answer": 0,
+   "explain": "Siapkan buku untuk besok.",
+   "img": "📚",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-083"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum tidur malam, kita sebaiknya …",
+   "choices": [
+    "menggosok gigi",
+    "bermain terus",
+    "menonton TV sampai larut",
+    "makan permen"
+   ],
+   "answer": 0,
+   "explain": "Gosok gigi sebelum tidur.",
+   "img": "🪥",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-084"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Mematuhi aturan di rumah membuat keluarga menjadi …",
+   "choices": [
+    "tertib dan nyaman",
+    "berantakan",
+    "tidak teratur",
+    "sering bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Aturan membuat rumah tertib.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-085"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum pergi bermain, kita harus … kepada orang tua.",
+   "choices": [
+    "berpamitan",
+    "berteriak",
+    "bersembunyi",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Pamit dulu.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-086"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Membakar sampah dapat mencemari …",
+   "choices": [
+    "lingkungan",
+    "sesak napas",
+    "selokan",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Asap bakar sampah mencemari lingkungan.",
+   "img": "🔥",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-087"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Menjaga lingkungan yang bersih dan sehat adalah … kita.",
+   "choices": [
+    "tanggung jawab",
+    "hak",
+    "mainan",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Kita bertanggung jawab menjaga kebersihan.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-088"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Salah satu manfaat menjaga kebersihan rumah adalah …",
+   "choices": [
+    "rumah menjadi sehat",
+    "rumah menjadi kotor",
+    "rumah menjadi berantakan",
+    "banyak nyamuk"
+   ],
+   "answer": 0,
+   "explain": "Rumah bersih = sehat.",
+   "img": "🏠✨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-089"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ibu sedang membersihkan rumah, tetapi Rani ingin bermain. Sikap yang sebaiknya dilakukan Rani adalah …",
+   "choices": [
+    "membantu Ibu terlebih dahulu",
+    "membiarkan Ibu bekerja sendiri",
+    "pergi bermain tanpa izin",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Bantu Ibu dulu.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-090"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Salah satu manfaat mematuhi aturan di rumah adalah …",
+   "choices": [
+    "keluarga menjadi rukun",
+    "keluarga sering bertengkar",
+    "rumah menjadi berantakan",
+    "adik menangis"
+   ],
+   "answer": 0,
+   "explain": "Taat aturan → rukun.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-091"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Agar kehidupan di rumah tertib dan nyaman, setiap anggota keluarga harus …",
+   "choices": [
+    "mematuhi aturan",
+    "melanggar aturan",
+    "membuat keributan",
+    "bermain terus"
+   ],
+   "answer": 0,
+   "explain": "Patuhi aturan.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-092"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Lingkungan yang bersih memiliki udara yang …",
+   "answer": "segar",
+   "accept": [
+    "bersih",
+    "sejuk"
+   ],
+   "explain": "Udara segar dan bersih.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-093"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kegiatan membersihkan lingkungan yang dilakukan bersama-sama disebut …",
+   "answer": "gotong royong",
+   "accept": [
+    "kerja bakti",
+    "gotong-royong"
+   ],
+   "explain": "Gotong royong / kerja bakti.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-094"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita tidak boleh bermain di tengah …",
+   "answer": "jalan",
+   "accept": [
+    "jalan raya"
+   ],
+   "explain": "Berbahaya bermain di jalan.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-095"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Bermain bersama teman harus saling …",
+   "answer": "menghargai",
+   "accept": [
+    "menolong",
+    "berbagi",
+    "bergantian",
+    "menyayangi",
+    "mengalah"
+   ],
+   "explain": "Saling menghargai / berbagi.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-096"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita tidak boleh bermain di tempat yang …",
+   "answer": "berbahaya",
+   "accept": [
+    "bahaya",
+    "kotor",
+    "licin"
+   ],
+   "explain": "Tempat berbahaya.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-097"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Tempat bermain yang bersih membuat kita merasa …",
+   "answer": "nyaman",
+   "accept": [
+    "senang",
+    "sehat",
+    "aman"
+   ],
+   "explain": "Nyaman dan senang.",
+   "lembar": true,
+   "bab": "Bab 2 Aku Patuh pada Aturan",
+   "fromSource": true,
+   "id": "k1-pancasila-098"
+  },
+  {
+   "level": 1,
+   "ch": 1,
    "q": "Wira senang bermain drum. Zizi suka memasak. Wira dan Zizi memiliki … yang berbeda.",
    "choices": [
     "kegemaran",
@@ -680,7 +1648,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-045"
+   "id": "k1-pancasila-099"
   },
   {
    "level": 1,
@@ -696,7 +1664,7 @@
    "explain": "Berkenalan: sebutkan nama lengkap dan nama panggilan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-046"
+   "id": "k1-pancasila-100"
   },
   {
    "level": 1,
@@ -712,7 +1680,7 @@
    "explain": "Anak yang rukun disukai teman.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-047"
+   "id": "k1-pancasila-101"
   },
   {
    "level": 1,
@@ -730,7 +1698,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-048"
+   "id": "k1-pancasila-102"
   },
   {
    "level": 2,
@@ -746,7 +1714,7 @@
    "explain": "Menghargai kegemaran teman → rukun.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-049"
+   "id": "k1-pancasila-103"
   },
   {
    "level": 2,
@@ -762,7 +1730,7 @@
    "explain": "Berbeda suku tetap saling menghormati.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-050"
+   "id": "k1-pancasila-104"
   },
   {
    "level": 2,
@@ -778,7 +1746,7 @@
    "explain": "Setiap orang berbeda, kita harus menghargai.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-051"
+   "id": "k1-pancasila-105"
   },
   {
    "level": 2,
@@ -796,7 +1764,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-052"
+   "id": "k1-pancasila-106"
   },
   {
    "level": 2,
@@ -812,7 +1780,7 @@
    "explain": "Cut adalah nama dari Aceh.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-053"
+   "id": "k1-pancasila-107"
   },
   {
    "level": 2,
@@ -828,7 +1796,7 @@
    "explain": "Boi-boian memakai bola dan tumpukan pecahan genting.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-054"
+   "id": "k1-pancasila-108"
   },
   {
    "level": 2,
@@ -846,7 +1814,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-055"
+   "id": "k1-pancasila-109"
   },
   {
    "level": 3,
@@ -862,7 +1830,7 @@
    "explain": "Sila ke-3 Persatuan Indonesia.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-056"
+   "id": "k1-pancasila-110"
   },
   {
    "level": 3,
@@ -880,7 +1848,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-057"
+   "id": "k1-pancasila-111"
   },
   {
    "level": 3,
@@ -896,7 +1864,7 @@
    "explain": "Kelas gaduh mengganggu belajar.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-058"
+   "id": "k1-pancasila-112"
   },
   {
    "level": 3,
@@ -914,7 +1882,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-059"
+   "id": "k1-pancasila-113"
   },
   {
    "level": 3,
@@ -932,7 +1900,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-060"
+   "id": "k1-pancasila-114"
   },
   {
    "level": 3,
@@ -948,7 +1916,7 @@
    "explain": "Tanpa tata tertib, keadaan jadi kacau.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-061"
+   "id": "k1-pancasila-115"
   },
   {
    "level": 2,
@@ -960,7 +1928,7 @@
    "explain": "Tata tertib.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-062"
+   "id": "k1-pancasila-116"
   },
   {
    "level": 3,
@@ -972,7 +1940,7 @@
    "explain": "Bhinneka Tunggal Ika.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-063"
+   "id": "k1-pancasila-117"
   },
   {
    "level": 1,
@@ -990,7 +1958,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-064"
+   "id": "k1-pancasila-118"
   },
   {
    "level": 1,
@@ -1008,7 +1976,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-065"
+   "id": "k1-pancasila-119"
   },
   {
    "level": 1,
@@ -1026,7 +1994,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-066"
+   "id": "k1-pancasila-120"
   },
   {
    "level": 1,
@@ -1044,7 +2012,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-067"
+   "id": "k1-pancasila-121"
   },
   {
    "level": 1,
@@ -1060,7 +2028,7 @@
    "explain": "Awali dengan salam.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-068"
+   "id": "k1-pancasila-122"
   },
   {
    "level": 1,
@@ -1076,7 +2044,7 @@
    "explain": "Berkenalan menambah teman.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-069"
+   "id": "k1-pancasila-123"
   },
   {
    "level": 1,
@@ -1094,7 +2062,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-070"
+   "id": "k1-pancasila-124"
   },
   {
    "level": 1,
@@ -1110,7 +2078,7 @@
    "explain": "Berkenalan dengan percaya diri.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-071"
+   "id": "k1-pancasila-125"
   },
   {
    "level": 2,
@@ -1126,7 +2094,7 @@
    "explain": "Dengan berkenalan kita punya banyak teman yang bisa membantu.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-072"
+   "id": "k1-pancasila-126"
   },
   {
    "level": 2,
@@ -1144,7 +2112,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-073"
+   "id": "k1-pancasila-127"
   },
   {
    "level": 2,
@@ -1160,7 +2128,7 @@
    "explain": "Nama panggilan memudahkan teman memanggil kita.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-074"
+   "id": "k1-pancasila-128"
   },
   {
    "level": 1,
@@ -1177,7 +2145,7 @@
    "body": "gidat",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-075"
+   "id": "k1-pancasila-129"
   },
   {
    "level": 2,
@@ -1194,7 +2162,7 @@
    "body": "duur",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-076"
+   "id": "k1-pancasila-130"
   },
   {
    "level": 3,
@@ -1211,7 +2179,7 @@
    "body": "paningalan",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-077"
+   "id": "k1-pancasila-131"
   },
   {
    "level": 1,
@@ -1228,7 +2196,7 @@
    "body": "kuping",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-078"
+   "id": "k1-pancasila-132"
   },
   {
    "level": 2,
@@ -1245,7 +2213,7 @@
    "body": "cunguh",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-079"
+   "id": "k1-pancasila-133"
   },
   {
    "level": 3,
@@ -1262,7 +2230,7 @@
    "body": "pipi",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-080"
+   "id": "k1-pancasila-134"
   },
   {
    "level": 1,
@@ -1279,7 +2247,7 @@
    "body": "bibih",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-081"
+   "id": "k1-pancasila-135"
   },
   {
    "level": 2,
@@ -1296,7 +2264,7 @@
    "body": "jagut",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-082"
+   "id": "k1-pancasila-136"
   },
   {
    "level": 3,
@@ -1313,7 +2281,7 @@
    "body": "pala",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-083"
+   "id": "k1-pancasila-137"
   },
   {
    "level": 1,
@@ -1330,7 +2298,7 @@
    "body": "lima",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-084"
+   "id": "k1-pancasila-138"
   },
   {
    "level": 2,
@@ -1347,7 +2315,7 @@
    "body": "jeriji lima",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-085"
+   "id": "k1-pancasila-139"
   },
   {
    "level": 3,
@@ -1364,7 +2332,7 @@
    "body": "batis",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-086"
+   "id": "k1-pancasila-140"
   },
   {
    "level": 2,
@@ -1380,7 +2348,7 @@
    "explain": "Tubuh adalah ciptaan Tuhan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-087"
+   "id": "k1-pancasila-141"
   },
   {
    "level": 1,
@@ -1396,7 +2364,7 @@
    "explain": "Rambut, kulit, mata = ciri fisik.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-088"
+   "id": "k1-pancasila-142"
   },
   {
    "level": 1,
@@ -1414,7 +2382,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-089"
+   "id": "k1-pancasila-143"
   },
   {
    "level": 1,
@@ -1432,7 +2400,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-090"
+   "id": "k1-pancasila-144"
   },
   {
    "level": 1,
@@ -1450,7 +2418,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-091"
+   "id": "k1-pancasila-145"
   },
   {
    "level": 1,
@@ -1468,7 +2436,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-092"
+   "id": "k1-pancasila-146"
   },
   {
    "level": 1,
@@ -1484,7 +2452,7 @@
    "explain": "Hormati teman yang berbeda agama.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-093"
+   "id": "k1-pancasila-147"
   },
   {
    "level": 2,
@@ -1500,7 +2468,7 @@
    "explain": "Perbedaan disikapi dengan saling menghargai.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-094"
+   "id": "k1-pancasila-148"
   },
   {
    "level": 2,
@@ -1516,7 +2484,7 @@
    "explain": "Menghargai perbedaan → saling menyayangi.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-095"
+   "id": "k1-pancasila-149"
   },
   {
    "level": 2,
@@ -1532,7 +2500,7 @@
    "explain": "Jawa dan Batak adalah suku.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-096"
+   "id": "k1-pancasila-150"
   },
   {
    "level": 2,
@@ -1548,7 +2516,7 @@
    "explain": "Sepak bola dan mewarnai adalah kegemaran/hobi.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-097"
+   "id": "k1-pancasila-151"
   },
   {
    "level": 2,
@@ -1564,7 +2532,7 @@
    "explain": "Beda hobi → ingin saling belajar → bersama.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-098"
+   "id": "k1-pancasila-152"
   },
   {
    "level": 2,
@@ -1580,7 +2548,7 @@
    "explain": "Kecerdasan dipakai untuk membantu teman.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-099"
+   "id": "k1-pancasila-153"
   },
   {
    "level": 2,
@@ -1596,7 +2564,7 @@
    "explain": "Watak: pemberani, pemalu, periang, pendiam.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-100"
+   "id": "k1-pancasila-154"
   },
   {
    "level": 2,
@@ -1612,7 +2580,7 @@
    "explain": "Suku yang beragam memperkaya budaya Indonesia.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-101"
+   "id": "k1-pancasila-155"
   },
   {
    "level": 2,
@@ -1628,7 +2596,7 @@
    "explain": "Kanak-kanak, remaja, dewasa = umur.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-102"
+   "id": "k1-pancasila-156"
   },
   {
    "level": 3,
@@ -1644,7 +2612,7 @@
    "explain": "Setiap orang diciptakan Tuhan berbeda-beda.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-103"
+   "id": "k1-pancasila-157"
   },
   {
    "level": 3,
@@ -1660,7 +2628,7 @@
    "explain": "Jangan membeda-bedakan teman.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-104"
+   "id": "k1-pancasila-158"
   },
   {
    "level": 3,
@@ -1676,7 +2644,7 @@
    "explain": "Toleransi → damai.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-105"
+   "id": "k1-pancasila-159"
   },
   {
    "level": 3,
@@ -1692,7 +2660,7 @@
    "explain": "Tanpa toleransi → konflik.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-106"
+   "id": "k1-pancasila-160"
   },
   {
    "level": 3,
@@ -1710,7 +2678,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-107"
+   "id": "k1-pancasila-161"
   },
   {
    "level": 3,
@@ -1726,7 +2694,7 @@
    "explain": "Keragaman menjadi alat pemersatu bangsa.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-108"
+   "id": "k1-pancasila-162"
   },
   {
    "level": 3,
@@ -1742,7 +2710,7 @@
    "explain": "Nasionalisme = cinta tanah air.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-109"
+   "id": "k1-pancasila-163"
   },
   {
    "level": 3,
@@ -1758,7 +2726,7 @@
    "explain": "Saling menghargai pendapat.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-110"
+   "id": "k1-pancasila-164"
   },
   {
    "level": 2,
@@ -1774,7 +2742,7 @@
    "explain": "Suku Gayo dari Aceh.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-111"
+   "id": "k1-pancasila-165"
   },
   {
    "level": 3,
@@ -1790,7 +2758,7 @@
    "explain": "Suku Minahasa dari Sulawesi Utara.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-112"
+   "id": "k1-pancasila-166"
   },
   {
    "level": 2,
@@ -1806,7 +2774,7 @@
    "explain": "Suku Betawi dari Jakarta.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-113"
+   "id": "k1-pancasila-167"
   },
   {
    "level": 3,
@@ -1822,7 +2790,7 @@
    "explain": "Suku Osing dari Banyuwangi, Jawa Timur.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-114"
+   "id": "k1-pancasila-168"
   },
   {
    "level": 2,
@@ -1838,7 +2806,7 @@
    "explain": "Suku Loloan dari Jembrana, Bali.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-115"
+   "id": "k1-pancasila-169"
   },
   {
    "level": 2,
@@ -1854,7 +2822,7 @@
    "explain": "Budaya Betawi dari Jakarta.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-116"
+   "id": "k1-pancasila-170"
   },
   {
    "level": 3,
@@ -1872,7 +2840,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-117"
+   "id": "k1-pancasila-171"
   },
   {
    "level": 3,
@@ -1888,7 +2856,7 @@
    "explain": "Suku Loloan di Jembrana, Bali.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-118"
+   "id": "k1-pancasila-172"
   },
   {
    "level": 1,
@@ -1906,7 +2874,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-119"
+   "id": "k1-pancasila-173"
   },
   {
    "level": 1,
@@ -1922,7 +2890,7 @@
    "explain": "Aturan main hanya disampaikan secara lisan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-120"
+   "id": "k1-pancasila-174"
   },
   {
    "level": 1,
@@ -1938,7 +2906,7 @@
    "explain": "Minta izin orang tua supaya mereka tidak khawatir.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-121"
+   "id": "k1-pancasila-175"
   },
   {
    "level": 1,
@@ -1956,7 +2924,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-122"
+   "id": "k1-pancasila-176"
   },
   {
    "level": 2,
@@ -1972,7 +2940,7 @@
    "explain": "Bermain harus adil, tidak curang.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-123"
+   "id": "k1-pancasila-177"
   },
   {
    "level": 2,
@@ -1988,7 +2956,7 @@
    "explain": "Berbagi mainan = sikap bersatu.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-124"
+   "id": "k1-pancasila-178"
   },
   {
    "level": 2,
@@ -2004,7 +2972,7 @@
    "explain": "Melanggar giliran bisa membuat bertengkar.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-125"
+   "id": "k1-pancasila-179"
   },
   {
    "level": 2,
@@ -2020,7 +2988,7 @@
    "explain": "Jangan mengambil sendiri; itu kesopanan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-126"
+   "id": "k1-pancasila-180"
   },
   {
    "level": 2,
@@ -2036,7 +3004,7 @@
    "explain": "Bermain dengan sportif.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-127"
+   "id": "k1-pancasila-181"
   },
   {
    "level": 2,
@@ -2052,7 +3020,7 @@
    "explain": "Egrang dari Jawa Barat, memakai sepasang bambu.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-128"
+   "id": "k1-pancasila-182"
   },
   {
    "level": 2,
@@ -2068,7 +3036,7 @@
    "explain": "Egrang butuh keseimbangan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-129"
+   "id": "k1-pancasila-183"
   },
   {
    "level": 2,
@@ -2084,7 +3052,7 @@
    "explain": "1 bola bekel dan 6 biji bekel.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-130"
+   "id": "k1-pancasila-184"
   },
   {
    "level": 3,
@@ -2100,7 +3068,7 @@
    "explain": "2 lubang besar dan 14 lubang kecil = 16.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-131"
+   "id": "k1-pancasila-185"
   },
   {
    "level": 3,
@@ -2116,7 +3084,7 @@
    "explain": "Biji terbanyak menang.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-132"
+   "id": "k1-pancasila-186"
   },
   {
    "level": 3,
@@ -2132,7 +3100,7 @@
    "explain": "Penjaga mencari teman yang bersembunyi.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-133"
+   "id": "k1-pancasila-187"
   },
   {
    "level": 3,
@@ -2148,7 +3116,7 @@
    "explain": "Bentengan: dua kelompok mempertahankan benteng.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-134"
+   "id": "k1-pancasila-188"
   },
   {
    "level": 3,
@@ -2164,7 +3132,7 @@
    "explain": "Sentil kelereng sampai mengenai kelereng teman.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-135"
+   "id": "k1-pancasila-189"
   },
   {
    "level": 3,
@@ -2180,7 +3148,7 @@
    "explain": "Perhatikan waktu bermain.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-136"
+   "id": "k1-pancasila-190"
   },
   {
    "level": 1,
@@ -2196,7 +3164,7 @@
    "explain": "Tata tertib sekolah dibuat oleh guru.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-137"
+   "id": "k1-pancasila-191"
   },
   {
    "level": 1,
@@ -2214,7 +3182,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-138"
+   "id": "k1-pancasila-192"
   },
   {
    "level": 1,
@@ -2230,7 +3198,7 @@
    "explain": "Fasilitas sekolah harus dijaga.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-139"
+   "id": "k1-pancasila-193"
   },
   {
    "level": 1,
@@ -2246,7 +3214,7 @@
    "explain": "Jangan mencoret meja dan kursi.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-140"
+   "id": "k1-pancasila-194"
   },
   {
    "level": 2,
@@ -2262,7 +3230,7 @@
    "explain": "Terlambat → lapor guru piket.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-141"
+   "id": "k1-pancasila-195"
   },
   {
    "level": 2,
@@ -2280,7 +3248,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-142"
+   "id": "k1-pancasila-196"
   },
   {
    "level": 2,
@@ -2298,7 +3266,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-143"
+   "id": "k1-pancasila-197"
   },
   {
    "level": 3,
@@ -2316,7 +3284,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-144"
+   "id": "k1-pancasila-198"
   },
   {
    "level": 3,
@@ -2332,7 +3300,7 @@
    "explain": "Tata tertib membuat siswa disiplin.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-145"
+   "id": "k1-pancasila-199"
   },
   {
    "level": 3,
@@ -2348,7 +3316,7 @@
    "explain": "Aturan rumah dibuat orang tua; pelanggar mendapat sanksi.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-146"
+   "id": "k1-pancasila-200"
   },
   {
    "level": 1,
@@ -2360,7 +3328,7 @@
    "explain": "Perkenalan.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-147"
+   "id": "k1-pancasila-201"
   },
   {
    "level": 2,
@@ -2374,7 +3342,7 @@
    "explain": "2 besar + 14 kecil = 16.",
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-148"
+   "id": "k1-pancasila-202"
   },
   {
    "level": 3,
@@ -2390,7 +3358,7 @@
    ],
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-149"
+   "id": "k1-pancasila-203"
   },
   {
    "level": 3,
@@ -2406,7 +3374,7 @@
    ],
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-150"
+   "id": "k1-pancasila-204"
   },
   {
    "level": 3,
@@ -2426,7 +3394,7 @@
    ],
    "bab": "Bab 1 Aku dan Teman-Temanku",
    "fromSource": true,
-   "id": "k1-pancasila-151"
+   "id": "k1-pancasila-205"
   },
   {
    "level": 1,
@@ -2442,7 +3410,7 @@
    "explain": "Aturan = ketentuan yang dibuat untuk mengatur.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-152"
+   "id": "k1-pancasila-206"
   },
   {
    "level": 1,
@@ -2458,7 +3426,7 @@
    "explain": "Pelanggar aturan mendapat sanksi, BUKAN hadiah.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-153"
+   "id": "k1-pancasila-207"
   },
   {
    "level": 1,
@@ -2476,7 +3444,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-154"
+   "id": "k1-pancasila-208"
   },
   {
    "level": 1,
@@ -2494,7 +3462,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-155"
+   "id": "k1-pancasila-209"
   },
   {
    "level": 2,
@@ -2510,7 +3478,7 @@
    "explain": "Aturan membuat hidup tertib.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-156"
+   "id": "k1-pancasila-210"
   },
   {
    "level": 2,
@@ -2528,7 +3496,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-157"
+   "id": "k1-pancasila-211"
   },
   {
    "level": 2,
@@ -2544,7 +3512,7 @@
    "explain": "Aturan di rumah tidak tertulis, tetapi harus dipatuhi.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-158"
+   "id": "k1-pancasila-212"
   },
   {
    "level": 2,
@@ -2560,7 +3528,7 @@
    "explain": "Aturan berisi hak dan kewajiban.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-159"
+   "id": "k1-pancasila-213"
   },
   {
    "level": 1,
@@ -2578,7 +3546,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-160"
+   "id": "k1-pancasila-214"
   },
   {
    "level": 2,
@@ -2596,7 +3564,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-161"
+   "id": "k1-pancasila-215"
   },
   {
    "level": 3,
@@ -2614,7 +3582,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-162"
+   "id": "k1-pancasila-216"
   },
   {
    "level": 1,
@@ -2632,7 +3600,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-163"
+   "id": "k1-pancasila-217"
   },
   {
    "level": 1,
@@ -2650,7 +3618,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-164"
+   "id": "k1-pancasila-218"
   },
   {
    "level": 2,
@@ -2668,7 +3636,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-165"
+   "id": "k1-pancasila-219"
   },
   {
    "level": 3,
@@ -2686,7 +3654,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-166"
+   "id": "k1-pancasila-220"
   },
   {
    "level": 1,
@@ -2704,7 +3672,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-167"
+   "id": "k1-pancasila-221"
   },
   {
    "level": 1,
@@ -2722,7 +3690,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-168"
+   "id": "k1-pancasila-222"
   },
   {
    "level": 2,
@@ -2740,7 +3708,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-169"
+   "id": "k1-pancasila-223"
   },
   {
    "level": 3,
@@ -2758,7 +3726,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-170"
+   "id": "k1-pancasila-224"
   },
   {
    "level": 1,
@@ -2776,7 +3744,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-171"
+   "id": "k1-pancasila-225"
   },
   {
    "level": 1,
@@ -2794,7 +3762,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-172"
+   "id": "k1-pancasila-226"
   },
   {
    "level": 2,
@@ -2812,7 +3780,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-173"
+   "id": "k1-pancasila-227"
   },
   {
    "level": 3,
@@ -2830,7 +3798,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-174"
+   "id": "k1-pancasila-228"
   },
   {
    "level": 1,
@@ -2848,7 +3816,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-175"
+   "id": "k1-pancasila-229"
   },
   {
    "level": 1,
@@ -2864,7 +3832,7 @@
    "explain": "Menggosok gigi sebelum tidur = malam hari.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-176"
+   "id": "k1-pancasila-230"
   },
   {
    "level": 2,
@@ -2880,7 +3848,7 @@
    "explain": "Pulang sekolah, sepatu di rak = siang hari.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-177"
+   "id": "k1-pancasila-231"
   },
   {
    "level": 2,
@@ -2898,7 +3866,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-178"
+   "id": "k1-pancasila-232"
   },
   {
    "level": 2,
@@ -2914,7 +3882,7 @@
    "explain": "Bangun tidur sebelum matahari terbit.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-179"
+   "id": "k1-pancasila-233"
   },
   {
    "level": 2,
@@ -2932,7 +3900,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-180"
+   "id": "k1-pancasila-234"
   },
   {
    "level": 3,
@@ -2950,7 +3918,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-181"
+   "id": "k1-pancasila-235"
   },
   {
    "level": 3,
@@ -2966,7 +3934,7 @@
    "explain": "Bicara sopan: tidak kasar dan tidak bernada tinggi.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-182"
+   "id": "k1-pancasila-236"
   },
   {
    "level": 3,
@@ -2984,7 +3952,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-183"
+   "id": "k1-pancasila-237"
   },
   {
    "level": 3,
@@ -3002,7 +3970,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-184"
+   "id": "k1-pancasila-238"
   },
   {
    "level": 3,
@@ -3020,7 +3988,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-185"
+   "id": "k1-pancasila-239"
   },
   {
    "level": 1,
@@ -3036,7 +4004,7 @@
    "explain": "Manfaat aturan: tenteram, harmonis, rukun, saling menyayangi.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-186"
+   "id": "k1-pancasila-240"
   },
   {
    "level": 2,
@@ -3052,7 +4020,7 @@
    "explain": "Taat aturan → rukun, tidak bertengkar.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-187"
+   "id": "k1-pancasila-241"
   },
   {
    "level": 2,
@@ -3068,7 +4036,7 @@
    "explain": "Saudara saling membantu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-188"
+   "id": "k1-pancasila-242"
   },
   {
    "level": 2,
@@ -3084,7 +4052,7 @@
    "explain": "Membantu teman = sikap baik.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-189"
+   "id": "k1-pancasila-243"
   },
   {
    "level": 3,
@@ -3102,7 +4070,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-190"
+   "id": "k1-pancasila-244"
   },
   {
    "level": 3,
@@ -3118,7 +4086,7 @@
    "explain": "Kerjakan tugas dengan ikhlas dan bertanggung jawab.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-191"
+   "id": "k1-pancasila-245"
   },
   {
    "level": 3,
@@ -3136,7 +4104,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-192"
+   "id": "k1-pancasila-246"
   },
   {
    "level": 3,
@@ -3154,7 +4122,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-193"
+   "id": "k1-pancasila-247"
   },
   {
    "level": 3,
@@ -3172,7 +4140,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-194"
+   "id": "k1-pancasila-248"
   },
   {
    "level": 1,
@@ -3190,7 +4158,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-195"
+   "id": "k1-pancasila-249"
   },
   {
    "level": 2,
@@ -3208,7 +4176,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-196"
+   "id": "k1-pancasila-250"
   },
   {
    "level": 3,
@@ -3226,7 +4194,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-197"
+   "id": "k1-pancasila-251"
   },
   {
    "level": 1,
@@ -3244,7 +4212,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-198"
+   "id": "k1-pancasila-252"
   },
   {
    "level": 1,
@@ -3260,7 +4228,7 @@
    "explain": "Kemoceng untuk membersihkan debu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-199"
+   "id": "k1-pancasila-253"
   },
   {
    "level": 1,
@@ -3278,7 +4246,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-200"
+   "id": "k1-pancasila-254"
   },
   {
    "level": 1,
@@ -3296,7 +4264,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-201"
+   "id": "k1-pancasila-255"
   },
   {
    "level": 1,
@@ -3314,7 +4282,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-202"
+   "id": "k1-pancasila-256"
   },
   {
    "level": 2,
@@ -3330,7 +4298,7 @@
    "explain": "Pengki untuk mengumpulkan sampah hasil menyapu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-203"
+   "id": "k1-pancasila-257"
   },
   {
    "level": 2,
@@ -3346,7 +4314,7 @@
    "explain": "Debu di perabot dibersihkan dengan kemoceng.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-204"
+   "id": "k1-pancasila-258"
   },
   {
    "level": 2,
@@ -3362,7 +4330,7 @@
    "explain": "Sapu dulu, lalu basahi pel, lalu pel lantai.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-205"
+   "id": "k1-pancasila-259"
   },
   {
    "level": 2,
@@ -3378,7 +4346,7 @@
    "explain": "Lantai harus bersih dari debu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-206"
+   "id": "k1-pancasila-260"
   },
   {
    "level": 2,
@@ -3394,7 +4362,7 @@
    "explain": "Selokan rutin dibersihkan setiap minggu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-207"
+   "id": "k1-pancasila-261"
   },
   {
    "level": 2,
@@ -3410,7 +4378,7 @@
    "explain": "Supaya tidak tersumbat daun atau sampah.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-208"
+   "id": "k1-pancasila-262"
   },
   {
    "level": 2,
@@ -3426,7 +4394,7 @@
    "explain": "Kasur lembap → tumbuh jamur. Jemur kasur!",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-209"
+   "id": "k1-pancasila-263"
   },
   {
    "level": 2,
@@ -3442,7 +4410,7 @@
    "explain": "Sampah berserakan → bau dan banyak lalat.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-210"
+   "id": "k1-pancasila-264"
   },
   {
    "level": 2,
@@ -3460,7 +4428,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-211"
+   "id": "k1-pancasila-265"
   },
   {
    "level": 3,
@@ -3478,7 +4446,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-212"
+   "id": "k1-pancasila-266"
   },
   {
    "level": 3,
@@ -3494,7 +4462,7 @@
    "explain": "Semua anggota keluarga wajib menjaga kebersihan.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-213"
+   "id": "k1-pancasila-267"
   },
   {
    "level": 3,
@@ -3510,7 +4478,7 @@
    "explain": "Menjaga lingkungan = tanggung jawab bersama.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-214"
+   "id": "k1-pancasila-268"
   },
   {
    "level": 3,
@@ -3528,7 +4496,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-215"
+   "id": "k1-pancasila-269"
   },
   {
    "level": 3,
@@ -3544,7 +4512,7 @@
    "explain": "Lingkungan bersih → udara bersih.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-216"
+   "id": "k1-pancasila-270"
   },
   {
    "level": 3,
@@ -3560,7 +4528,7 @@
    "explain": "Lingkungan sehat menjauhkan penyakit.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-217"
+   "id": "k1-pancasila-271"
   },
   {
    "level": 3,
@@ -3576,7 +4544,7 @@
    "explain": "Asap pabrik → polusi udara.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-218"
+   "id": "k1-pancasila-272"
   },
   {
    "level": 3,
@@ -3592,7 +4560,7 @@
    "explain": "Lingkungan damai = nyaman.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-219"
+   "id": "k1-pancasila-273"
   },
   {
    "level": 3,
@@ -3610,7 +4578,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-220"
+   "id": "k1-pancasila-274"
   },
   {
    "level": 3,
@@ -3626,7 +4594,7 @@
    "explain": "Kerja bakti → lingkungan bersih, warga rukun.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-221"
+   "id": "k1-pancasila-275"
   },
   {
    "level": 3,
@@ -3642,7 +4610,7 @@
    "explain": "Rumah bersih → sehat dan nyaman.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-222"
+   "id": "k1-pancasila-276"
   },
   {
    "level": 1,
@@ -3660,7 +4628,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-223"
+   "id": "k1-pancasila-277"
   },
   {
    "level": 2,
@@ -3678,7 +4646,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-224"
+   "id": "k1-pancasila-278"
   },
   {
    "level": 2,
@@ -3696,7 +4664,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-225"
+   "id": "k1-pancasila-279"
   },
   {
    "level": 2,
@@ -3714,7 +4682,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-226"
+   "id": "k1-pancasila-280"
   },
   {
    "level": 3,
@@ -3730,7 +4698,7 @@
    "explain": "Melanggar aturan ada akibatnya.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-227"
+   "id": "k1-pancasila-281"
   },
   {
    "level": 1,
@@ -3742,7 +4710,7 @@
    "explain": "Kemoceng untuk debu.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-228"
+   "id": "k1-pancasila-282"
   },
   {
    "level": 2,
@@ -3754,7 +4722,7 @@
    "explain": "Membakar sampah → polusi udara.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-229"
+   "id": "k1-pancasila-283"
   },
   {
    "level": 2,
@@ -3766,7 +4734,7 @@
    "explain": "Kasur lembap → jamur.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-230"
+   "id": "k1-pancasila-284"
   },
   {
    "level": 3,
@@ -3778,7 +4746,7 @@
    "explain": "Organik dan anorganik.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-231"
+   "id": "k1-pancasila-285"
   },
   {
    "level": 3,
@@ -3790,7 +4758,7 @@
    "explain": "Aturan di rumah dibuat oleh orang tua.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-232"
+   "id": "k1-pancasila-286"
   },
   {
    "level": 1,
@@ -3808,7 +4776,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-233"
+   "id": "k1-pancasila-287"
   },
   {
    "level": 1,
@@ -3824,7 +4792,7 @@
    "explain": "Tempat bermain harus bersih.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-234"
+   "id": "k1-pancasila-288"
   },
   {
    "level": 1,
@@ -3842,7 +4810,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-235"
+   "id": "k1-pancasila-289"
   },
   {
    "level": 1,
@@ -3860,7 +4828,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-236"
+   "id": "k1-pancasila-290"
   },
   {
    "level": 2,
@@ -3876,7 +4844,7 @@
    "explain": "Bermain dengan berhati-hati.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-237"
+   "id": "k1-pancasila-291"
   },
   {
    "level": 2,
@@ -3892,7 +4860,7 @@
    "explain": "Perhatikan sekitar supaya aman.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-238"
+   "id": "k1-pancasila-292"
   },
   {
    "level": 2,
@@ -3908,7 +4876,7 @@
    "explain": "Jauhi tempat berbahaya, misalnya jalan raya, sungai, dan dekat kabel listrik.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-239"
+   "id": "k1-pancasila-293"
   },
   {
    "level": 2,
@@ -3924,7 +4892,7 @@
    "explain": "Tempat bersih → senang.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-240"
+   "id": "k1-pancasila-294"
   },
   {
    "level": 2,
@@ -3940,7 +4908,7 @@
    "explain": "Saling menghormati saat bermain.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-241"
+   "id": "k1-pancasila-295"
   },
   {
    "level": 2,
@@ -3958,7 +4926,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-242"
+   "id": "k1-pancasila-296"
   },
   {
    "level": 2,
@@ -3974,7 +4942,7 @@
    "explain": "Air dari rumah mengalir lewat selokan.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-243"
+   "id": "k1-pancasila-297"
   },
   {
    "level": 2,
@@ -3990,7 +4958,7 @@
    "explain": "Halaman disapu dengan sapu lidi.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-244"
+   "id": "k1-pancasila-298"
   },
   {
    "level": 2,
@@ -4006,7 +4974,7 @@
    "explain": "Asap sampah mencemari lingkungan.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-245"
+   "id": "k1-pancasila-299"
   },
   {
    "level": 3,
@@ -4022,7 +4990,7 @@
    "explain": "Bantu Ibu dulu, baru bermain.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-246"
+   "id": "k1-pancasila-300"
   },
   {
    "level": 3,
@@ -4038,7 +5006,7 @@
    "explain": "Bersihkan selokan secara rutin.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-247"
+   "id": "k1-pancasila-301"
   },
   {
    "level": 3,
@@ -4056,7 +5024,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-248"
+   "id": "k1-pancasila-302"
   },
   {
    "level": 1,
@@ -4068,7 +5036,7 @@
    "explain": "Bermain di tempat yang aman.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-249"
+   "id": "k1-pancasila-303"
   },
   {
    "level": 2,
@@ -4083,7 +5051,7 @@
    "explain": "Pohon menghasilkan oksigen.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-250"
+   "id": "k1-pancasila-304"
   },
   {
    "level": 2,
@@ -4097,7 +5065,7 @@
    "explain": "Selokan.",
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-251"
+   "id": "k1-pancasila-305"
   },
   {
    "level": 3,
@@ -4116,7 +5084,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-252"
+   "id": "k1-pancasila-306"
   },
   {
    "level": 3,
@@ -4135,7 +5103,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-253"
+   "id": "k1-pancasila-307"
   },
   {
    "level": 3,
@@ -4153,7 +5121,7 @@
    ],
    "bab": "Bab 2 Aku Patuh pada Aturan",
    "fromSource": true,
-   "id": "k1-pancasila-254"
+   "id": "k1-pancasila-308"
   }
  ],
  "semesters": {

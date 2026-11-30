@@ -13,6 +13,26 @@
     rectangle: '<rect x="3" y="28" width="94" height="44" rx="3"/>'
   };
   const SVGS = {
+    // rautan pensil: badan logam dengan lubang pensil dan pisau kecil
+    sharpener: '<rect x="4" y="42" width="44" height="16" fill="#FFD166" stroke="#2B2D42" stroke-width="3"/><path d="M4 50 h44" stroke="#E9B949" stroke-width="2"/>' +
+      '<path d="M48 42 L62 50 L48 58 Z" fill="#F4C49B" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/>' +
+      '<rect x="56" y="30" width="38" height="40" rx="6" fill="#4CC9F0" stroke="#2B2D42" stroke-width="3"/><path d="M62 38 L88 38" stroke="#B0BEC5" stroke-width="5"/>' +
+      '<path d="M70 74 q4 8 -2 14 M78 74 q6 6 2 14" stroke="#B5733F" stroke-width="3" fill="none" stroke-linecap="round"/>',
+    // lem: botol lem putih bertutup oranye dengan tetesan
+    glue: '<path d="M44 8 L56 8 L58 24 L42 24 Z" fill="#FF8A3D" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/><rect x="30" y="24" width="40" height="66" rx="9" fill="#fff" stroke="#2B2D42" stroke-width="3"/>' +
+      '<rect x="34" y="44" width="32" height="22" rx="3" fill="#4CC9F0"/><text x="50" y="60" text-anchor="middle" font-size="13" font-weight="bold" font-family="Arial" fill="#fff">LEM</text>' +
+      '<path d="M78 30 q4 8 0 12 q-4 -4 0 -12 Z" fill="#E3F2FD" stroke="#2B2D42" stroke-width="2"/>',
+    // CPU: kotak tegak dengan tombol power
+    cpu: '<rect x="30" y="6" width="40" height="88" rx="5" fill="#455A64" stroke="#2B2D42" stroke-width="3"/><rect x="37" y="15" width="26" height="6" rx="2" fill="#90A4AE"/><rect x="37" y="26" width="26" height="6" rx="2" fill="#90A4AE"/>' +
+      '<circle cx="50" cy="70" r="8" fill="none" stroke="#7BD389" stroke-width="3"/><path d="M50 60 v9" stroke="#7BD389" stroke-width="3" stroke-linecap="round"/>',
+    // canting batik: gagang bambu + wadah tembaga bercucuk
+    canting: '<rect x="4" y="44" width="56" height="10" rx="5" fill="#C9A227" stroke="#2B2D42" stroke-width="3" transform="rotate(-20 32 49)"/>' +
+      '<path d="M56 30 Q58 54 72 56 Q86 54 86 30 Z" fill="#D2691E" stroke="#2B2D42" stroke-width="3" stroke-linejoin="round"/><path d="M80 52 L94 70" stroke="#2B2D42" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="95" cy="74" r="3" fill="#5D4037"/>',
+    // pepaya dibelah: daging oranye dengan biji hitam
+    papaya: '<path d="M50 8 C76 8 88 40 84 66 C80 88 64 96 50 96 C36 96 20 88 16 66 C12 40 24 8 50 8 Z" fill="#7CB342" stroke="#2B2D42" stroke-width="3"/>' +
+      '<path d="M50 16 C70 16 80 42 77 64 C74 82 62 88 50 88 C38 88 26 82 23 64 C20 42 30 16 50 16 Z" fill="#FF8A3D"/>' +
+      [[46, 44], [54, 46], [48, 54], [56, 56], [50, 64], [44, 62], [54, 68], [48, 72]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="3" ry="3.6" fill="#2B2D42"/>`).join(""),
     eraser: '<g transform="rotate(-18 50 50)"><rect x="12" y="34" width="76" height="32" rx="7" fill="#F78FB3"/><path d="M52 34h29a7 7 0 0 1 7 7v18a7 7 0 0 1-7 7H52z" fill="#4CC9F0"/><rect x="12" y="34" width="76" height="32" rx="7" fill="none" stroke="#2B2D42" stroke-width="3"/></g>',
     table: '<rect x="6" y="30" width="88" height="11" rx="3" fill="#B5733F" stroke="#2B2D42" stroke-width="3"/><rect x="14" y="41" width="8" height="46" fill="#8B5A2B" stroke="#2B2D42" stroke-width="3"/><rect x="78" y="41" width="8" height="46" fill="#8B5A2B" stroke="#2B2D42" stroke-width="3"/>',
     duster: '<g transform="rotate(-28 50 50)"><rect x="46" y="48" width="8" height="48" rx="4" fill="#B5733F" stroke="#2B2D42" stroke-width="3"/>' +

@@ -375,6 +375,1058 @@
    "explain": "Roda berbentuk lingkaran (bentuk lengkung).",
    "tp": true,
    "id": "k1-matematika-024"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Lambang bilangan enam adalah …",
+   "choices": [
+    "6",
+    "3",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "Enam = 6.",
+   "lembar": true,
+   "id": "k1-matematika-025"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Barisan bilangan 10, 9, 8, 7, 6, 5 jika dihitung MAJU menjadi …",
+   "choices": [
+    "5, 6, 7, 8, 9, 10",
+    "1, 2, 3, 4, 5, 6",
+    "6, 5, 4, 3, 2, 1",
+    "10, 9, 8, 7, 6, 5"
+   ],
+   "answer": 0,
+   "explain": "Maju = dari kecil ke besar.",
+   "lembar": true,
+   "id": "k1-matematika-026"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Ada 5 bola dan 6 buku. Banyak bola … daripada buku.",
+   "choices": [
+    "lebih sedikit",
+    "lebih banyak",
+    "sama banyak",
+    "sama dengan"
+   ],
+   "answer": 0,
+   "explain": "5 lebih sedikit dari 6.",
+   "img": "⚽⚽⚽⚽⚽ 📕📕📕📕📕📕",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-027"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "10 … 8. Perbandingan yang benar adalah …",
+   "choices": [
+    "lebih dari",
+    "kurang dari",
+    "sama dengan",
+    "sebelum"
+   ],
+   "answer": 0,
+   "explain": "10 lebih besar dari 8.",
+   "lembar": true,
+   "id": "k1-matematika-028"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "5, 6, 7, … Angka yang tepat untuk melengkapi titik-titik adalah …",
+   "choices": [
+    "8",
+    "9",
+    "7",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "Sesudah 7 adalah 8.",
+   "img": "🐛",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-029"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bilangan sebelum angka 5 adalah …",
+   "choices": [
+    "4",
+    "7",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "4, 5 → sebelum 5 adalah 4.",
+   "lembar": true,
+   "id": "k1-matematika-030"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bilangan sesudah angka 7 adalah …",
+   "choices": [
+    "8",
+    "5",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "7, 8 → sesudah 7 adalah 8.",
+   "lembar": true,
+   "id": "k1-matematika-031"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Selisih bilangan 8 dan 4 adalah …",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "8 − 4 = 4.",
+   "lembar": true,
+   "id": "k1-matematika-032"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Jumlah jari pada kedua tangan kita adalah …",
+   "choices": [
+    "10",
+    "5",
+    "15",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "5 + 5 = 10.",
+   "img": "🖐️🖐️",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-033"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Pasangan bilangan: 7 dipecah menjadi 2 dan … (7 − 2 = …)",
+   "choices": [
+    "5",
+    "10",
+    "15",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "7 − 2 = 5.",
+   "lembar": true,
+   "id": "k1-matematika-034"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Lambang bilangan empat adalah …",
+   "choices": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "Empat = 4.",
+   "lembar": true,
+   "id": "k1-matematika-035"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bilangan 5, 2, 3, 4 diurutkan MAJU menjadi …",
+   "choices": [
+    "2 – 3 – 4 – 5",
+    "5 – 4 – 3 – 2",
+    "4 – 3 – 5 – 2",
+    "2 – 4 – 3 – 5"
+   ],
+   "answer": 0,
+   "explain": "Maju: dari yang paling kecil.",
+   "lembar": true,
+   "id": "k1-matematika-036"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Jumlah ayam ada … ekor.",
+   "choices": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "Hitung: 8 ekor.",
+   "img": "🐔🐔🐔🐔🐔🐔🐔🐔",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-037"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Ada 5 kue dan 3 permen. Kue … daripada permen.",
+   "choices": [
+    "lebih banyak",
+    "lebih sedikit",
+    "sama banyak",
+    "kurang"
+   ],
+   "answer": 0,
+   "explain": "5 lebih banyak dari 3.",
+   "img": "🧁🧁🧁🧁🧁 🍬🍬🍬",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-038"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kelompok hewan yang banyaknya LIMA adalah …",
+   "choices": [
+    "🐢🐢🐢🐢🐢",
+    "🐐🐐🐐🐐",
+    "🐓🐓",
+    "🐟🐟🐟🐟🐟🐟"
+   ],
+   "answer": 0,
+   "explain": "Hitung: 5 kura-kura.",
+   "lembar": true,
+   "id": "k1-matematika-039"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bilangan sebelum angka 8 adalah …",
+   "choices": [
+    "7",
+    "4",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "7, 8.",
+   "lembar": true,
+   "id": "k1-matematika-040"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bilangan sesudah angka 4 adalah …",
+   "choices": [
+    "5",
+    "7",
+    "6",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "4, 5.",
+   "lembar": true,
+   "id": "k1-matematika-041"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Aku berada di angka 9. Aku mundur tiga langkah ke kiri. Sekarang aku di angka …",
+   "choices": [
+    "6",
+    "8",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "9 − 3 = 6.",
+   "lembar": true,
+   "id": "k1-matematika-042"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pasangan bilangan: 8 = 5 + … Bilangan yang tepat adalah …",
+   "choices": [
+    "3",
+    "5",
+    "8",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "5 + 3 = 8.",
+   "lembar": true,
+   "id": "k1-matematika-043"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Operasi penjumlahan 3 + 6 dibaca …",
+   "choices": [
+    "tiga ditambah enam",
+    "tiga ditambah lima",
+    "tiga ditambah empat",
+    "tiga dikurangi enam"
+   ],
+   "answer": 0,
+   "explain": "+ dibaca ditambah.",
+   "lembar": true,
+   "id": "k1-matematika-044"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "🦆 + 🦆🦆 = … Kalimat penjumlahannya adalah …",
+   "choices": [
+    "1 + 2",
+    "1 + 1",
+    "1 + 3",
+    "2 + 2"
+   ],
+   "answer": 0,
+   "explain": "1 bebek + 2 bebek.",
+   "lembar": true,
+   "id": "k1-matematika-045"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Robin punya 3 mangga. Ibu memberi 2 mangga lagi. Mangga Robin sekarang …",
+   "choices": [
+    "🥭🥭🥭🥭🥭",
+    "🥭🥭🥭",
+    "🥭🥭🥭🥭",
+    "🥭🥭"
+   ],
+   "answer": 0,
+   "explain": "3 + 2 = 5.",
+   "lembar": true,
+   "id": "k1-matematika-046"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Aku berada di angka 6. Aku maju 4 langkah ke kanan. Sekarang aku di angka …",
+   "choices": [
+    "10",
+    "9",
+    "8",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "6 + 4 = 10.",
+   "lembar": true,
+   "id": "k1-matematika-047"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Aku berada di angka 4. Aku maju 2 langkah ke kanan. Sekarang aku di angka …",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "4 + 2 = 6.",
+   "lembar": true,
+   "id": "k1-matematika-048"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ada 4 mobil merah dan 4 mobil putih. Jumlah semua mobil …",
+   "choices": [
+    "4 + 4 = 8",
+    "4 + 3 = 8",
+    "4 + 5 = 8",
+    "4 − 4 = 0"
+   ],
+   "answer": 0,
+   "explain": "4 + 4 = 8.",
+   "img": "🚗🚗🚗🚗 🚙🚙🚙🚙",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-049"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pasangan bilangan 4 dan 3 jika digabung menjadi …",
+   "choices": [
+    "7",
+    "5",
+    "8",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "4 + 3 = 7.",
+   "lembar": true,
+   "id": "k1-matematika-050"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pasangan bilangan yang jumlahnya 8 adalah …",
+   "choices": [
+    "3 + 5",
+    "2 + 5",
+    "4 + 5",
+    "4 + 3"
+   ],
+   "answer": 0,
+   "explain": "3 + 5 = 8.",
+   "lembar": true,
+   "id": "k1-matematika-051"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ada 2 anjing cokelat dan 4 anjing putih. Banyak semua anjing ada … ekor.",
+   "choices": [
+    "6",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "2 + 4 = 6.",
+   "img": "🐕🐕 🐩🐩🐩🐩",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-052"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "🦋🦋🦋🦋 | 🦋🦋🦋🦋 Bentuk penjumlahan berulang yang sesuai adalah …",
+   "choices": [
+    "4 + 4",
+    "3 + 3",
+    "2 + 2",
+    "4 + 2"
+   ],
+   "answer": 0,
+   "explain": "Dua kelompok berisi 4.",
+   "lembar": true,
+   "id": "k1-matematika-053"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Pengurangan artinya mengambil sebagian benda sehingga jumlahnya menjadi …",
+   "choices": [
+    "berkurang",
+    "bertambah",
+    "sama banyak",
+    "dua kali"
+   ],
+   "answer": 0,
+   "explain": "Diambil → berkurang.",
+   "lembar": true,
+   "id": "k1-matematika-054"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Simbol pengurangan adalah …",
+   "choices": [
+    "−",
+    "+",
+    "=",
+    "×"
+   ],
+   "answer": 0,
+   "explain": "− dibaca dikurangi.",
+   "lembar": true,
+   "id": "k1-matematika-055"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"Lima dikurangi tiga sama dengan dua.\" Operasi pengurangan yang benar adalah …",
+   "choices": [
+    "5 − 3 = 2",
+    "5 − 2 = 3",
+    "5 − 1 = 4",
+    "5 + 3 = 8"
+   ],
+   "answer": 0,
+   "explain": "5 − 3 = 2.",
+   "lembar": true,
+   "id": "k1-matematika-056"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Hasil dari 8 − 4 adalah …",
+   "choices": [
+    "4",
+    "3",
+    "2",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "8 − 4 = 4.",
+   "lembar": true,
+   "id": "k1-matematika-057"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Aku berada di angka 10. Aku mundur 2 langkah ke kiri. Sekarang aku di angka …",
+   "choices": [
+    "8",
+    "6",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "10 − 2 = 8.",
+   "lembar": true,
+   "id": "k1-matematika-058"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "Ada 10 mangga. 4 mangga busuk. Operasi pengurangan untuk menghitung mangga yang masih baik adalah …",
+   "choices": [
+    "10 − 4 = 6",
+    "10 − 5 = 5",
+    "10 − 3 = 7",
+    "10 + 4 = 14"
+   ],
+   "answer": 0,
+   "explain": "10 − 4 = 6.",
+   "img": "🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-059"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Pasangan bilangan: 9 = 5 + … Bilangan yang tepat adalah …",
+   "choices": [
+    "4",
+    "3",
+    "2",
+    "14"
+   ],
+   "answer": 0,
+   "explain": "9 − 5 = 4.",
+   "lembar": true,
+   "id": "k1-matematika-060"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Nesya punya 7 jeruk. Dimakan ibu 1 buah. Sisa jeruk Nesya …",
+   "choices": [
+    "🍊🍊🍊🍊🍊🍊",
+    "🍊🍊🍊🍊🍊",
+    "🍊🍊🍊🍊🍊🍊🍊",
+    "🍊🍊🍊🍊🍊🍊🍊🍊"
+   ],
+   "answer": 0,
+   "explain": "7 − 1 = 6.",
+   "lembar": true,
+   "id": "k1-matematika-061"
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "8 + 2 = 10. Hubungannya dengan pengurangan adalah …",
+   "choices": [
+    "10 − 2 = 8",
+    "10 − 8 = 8",
+    "8 − 2 = 10",
+    "2 − 8 = 10"
+   ],
+   "answer": 0,
+   "explain": "Pengurangan kebalikan penjumlahan.",
+   "lembar": true,
+   "id": "k1-matematika-062"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Jika 6 + 3 = 9, maka 9 − 3 = …",
+   "choices": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "6 + 3 = 9 → 9 − 3 = 6.",
+   "lembar": true,
+   "id": "k1-matematika-063"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Nama bentuk bangun pada gambar adalah …",
+   "choices": [
+    "lingkaran",
+    "segi empat",
+    "segitiga",
+    "bintang"
+   ],
+   "answer": 0,
+   "explain": "Bentuk bulat = lingkaran.",
+   "img": "⭕",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-064"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Benda yang berbentuk segi empat adalah …",
+   "choices": [
+    "pintu",
+    "roda",
+    "tenda",
+    "bola"
+   ],
+   "answer": 0,
+   "explain": "Pintu berbentuk segi empat.",
+   "img": "🚪",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-065"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Segitiga memiliki …",
+   "choices": [
+    "3 sisi dan 3 sudut",
+    "2 sisi dan 2 sudut",
+    "4 sisi dan 4 sudut",
+    "tidak punya sudut"
+   ],
+   "answer": 0,
+   "explain": "Segitiga: 3 sisi, 3 sudut.",
+   "img": "🔺",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-066"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Rani ingin membuat matahari dengan bentuk yang bergaris lengkung dan tidak memiliki sudut. Bentuk yang tepat adalah …",
+   "choices": [
+    "lingkaran",
+    "segitiga",
+    "segi empat",
+    "persegi panjang"
+   ],
+   "answer": 0,
+   "explain": "Lingkaran tidak punya sudut.",
+   "img": "☀️",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-067"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Benda yang berwarna merah adalah …",
+   "choices": [
+    "🍎🍅",
+    "🍊🍌",
+    "🥕🍆",
+    "🥦🥒"
+   ],
+   "answer": 0,
+   "explain": "Apel dan tomat merah.",
+   "lembar": true,
+   "id": "k1-matematika-068"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "1) Bola  2) Kelereng  3) Buku\nBenda yang berbentuk bulat adalah …",
+   "choices": [
+    "1 dan 2",
+    "2 dan 3",
+    "1 dan 3",
+    "hanya 3"
+   ],
+   "answer": 0,
+   "explain": "Buku berbentuk segi empat.",
+   "lembar": true,
+   "id": "k1-matematika-069"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "🟨 🔺 🟦 Beni mengelompokkan benda berdasarkan BENTUK. Yang dikelompokkan bersama adalah …",
+   "choices": [
+    "segi empat kuning dan segi empat biru",
+    "segi empat kuning dan segitiga merah",
+    "segitiga merah dan segi empat biru",
+    "semua berbeda kelompok"
+   ],
+   "answer": 0,
+   "explain": "Keduanya segi empat.",
+   "lembar": true,
+   "id": "k1-matematika-070"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Rina menyatukan 2 segitiga sehingga membentuk gambar rumah. Kegiatan Rina disebut …",
+   "choices": [
+    "menyusun bentuk",
+    "mengelompokkan benda",
+    "mengurai bentuk",
+    "mengurangi bentuk"
+   ],
+   "answer": 0,
+   "explain": "Menyatukan = menyusun.",
+   "lembar": true,
+   "id": "k1-matematika-071"
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Budi memotong sebuah segi empat menjadi 2 segitiga. Kegiatan Budi disebut …",
+   "choices": [
+    "mengurai bentuk",
+    "mengelompokkan benda",
+    "menyusun bentuk",
+    "menjumlahkan bentuk"
+   ],
+   "answer": 0,
+   "explain": "Memecah = mengurai.",
+   "lembar": true,
+   "id": "k1-matematika-072"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bangunan pada gambar terbentuk dari …",
+   "choices": [
+    "segitiga dan segi empat",
+    "segitiga dan lingkaran",
+    "segi empat dan lingkaran",
+    "dua lingkaran"
+   ],
+   "answer": 0,
+   "explain": "Atap segitiga, badan segi empat.",
+   "img": "🏠",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-073"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "type": "input",
+   "q": "Bangun yang memiliki 3 sisi lurus disebut …",
+   "answer": "segitiga",
+   "accept": [
+    "segi tiga"
+   ],
+   "explain": "Segitiga.",
+   "lembar": true,
+   "id": "k1-matematika-074"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "type": "input",
+   "q": "Bentuk roda sepeda adalah …",
+   "answer": "lingkaran",
+   "accept": [],
+   "explain": "Roda = lingkaran.",
+   "img": "🛞",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-075"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Bentuk dari buku dan pintu adalah …",
+   "answer": "segi empat",
+   "accept": [
+    "persegi panjang",
+    "persegi",
+    "segiempat"
+   ],
+   "explain": "Segi empat.",
+   "lembar": true,
+   "id": "k1-matematika-076"
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Apel merah dan tomat merah dapat dikelompokkan berdasarkan …",
+   "answer": "warna",
+   "accept": [],
+   "explain": "Sama-sama merah.",
+   "lembar": true,
+   "id": "k1-matematika-077"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Banyak ayam pada gambar ada … ekor.",
+   "answer": "5",
+   "accept": [
+    "lima"
+   ],
+   "explain": "5 ekor.",
+   "img": "🐔🐔🐔🐔🐔",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-078"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Lambang bilangan 8 dibaca …",
+   "answer": "delapan",
+   "accept": [],
+   "explain": "8 = delapan.",
+   "lembar": true,
+   "id": "k1-matematika-079"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Sembilan, lambang bilangannya …",
+   "answer": "9",
+   "accept": [],
+   "explain": "Sembilan = 9.",
+   "lembar": true,
+   "id": "k1-matematika-080"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "Satu angka sebelum angka 7 adalah …",
+   "answer": "6",
+   "accept": [],
+   "explain": "6, 7.",
+   "lembar": true,
+   "id": "k1-matematika-081"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "type": "input",
+   "q": "1, 2, 3, 4, …, 6. Angka yang tepat untuk mengisi titik-titik adalah …",
+   "answer": "5",
+   "accept": [],
+   "explain": "4, 5, 6.",
+   "lembar": true,
+   "id": "k1-matematika-082"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Menghitung mundur dimulai dari angka yang paling …",
+   "answer": "besar",
+   "accept": [],
+   "explain": "10, 9, 8 … dari yang besar.",
+   "lembar": true,
+   "id": "k1-matematika-083"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "10, 9, 8, …, 6. Angka yang tepat untuk mengisi titik-titik adalah …",
+   "answer": "7",
+   "accept": [],
+   "explain": "Mundur: 8, 7, 6.",
+   "lembar": true,
+   "id": "k1-matematika-084"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Ada 6 burung dan 8 kelinci. Jumlah burung lebih … dari kelinci.",
+   "answer": "sedikit",
+   "accept": [],
+   "explain": "6 lebih sedikit dari 8.",
+   "img": "🐦🐦🐦🐦🐦🐦 🐇🐇🐇🐇🐇🐇🐇🐇",
+   "imgSpeak": "",
+   "lembar": true,
+   "id": "k1-matematika-085"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "type": "input",
+   "q": "Putu punya 6 kelereng, Made punya 6 kelereng. Kelereng Putu … dengan kelereng Made.",
+   "answer": "sama banyak",
+   "accept": [
+    "sama"
+   ],
+   "explain": "6 = 6.",
+   "lembar": true,
+   "id": "k1-matematika-086"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Aku berada di angka 10. Aku mundur 3 langkah. Sekarang aku di angka …",
+   "answer": "7",
+   "accept": [],
+   "explain": "10 − 3 = 7.",
+   "lembar": true,
+   "id": "k1-matematika-087"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 2, maju 3 langkah. 2 + 3 = …",
+   "answer": "5",
+   "accept": [],
+   "explain": "2 maju 3 langkah → 5.",
+   "lembar": true,
+   "id": "k1-matematika-088"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 3, maju 1 langkah. 3 + 1 = …",
+   "answer": "4",
+   "accept": [],
+   "explain": "3 maju 1 langkah → 4.",
+   "lembar": true,
+   "id": "k1-matematika-089"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 1, maju 8 langkah. 1 + 8 = …",
+   "answer": "9",
+   "accept": [],
+   "explain": "1 maju 8 langkah → 9.",
+   "lembar": true,
+   "id": "k1-matematika-090"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 5, maju 5 langkah. 5 + 5 = …",
+   "answer": "10",
+   "accept": [],
+   "explain": "5 maju 5 langkah → 10.",
+   "lembar": true,
+   "id": "k1-matematika-091"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 4, maju 2 langkah. 4 + 2 = …",
+   "answer": "6",
+   "accept": [],
+   "explain": "4 maju 2 langkah → 6.",
+   "lembar": true,
+   "id": "k1-matematika-092"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Pakai garis bilangan: mulai di 3, maju 4 langkah. 3 + 4 = …",
+   "answer": "7",
+   "accept": [],
+   "explain": "3 maju 4 langkah → 7.",
+   "lembar": true,
+   "id": "k1-matematika-093"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Siti memiliki 3 buah apel. Ibu memberikan 2 buah apel lagi. Berapa jumlah apel semuanya?",
+   "answer": "5",
+   "accept": [],
+   "explain": "Kalimat matematika: 3 + 2 = 5.",
+   "lembar": true,
+   "id": "k1-matematika-094"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Beni mempunyai 4 bola. Ayah membelikan 3 bola lagi. Berapa jumlah bola semuanya?",
+   "answer": "7",
+   "accept": [],
+   "explain": "Kalimat matematika: 4 + 3 = 7.",
+   "lembar": true,
+   "id": "k1-matematika-095"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Ibu memetik 3 buah tomat. Dini memetik 4 buah tomat. Berapa jumlah tomat semuanya?",
+   "answer": "7",
+   "accept": [],
+   "explain": "Kalimat matematika: 3 + 4 = 7.",
+   "lembar": true,
+   "id": "k1-matematika-096"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Raka memiliki 3 kelereng. Ia mendapat 5 kelereng dari kakaknya. Berapa jumlah kelereng semuanya?",
+   "answer": "8",
+   "accept": [],
+   "explain": "Kalimat matematika: 3 + 5 = 8.",
+   "lembar": true,
+   "id": "k1-matematika-097"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Bagas mempunyai 3 bola. Ayah membelikan 6 bola lagi. Berapa jumlah bola semuanya?",
+   "answer": "9",
+   "accept": [],
+   "explain": "Kalimat matematika: 3 + 6 = 9.",
+   "lembar": true,
+   "id": "k1-matematika-098"
   }
  ],
  "chGenerators": {

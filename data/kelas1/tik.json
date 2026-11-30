@@ -888,6 +888,983 @@
   },
   {
    "level": 1,
+   "ch": 5,
+   "q": "Cara berpikir yang terstruktur dan logis disebut …",
+   "choices": [
+    "berpikir komputasional",
+    "pola",
+    "data",
+    "mengacak"
+   ],
+   "answer": 0,
+   "explain": "Berpikir komputasional = berpikir runtut dan logis.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-059"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Sekumpulan informasi disebut …",
+   "choices": [
+    "data",
+    "pola",
+    "algoritma",
+    "monitor"
+   ],
+   "answer": 0,
+   "explain": "Data = kumpulan informasi/keterangan.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-060"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Urutan langkah-langkah untuk menyelesaikan suatu masalah disebut …",
+   "choices": [
+    "algoritma",
+    "mengurutkan",
+    "mengelompokkan",
+    "pola"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-061"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Mandi pagi adalah tugas besar. Salah satu tugas kecil dari mandi pagi adalah …",
+   "choices": [
+    "menggosok gigi",
+    "memakai sepatu",
+    "bermain bola",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Tugas besar diurai menjadi tugas kecil.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-062"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Sesuatu yang bentuk atau warnanya berulang dengan teratur disebut …",
+   "choices": [
+    "pola",
+    "algoritma",
+    "data",
+    "berpikir komputasional"
+   ],
+   "answer": 0,
+   "explain": "Pola = berulang teratur.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-063"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "1 – 2 – 3 – 4 – 5. Angka disusun dengan rapi. Ini contoh …",
+   "choices": [
+    "mengurutkan data",
+    "mengacak data",
+    "membandingkan data",
+    "membuang data"
+   ],
+   "answer": 0,
+   "explain": "Disusun dari kecil ke besar = mengurutkan.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-064"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Edo ingin membuat teh manis.\n1. Tuang air panas\n2. Ambil gelas\n3. Masukkan gula\nUrutan algoritma yang benar adalah …",
+   "choices": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Ambil gelas, masukkan gula, tuang air panas.",
+   "img": "🍵",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-065"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bola Dio 🏀 besar, bola Tia ⚽ kecil. Perbedaannya adalah …",
+   "choices": [
+    "Bola Dio lebih besar daripada bola Tia.",
+    "Bola Dio lebih kecil daripada bola Tia.",
+    "Bola Dio sama besar dengan bola Tia.",
+    "Bola Tia lebih besar daripada bola Dio."
+   ],
+   "answer": 0,
+   "explain": "Membandingkan ukuran.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-066"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Buku Made 📚 (1 tumpuk), buku Putu 📚📚 (2 tumpuk). Perbedaannya adalah …",
+   "choices": [
+    "Buku Made lebih sedikit daripada buku Putu.",
+    "Buku Made lebih banyak daripada buku Putu.",
+    "Buku Made sama banyak dengan buku Putu.",
+    "Buku Putu lebih sedikit daripada buku Made."
+   ],
+   "answer": 0,
+   "explain": "1 lebih sedikit dari 2.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-067"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Menemukan perbedaan dari beberapa data disebut …",
+   "choices": [
+    "membandingkan data",
+    "mengelompokkan data",
+    "mengurutkan data",
+    "menghapus data"
+   ],
+   "answer": 0,
+   "explain": "Mencari beda = membandingkan.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-068"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Memisahkan data menurut kesamaannya disebut …",
+   "choices": [
+    "mengelompokkan data",
+    "mengurutkan data",
+    "membandingkan data",
+    "mengacak data"
+   ],
+   "answer": 0,
+   "explain": "Yang sama dikumpulkan = mengelompokkan.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-069"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Kelompok benda yang digunakan untuk belajar adalah …",
+   "choices": [
+    "buku, pensil, penghapus",
+    "piring, sendok, garpu",
+    "baju, celana, topi",
+    "sapu, ember, pel"
+   ],
+   "answer": 0,
+   "explain": "Alat belajar = alat tulis.",
+   "img": "📚✏️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-070"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bilangan 1, 3, 2 diurutkan dari yang paling kecil menjadi …",
+   "choices": [
+    "1, 2, 3",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "answer": 0,
+   "explain": "Kecil ke besar.",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-071"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bus A besar, bus B kecil, bus C sedang. Urutan dari yang TERBESAR ke terkecil adalah …",
+   "choices": [
+    "A – C – B",
+    "B – C – A",
+    "B – A – C",
+    "C – A – B"
+   ],
+   "answer": 0,
+   "explain": "Besar (A), sedang (C), kecil (B).",
+   "img": "🚌",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-072"
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Adi mau memakai sepatu.\n1. Masukkan kaki ke dalam sepatu\n2. Pakai kaus kaki yang bersih\n3. Ikat tali sepatu\nUrutan yang benar adalah …",
+   "choices": [
+    "2 – 1 – 3",
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Kaus kaki dulu, lalu sepatu, lalu ikat tali.",
+   "img": "👟",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-073"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Lani menaruh semua krayon ungu di kotak A dan semua krayon biru di kotak B. Lani sedang … warnanya.",
+   "choices": [
+    "mengelompokkan",
+    "membuang",
+    "mengacak",
+    "mewarnai"
+   ],
+   "answer": 0,
+   "explain": "Dipisah menurut warna = mengelompokkan.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-074"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "⭐ ⭐ ⭐ … Bentuk untuk melengkapi pola adalah …",
+   "choices": [
+    "⭐",
+    "🔵",
+    "🖤",
+    "🔺"
+   ],
+   "answer": 0,
+   "explain": "Polanya bintang terus.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-075"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Saat ada tugas besar seperti membersihkan rumah, agar terasa ringan kita …",
+   "choices": [
+    "mengurai tugas menjadi tugas-tugas kecil",
+    "menangis",
+    "membiarkannya saja",
+    "menyuruh adik semuanya"
+   ],
+   "answer": 0,
+   "explain": "Tugas besar dipecah jadi tugas kecil.",
+   "img": "🧹",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-076"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "A – B – C – D – E. Huruf disusun dengan rapi. Ini contoh …",
+   "choices": [
+    "mengurutkan data",
+    "mengacak data",
+    "membandingkan data",
+    "menghapus data"
+   ],
+   "answer": 0,
+   "explain": "Urut sesuai abjad.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-077"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Pepaya, pisang, wortel. Yang BUKAN buah-buahan adalah …",
+   "choices": [
+    "wortel",
+    "pepaya",
+    "pisang",
+    "semuanya buah"
+   ],
+   "answer": 0,
+   "explain": "Wortel adalah sayuran.",
+   "img": "🥕",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-078"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Merapikan kamar diurai menjadi tugas kecil. Yang termasuk tugas kecilnya adalah …",
+   "choices": [
+    "memasukkan mainan ke kotak",
+    "menonton TV",
+    "tidur siang",
+    "bermain di luar"
+   ],
+   "answer": 0,
+   "explain": "Tugas kecil: memasukkan mainan, menyapu, merapikan buku.",
+   "img": "🧸📦",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-079"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Mencuci tangan: urutan pertama yang benar adalah …",
+   "choices": [
+    "menggunakan sabun pada telapak tangan",
+    "mengeringkan tangan",
+    "membilas tangan",
+    "menggosok punggung tangan"
+   ],
+   "answer": 0,
+   "explain": "Sabun dulu, gosok, bilas, lalu keringkan.",
+   "img": "🧼",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-080"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ban sepeda berbentuk … ",
+   "choices": [
+    "lingkaran",
+    "segitiga",
+    "persegi",
+    "persegi panjang"
+   ],
+   "answer": 0,
+   "explain": "Ban = lingkaran.",
+   "img": "🚲",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-081"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Potongan pizza berbentuk …",
+   "choices": [
+    "segitiga",
+    "lingkaran",
+    "persegi",
+    "oval"
+   ],
+   "answer": 0,
+   "explain": "Potongan pizza = segitiga.",
+   "img": "🍕",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-082"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Telur berbentuk …",
+   "choices": [
+    "oval",
+    "segitiga",
+    "persegi",
+    "persegi panjang"
+   ],
+   "answer": 0,
+   "explain": "Telur lonjong = oval.",
+   "img": "🥚",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-083"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Pintu dan jendela berbentuk …",
+   "choices": [
+    "persegi panjang",
+    "lingkaran",
+    "segitiga",
+    "oval"
+   ],
+   "answer": 0,
+   "explain": "Pintu = persegi panjang.",
+   "img": "🚪",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-084"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Ada 5 es krim di kiri dan 3 es krim di kanan. Yang kiri lebih …",
+   "choices": [
+    "banyak",
+    "sedikit",
+    "kecil",
+    "sama"
+   ],
+   "answer": 0,
+   "explain": "5 lebih banyak dari 3.",
+   "img": "🍦🍦🍦🍦🍦 🍦🍦🍦",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-085"
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Ada 6 ikan di kiri dan 6 ikan di kanan. Banyaknya …",
+   "choices": [
+    "sama",
+    "lebih banyak",
+    "lebih sedikit",
+    "kurang"
+   ],
+   "answer": 0,
+   "explain": "6 = 6.",
+   "img": "🐟🐟🐟🐟🐟🐟 🐟🐟🐟🐟🐟🐟",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-086"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "6, 1, 3, 2 diurutkan dari yang terkecil menjadi …",
+   "choices": [
+    "1, 2, 3, 6",
+    "6, 3, 2, 1",
+    "1, 3, 2, 6",
+    "2, 1, 3, 6"
+   ],
+   "answer": 0,
+   "explain": "Kecil ke besar.",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-087"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "7, 10, 8, 6 diurutkan dari yang terbesar menjadi …",
+   "choices": [
+    "10, 8, 7, 6",
+    "6, 7, 8, 10",
+    "10, 7, 8, 6",
+    "8, 10, 7, 6"
+   ],
+   "answer": 0,
+   "explain": "Besar ke kecil.",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-088"
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "a, b, c, …, e. Huruf yang hilang adalah …",
+   "choices": [
+    "d",
+    "f",
+    "g",
+    "b"
+   ],
+   "answer": 0,
+   "explain": "a b c d e.",
+   "lembar": true,
+   "bab": "Bab 5 Data, Pola & Algoritma",
+   "fromSource": true,
+   "id": "k1-tik-089"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "TIK adalah singkatan dari …",
+   "choices": [
+    "Teknologi Informasi dan Komunikasi",
+    "Central Processing Unit",
+    "Tetikus Komputer",
+    "Tombol Internet Komputer"
+   ],
+   "answer": 0,
+   "explain": "TIK = Teknologi Informasi dan Komunikasi.",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-090"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cara kita berbicara dan saling bertegur sapa dengan teman disebut …",
+   "choices": [
+    "komunikasi",
+    "menghitung",
+    "mengurutkan",
+    "menggambar"
+   ],
+   "answer": 0,
+   "explain": "Berbicara = berkomunikasi.",
+   "img": "🗣️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-091"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Asap api dan daun lontar adalah contoh alat komunikasi …",
+   "choices": [
+    "tradisional",
+    "baru",
+    "modern",
+    "listrik"
+   ],
+   "answer": 0,
+   "explain": "Cara lama = tradisional.",
+   "img": "🔥💨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-092"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Agar alat komunikasi modern bisa menyala, kita membutuhkan …",
+   "choices": [
+    "listrik",
+    "api",
+    "air",
+    "angin"
+   ],
+   "answer": 0,
+   "explain": "HP, komputer butuh listrik/baterai.",
+   "img": "🔌",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-093"
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Budi ingin mengirim pesan tertulis kepada nenek yang tinggal jauh. Ia punya kentongan dan telepon genggam. Alat yang sebaiknya dipakai …",
+   "choices": [
+    "telepon genggam, karena bisa mengirim pesan tertulis jarak jauh",
+    "kentongan, karena untuk memberi tanda",
+    "keduanya, karena fungsinya sama",
+    "tidak ada yang bisa"
+   ],
+   "answer": 0,
+   "explain": "HP bisa mengirim pesan tertulis.",
+   "img": "📱",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-094"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar disebut …",
+   "choices": [
+    "keyboard",
+    "monitor",
+    "mouse",
+    "CPU"
+   ],
+   "answer": 0,
+   "explain": "Itu keyboard (papan ketik).",
+   "img": "⌨️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-095"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ayu menyalakan komputer:\n1. Tekan tombol power CPU\n2. Colokkan kabel ke listrik\n3. Tekan tombol power monitor\n4. Tunggu sampai menyala\nKomputer belum menyala. Apa yang salah?",
+   "choices": [
+    "Kabel harus dicolok ke listrik sebelum tombol power CPU ditekan.",
+    "Tombol monitor ditekan sebelum CPU.",
+    "Monitor harus dinyalakan paling awal.",
+    "Tidak ada yang salah."
+   ],
+   "answer": 0,
+   "explain": "Colokkan kabel dulu, baru tekan power.",
+   "img": "🔌🖥️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-096"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Orang yang sedang menggunakan komputer disebut …",
+   "choices": [
+    "brainware",
+    "hardware",
+    "software",
+    "keyboard"
+   ],
+   "answer": 0,
+   "explain": "Brainware = pengguna komputer.",
+   "img": "🧑‍💻",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-097"
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Jika kabel langsung dicabut saat komputer menyala, komputer bisa …",
+   "choices": [
+    "rusak",
+    "senang",
+    "sehat",
+    "lebih cepat"
+   ],
+   "answer": 0,
+   "explain": "Matikan komputer dengan benar dulu.",
+   "lembar": true,
+   "bab": "Bab 4 Aturan Memakai Komputer",
+   "fromSource": true,
+   "id": "k1-tik-098"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Saat mouse digeser, kursor ikut bergerak. Kursor berbentuk gambar …",
+   "choices": [
+    "panah",
+    "bintang",
+    "kotak",
+    "bulan"
+   ],
+   "answer": 0,
+   "explain": "Kursor mouse = panah.",
+   "img": "🖱️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Mouse & Keyboard",
+   "fromSource": true,
+   "id": "k1-tik-099"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Bagian komputer yang menampilkan gambar dan tulisan adalah …",
+   "choices": [
+    "monitor",
+    "mouse",
+    "keyboard",
+    "CPU"
+   ],
+   "answer": 0,
+   "explain": "Monitor = layar.",
+   "img": "🖥️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-100"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar disebut …",
+   "choices": [
+    "mouse",
+    "keyboard",
+    "monitor",
+    "speaker"
+   ],
+   "answer": 0,
+   "explain": "Mouse (tetikus).",
+   "img": "🖱️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-101"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kotak tempat \"otak\" komputer yang punya tombol power disebut …",
+   "choices": [
+    "CPU",
+    "monitor",
+    "mouse",
+    "keyboard"
+   ],
+   "answer": 0,
+   "explain": "CPU = otak komputer.",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-102"
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Urutan menyalakan komputer yang benar adalah …",
+   "choices": [
+    "colok kabel → power CPU → power monitor → tunggu menyala",
+    "power monitor → colok kabel → tunggu → power CPU",
+    "tunggu menyala → colok kabel → power CPU → power monitor",
+    "power CPU → tunggu → colok kabel → power monitor"
+   ],
+   "answer": 0,
+   "explain": "Kabel listrik dulu, lalu CPU, monitor, tunggu.",
+   "lembar": true,
+   "bab": "Bab 2 Bagian-Bagian Komputer",
+   "fromSource": true,
+   "id": "k1-tik-103"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kentongan termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Kentongan = TIK tradisional.",
+   "img": "🪘",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-104"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Terompet termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Terompet = TIK tradisional.",
+   "img": "📯",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-105"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Surat termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Surat = TIK tradisional.",
+   "img": "✉️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-106"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Asap api termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Asap api = TIK tradisional.",
+   "img": "🔥💨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-107"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Telepon termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Telepon = TIK modern.",
+   "img": "☎️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-108"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Komputer termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Komputer = TIK modern.",
+   "img": "🖥️",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-109"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Laptop termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Laptop = TIK modern.",
+   "img": "💻",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-110"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Radio termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Radio = TIK modern.",
+   "img": "📻",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Mengenal Komputer & Gawai",
+   "fromSource": true,
+   "id": "k1-tik-111"
+  },
+  {
+   "level": 1,
    "ch": 1,
    "q": "Alat komunikasi tradisional di Bali yang dipukul untuk memberi tanda adalah …",
    "choices": [
@@ -900,7 +1877,7 @@
    "explain": "Kulkul/kentongan adalah alat komunikasi tradisional.",
    "bab": "Bab 1 Mengenal Komputer & Gawai",
    "fromSource": true,
-   "id": "k1-tik-059"
+   "id": "k1-tik-112"
   },
   {
    "level": 1,
@@ -918,7 +1895,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Mengenal Komputer & Gawai",
    "fromSource": true,
-   "id": "k1-tik-060"
+   "id": "k1-tik-113"
   },
   {
    "level": 2,
@@ -934,7 +1911,7 @@
    "explain": "Pesan di HP lebih cepat.",
    "bab": "Bab 1 Mengenal Komputer & Gawai",
    "fromSource": true,
-   "id": "k1-tik-061"
+   "id": "k1-tik-114"
   },
   {
    "level": 2,
@@ -950,7 +1927,7 @@
    "explain": "Pesan HP sampai dalam hitungan detik.",
    "bab": "Bab 1 Mengenal Komputer & Gawai",
    "fromSource": true,
-   "id": "k1-tik-062"
+   "id": "k1-tik-115"
   },
   {
    "level": 3,
@@ -966,7 +1943,7 @@
    "explain": "Kentongan dan surat adalah cara lama berkomunikasi.",
    "bab": "Bab 1 Mengenal Komputer & Gawai",
    "fromSource": true,
-   "id": "k1-tik-063"
+   "id": "k1-tik-116"
   },
   {
    "level": 1,
@@ -983,7 +1960,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-064"
+   "id": "k1-tik-117"
   },
   {
    "level": 1,
@@ -999,7 +1976,7 @@
    "explain": "Polanya merah, biru, merah, biru …",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-065"
+   "id": "k1-tik-118"
   },
   {
    "level": 2,
@@ -1015,7 +1992,7 @@
    "explain": "Polanya bintang, bulan, bintang, bulan …",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-066"
+   "id": "k1-tik-119"
   },
   {
    "level": 2,
@@ -1032,7 +2009,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-067"
+   "id": "k1-tik-120"
   },
   {
    "level": 2,
@@ -1049,7 +2026,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-068"
+   "id": "k1-tik-121"
   },
   {
    "level": 3,
@@ -1065,7 +2042,7 @@
    "explain": "Algoritma = urutan langkah.",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-069"
+   "id": "k1-tik-122"
   },
   {
    "level": 3,
@@ -1081,7 +2058,7 @@
    "explain": "Polanya merah, merah, biru.",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-070"
+   "id": "k1-tik-123"
   },
   {
    "level": 3,
@@ -1098,7 +2075,7 @@
    "choiceLang": "id",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-071"
+   "id": "k1-tik-124"
   },
   {
    "level": 2,
@@ -1112,7 +2089,7 @@
    "explain": "Polanya segitiga, lingkaran.",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-072"
+   "id": "k1-tik-125"
   },
   {
    "level": 3,
@@ -1124,7 +2101,7 @@
    "explain": "Algoritma.",
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-073"
+   "id": "k1-tik-126"
   },
   {
    "level": 3,
@@ -1141,7 +2118,7 @@
    ],
    "bab": "Bab 5 Data, Pola & Algoritma",
    "fromSource": true,
-   "id": "k1-tik-074"
+   "id": "k1-tik-127"
   }
  ],
  "semesters": {

@@ -670,6 +670,403 @@
    "id": "k1-agama_hindu-044"
   },
   {
+   "level": 2,
+   "ch": 2,
+   "q": "Contoh perilaku menyayangi manusia dan diri sendiri adalah …",
+   "choices": [
+    "rukun dengan teman",
+    "merawat tanaman",
+    "memberi makan hewan",
+    "menyiram bunga"
+   ],
+   "answer": 0,
+   "explain": "Menyayangi sesama manusia = rukun.",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-045"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Gambar berikut menyayangi ciptaan Sang Hyang Widhi, KECUALI …",
+   "choices": [
+    "👦🤜👦 berkelahi",
+    "👧🐈 menyayangi kucing",
+    "🧒🌳💧 menyiram pohon",
+    "👦🍚🐈 memberi makan hewan"
+   ],
+   "answer": 0,
+   "explain": "Berkelahi tidak menyayangi sesama.",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-046"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Cara menyayangi manusia dan diri sendiri yaitu …",
+   "choices": [
+    "saling menghormati",
+    "saling mengejek",
+    "berkelahi",
+    "berbohong"
+   ],
+   "answer": 0,
+   "explain": "Saling menghormati.",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-047"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Batu termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "benda mati",
+    "hewan",
+    "tumbuhan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Batu = benda mati.",
+   "img": "🪨",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-048"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikan termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "hewan",
+    "benda mati",
+    "tumbuhan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Ikan = hewan.",
+   "img": "🐠",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-049"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Pohon termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "tumbuhan",
+    "benda mati",
+    "hewan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Pohon = tumbuhan.",
+   "img": "🌳",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-050"
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Anak termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "manusia",
+    "benda mati",
+    "hewan",
+    "tumbuhan"
+   ],
+   "answer": 0,
+   "explain": "Anak = manusia.",
+   "img": "🧒",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-051"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menginjak tanaman\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🦶🌱",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-052"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menangkap kupu-kupu sembarangan\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🥅🦋",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-053"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Memetik bunga sembarangan\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👧✋🌺",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-054"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Merusak pohon\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🪓🌳",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-055"
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menjaga kebersihan lingkungan\" termasuk sikap …",
+   "choices": [
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👧🧹",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
+   "fromSource": true,
+   "id": "k1-agama_hindu-056"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tokoh Ramayana berkulit biru yang membawa busur panah adalah …",
+   "choices": [
+    "Sang Rama",
+    "Rahwana",
+    "Hanoman",
+    "Laksmana"
+   ],
+   "answer": 0,
+   "explain": "Rama digambarkan berkulit biru dengan busur.",
+   "img": "🏹",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Cerita Ramayana",
+   "fromSource": true,
+   "id": "k1-agama_hindu-057"
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tokoh Ramayana yang berkepala sepuluh adalah …",
+   "choices": [
+    "Rahwana",
+    "Rama",
+    "Sita",
+    "Hanoman"
+   ],
+   "answer": 0,
+   "explain": "Rahwana = Dasamuka (sepuluh kepala).",
+   "img": "👹",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 1 Cerita Ramayana",
+   "fromSource": true,
+   "id": "k1-agama_hindu-058"
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Tokoh Rama, Sita, dan Hanoman memiliki sifat …",
+   "choices": [
+    "baik",
+    "tidak baik",
+    "jahat",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Mereka teladan dharma.",
+   "lembar": true,
+   "bab": "Bab 1 Cerita Ramayana",
+   "fromSource": true,
+   "id": "k1-agama_hindu-059"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengucapkan kata terima kasih termasuk bagian Tri Kaya Parisudha …",
+   "choices": [
+    "Wacika",
+    "Manacika",
+    "Kayika",
+    "Moha"
+   ],
+   "answer": 0,
+   "explain": "Ucapan baik = Wacika.",
+   "img": "🤝💬",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-060"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Belajar dengan rajin termasuk bagian Tri Kaya Parisudha …",
+   "choices": [
+    "Kayika",
+    "Manacika",
+    "Wacika",
+    "Mada"
+   ],
+   "answer": 0,
+   "explain": "Perbuatan baik = Kayika.",
+   "img": "📖",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-061"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Berbicara kasar dan berpikir negatif TIDAK termasuk …",
+   "choices": [
+    "Tri Kaya Parisudha",
+    "Tri Mala",
+    "perbuatan buruk",
+    "Asubha Karma"
+   ],
+   "answer": 0,
+   "explain": "Itu perilaku yang harus dihindari.",
+   "img": "🗣️💢",
+   "imgSpeak": "",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-062"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Menonton TV sepanjang hari termasuk Tri Kaya Parisudha atau bukan?",
+   "choices": [
+    "bukan",
+    "ya, Manacika",
+    "ya, Wacika",
+    "ya, Kayika"
+   ],
+   "answer": 0,
+   "explain": "Itu bukan contoh perilaku yang disucikan.",
+   "img": "📺",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-063"
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Asubha Karma artinya perbuatan …",
+   "answer": "buruk",
+   "accept": [
+    "tidak baik",
+    "yang buruk",
+    "jahat"
+   ],
+   "explain": "Asubha = buruk.",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-064"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Menolong teman yang terjatuh contoh perilaku … Parisudha.",
+   "answer": "Kayika",
+   "accept": [],
+   "explain": "Kayika = perbuatan baik.",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-065"
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Mengucapkan salam \"Om Swastyastu\" contoh perilaku … Parisudha.",
+   "answer": "Wacika",
+   "accept": [],
+   "explain": "Wacika = ucapan baik.",
+   "lembar": true,
+   "bab": "Bab 3 Subha dan Asubha Karma",
+   "fromSource": true,
+   "id": "k1-agama_hindu-066"
+  },
+  {
    "level": 1,
    "ch": 3,
    "q": "Karma artinya …",
@@ -683,7 +1080,7 @@
    "explain": "Karma = perbuatan.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-045"
+   "id": "k1-agama_hindu-067"
   },
   {
    "level": 1,
@@ -699,7 +1096,7 @@
    "explain": "Subha Karma = perbuatan baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-046"
+   "id": "k1-agama_hindu-068"
   },
   {
    "level": 1,
@@ -715,7 +1112,7 @@
    "explain": "Asubha Karma = perbuatan buruk.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-047"
+   "id": "k1-agama_hindu-069"
   },
   {
    "level": 1,
@@ -733,7 +1130,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-048"
+   "id": "k1-agama_hindu-070"
   },
   {
    "level": 1,
@@ -749,7 +1146,7 @@
    "explain": "Berbohong adalah perbuatan buruk = Asubha Karma.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-049"
+   "id": "k1-agama_hindu-071"
   },
   {
    "level": 2,
@@ -767,7 +1164,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-050"
+   "id": "k1-agama_hindu-072"
   },
   {
    "level": 2,
@@ -783,7 +1180,7 @@
    "explain": "Mengejek teman = perbuatan buruk.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-051"
+   "id": "k1-agama_hindu-073"
   },
   {
    "level": 2,
@@ -801,7 +1198,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-052"
+   "id": "k1-agama_hindu-074"
   },
   {
    "level": 2,
@@ -817,7 +1214,7 @@
    "explain": "Mengambil tanpa izin = perbuatan buruk.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-053"
+   "id": "k1-agama_hindu-075"
   },
   {
    "level": 2,
@@ -833,7 +1230,7 @@
    "explain": "Setiap perbuatan ada hasilnya (karma phala). Perbuatan baik → hasil baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-054"
+   "id": "k1-agama_hindu-076"
   },
   {
    "level": 3,
@@ -849,7 +1246,7 @@
    "explain": "Berbagi = perbuatan baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-055"
+   "id": "k1-agama_hindu-077"
   },
   {
    "level": 3,
@@ -865,7 +1262,7 @@
    "explain": "Menyakiti makhluk lain = perbuatan buruk.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-056"
+   "id": "k1-agama_hindu-078"
   },
   {
    "level": 3,
@@ -881,7 +1278,7 @@
    "explain": "Pikiran, perkataan, dan perbuatan yang baik (Tri Kaya Parisudha).",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-057"
+   "id": "k1-agama_hindu-079"
   },
   {
    "level": 3,
@@ -897,7 +1294,7 @@
    "explain": "Meminta maaf = perbuatan baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-058"
+   "id": "k1-agama_hindu-080"
   },
   {
    "level": 3,
@@ -913,7 +1310,7 @@
    "explain": "Perbuatan baik membawa kebahagiaan.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-059"
+   "id": "k1-agama_hindu-081"
   },
   {
    "level": 1,
@@ -925,7 +1322,7 @@
    "explain": "Subha Karma = perbuatan baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-060"
+   "id": "k1-agama_hindu-082"
   },
   {
    "level": 2,
@@ -937,7 +1334,7 @@
    "explain": "Asubha Karma = perbuatan buruk.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-061"
+   "id": "k1-agama_hindu-083"
   },
   {
    "level": 2,
@@ -949,7 +1346,7 @@
    "explain": "Karma = perbuatan.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-062"
+   "id": "k1-agama_hindu-084"
   },
   {
    "level": 3,
@@ -961,7 +1358,7 @@
    "explain": "Menolong = Subha Karma.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-063"
+   "id": "k1-agama_hindu-085"
   },
   {
    "level": 3,
@@ -978,7 +1375,7 @@
    ],
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-064"
+   "id": "k1-agama_hindu-086"
   },
   {
    "level": 3,
@@ -995,7 +1392,7 @@
    ],
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-065"
+   "id": "k1-agama_hindu-087"
   },
   {
    "level": 1,
@@ -1013,7 +1410,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-066"
+   "id": "k1-agama_hindu-088"
   },
   {
    "level": 1,
@@ -1029,7 +1426,7 @@
    "explain": "Penulis Ramayana adalah Maharsi Walmiki.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-067"
+   "id": "k1-agama_hindu-089"
   },
   {
    "level": 1,
@@ -1045,7 +1442,7 @@
    "explain": "Ramayana = perjalanan Sang Rama.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-068"
+   "id": "k1-agama_hindu-090"
   },
   {
    "level": 1,
@@ -1061,7 +1458,7 @@
    "explain": "Sapta = tujuh, Kanda = bagian.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-069"
+   "id": "k1-agama_hindu-091"
   },
   {
    "level": 1,
@@ -1077,7 +1474,7 @@
    "explain": "Rama dari kerajaan Ayodya.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-070"
+   "id": "k1-agama_hindu-092"
   },
   {
    "level": 1,
@@ -1093,7 +1490,7 @@
    "explain": "Rahwana raja Alengka.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-071"
+   "id": "k1-agama_hindu-093"
   },
   {
    "level": 1,
@@ -1109,7 +1506,7 @@
    "explain": "Istri Rama = Dewi Sita.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-072"
+   "id": "k1-agama_hindu-094"
   },
   {
    "level": 2,
@@ -1125,7 +1522,7 @@
    "explain": "Ibu Rama = Dewi Kosalya.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-073"
+   "id": "k1-agama_hindu-095"
   },
   {
    "level": 1,
@@ -1143,7 +1540,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-074"
+   "id": "k1-agama_hindu-096"
   },
   {
    "level": 2,
@@ -1161,7 +1558,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-075"
+   "id": "k1-agama_hindu-097"
   },
   {
    "level": 2,
@@ -1179,7 +1576,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-076"
+   "id": "k1-agama_hindu-098"
   },
   {
    "level": 2,
@@ -1197,7 +1594,7 @@
    "imgSpeak": "",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-077"
+   "id": "k1-agama_hindu-099"
   },
   {
    "level": 2,
@@ -1213,7 +1610,7 @@
    "explain": "Laksmana menemani Rama ke hutan.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-078"
+   "id": "k1-agama_hindu-100"
   },
   {
    "level": 2,
@@ -1229,7 +1626,7 @@
    "explain": "Rahwana bersifat jahat (adharma).",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-079"
+   "id": "k1-agama_hindu-101"
   },
   {
    "level": 3,
@@ -1245,7 +1642,7 @@
    "explain": "Jatayu baik hati (dharma).",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-080"
+   "id": "k1-agama_hindu-102"
   },
   {
    "level": 3,
@@ -1261,7 +1658,7 @@
    "explain": "Dharma = kebaikan.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-081"
+   "id": "k1-agama_hindu-103"
   },
   {
    "level": 3,
@@ -1277,7 +1674,7 @@
    "explain": "Rama, Sita, Laksmana, dan Hanoman bersifat baik.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-082"
+   "id": "k1-agama_hindu-104"
   },
   {
    "level": 3,
@@ -1293,7 +1690,7 @@
    "explain": "Adharma membawa kehancuran.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-083"
+   "id": "k1-agama_hindu-105"
   },
   {
    "level": 2,
@@ -1305,7 +1702,7 @@
    "explain": "Sapta Kanda.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-084"
+   "id": "k1-agama_hindu-106"
   },
   {
    "level": 3,
@@ -1317,7 +1714,7 @@
    "explain": "Situbanda.",
    "bab": "Bab 1 Cerita Ramayana",
    "fromSource": true,
-   "id": "k1-agama_hindu-085"
+   "id": "k1-agama_hindu-107"
   },
   {
    "level": 1,
@@ -1333,7 +1730,7 @@
    "explain": "Semua diciptakan Sang Hyang Widhi.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-086"
+   "id": "k1-agama_hindu-108"
   },
   {
    "level": 1,
@@ -1349,7 +1746,7 @@
    "explain": "Tri Murti: Brahma, Wisnu, Siwa.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-087"
+   "id": "k1-agama_hindu-109"
   },
   {
    "level": 2,
@@ -1365,7 +1762,7 @@
    "explain": "Brahma = pencipta.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-088"
+   "id": "k1-agama_hindu-110"
   },
   {
    "level": 2,
@@ -1381,7 +1778,7 @@
    "explain": "Wisnu = pemelihara.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-089"
+   "id": "k1-agama_hindu-111"
   },
   {
    "level": 2,
@@ -1397,7 +1794,7 @@
    "explain": "Siwa = pelebur.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-090"
+   "id": "k1-agama_hindu-112"
   },
   {
    "level": 1,
@@ -1413,7 +1810,7 @@
    "explain": "Makhluk hidup dan benda mati.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-091"
+   "id": "k1-agama_hindu-113"
   },
   {
    "level": 1,
@@ -1429,7 +1826,7 @@
    "explain": "Makhluk hidup: manusia, hewan, tumbuhan.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-092"
+   "id": "k1-agama_hindu-114"
   },
   {
    "level": 2,
@@ -1445,7 +1842,7 @@
    "explain": "Manusia punya akal budhi (idep).",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-093"
+   "id": "k1-agama_hindu-115"
   },
   {
    "level": 2,
@@ -1463,7 +1860,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-094"
+   "id": "k1-agama_hindu-116"
   },
   {
    "level": 2,
@@ -1481,7 +1878,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-095"
+   "id": "k1-agama_hindu-117"
   },
   {
    "level": 2,
@@ -1497,7 +1894,7 @@
    "explain": "Bulan, batu, pasir = benda mati ciptaan Tuhan.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-096"
+   "id": "k1-agama_hindu-118"
   },
   {
    "level": 2,
@@ -1515,7 +1912,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-097"
+   "id": "k1-agama_hindu-119"
   },
   {
    "level": 3,
@@ -1531,7 +1928,7 @@
    "explain": "Lemari dibuat manusia.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-098"
+   "id": "k1-agama_hindu-120"
   },
   {
    "level": 3,
@@ -1547,7 +1944,7 @@
    "explain": "Cemara tidak berbuah untuk dimakan.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-099"
+   "id": "k1-agama_hindu-121"
   },
   {
    "level": 3,
@@ -1565,7 +1962,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-100"
+   "id": "k1-agama_hindu-122"
   },
   {
    "level": 2,
@@ -1583,7 +1980,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-101"
+   "id": "k1-agama_hindu-123"
   },
   {
    "level": 2,
@@ -1601,7 +1998,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-102"
+   "id": "k1-agama_hindu-124"
   },
   {
    "level": 2,
@@ -1617,7 +2014,7 @@
    "explain": "Rukun dan saling menghormati.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-103"
+   "id": "k1-agama_hindu-125"
   },
   {
    "level": 3,
@@ -1635,7 +2032,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-104"
+   "id": "k1-agama_hindu-126"
   },
   {
    "level": 3,
@@ -1651,7 +2048,7 @@
    "explain": "Memetik bunga sembarangan = tidak menyayangi.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-105"
+   "id": "k1-agama_hindu-127"
   },
   {
    "level": 3,
@@ -1669,7 +2066,7 @@
    "imgSpeak": "",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-106"
+   "id": "k1-agama_hindu-128"
   },
   {
    "level": 1,
@@ -1681,7 +2078,7 @@
    "explain": "Tri Murti.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-107"
+   "id": "k1-agama_hindu-129"
   },
   {
    "level": 2,
@@ -1693,7 +2090,7 @@
    "explain": "Brahma = pencipta.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-108"
+   "id": "k1-agama_hindu-130"
   },
   {
    "level": 3,
@@ -1707,7 +2104,7 @@
    "explain": "Siwa = pelebur.",
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-109"
+   "id": "k1-agama_hindu-131"
   },
   {
    "level": 3,
@@ -1725,7 +2122,7 @@
    ],
    "bab": "Bab 2 Ciptaan Hyang Widhi Wasa",
    "fromSource": true,
-   "id": "k1-agama_hindu-110"
+   "id": "k1-agama_hindu-132"
   },
   {
    "level": 1,
@@ -1741,7 +2138,7 @@
    "explain": "Tri Kaya Parisudha: pikiran, perkataan, perbuatan yang baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-111"
+   "id": "k1-agama_hindu-133"
   },
   {
    "level": 1,
@@ -1759,7 +2156,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-112"
+   "id": "k1-agama_hindu-134"
   },
   {
    "level": 1,
@@ -1777,7 +2174,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-113"
+   "id": "k1-agama_hindu-135"
   },
   {
    "level": 1,
@@ -1795,7 +2192,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-114"
+   "id": "k1-agama_hindu-136"
   },
   {
    "level": 2,
@@ -1811,7 +2208,7 @@
    "explain": "Menolong = perbuatan baik (Kayika).",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-115"
+   "id": "k1-agama_hindu-137"
   },
   {
    "level": 2,
@@ -1829,7 +2226,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-116"
+   "id": "k1-agama_hindu-138"
   },
   {
    "level": 2,
@@ -1845,7 +2242,7 @@
    "explain": "Pikiran baik = Manacika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-117"
+   "id": "k1-agama_hindu-139"
   },
   {
    "level": 2,
@@ -1861,7 +2258,7 @@
    "explain": "Ucapan baik = Wacika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-118"
+   "id": "k1-agama_hindu-140"
   },
   {
    "level": 2,
@@ -1879,7 +2276,7 @@
    "imgSpeak": "",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-119"
+   "id": "k1-agama_hindu-141"
   },
   {
    "level": 2,
@@ -1895,7 +2292,7 @@
    "explain": "Tri Mala: Moha, Mada, Kasmala.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-120"
+   "id": "k1-agama_hindu-142"
   },
   {
    "level": 3,
@@ -1911,7 +2308,7 @@
    "explain": "Moha = pikiran kotor (iri, sombong).",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-121"
+   "id": "k1-agama_hindu-143"
   },
   {
    "level": 3,
@@ -1927,7 +2324,7 @@
    "explain": "Mada = perkataan kotor.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-122"
+   "id": "k1-agama_hindu-144"
   },
   {
    "level": 3,
@@ -1943,7 +2340,7 @@
    "explain": "Kasmala = perbuatan kotor.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-123"
+   "id": "k1-agama_hindu-145"
   },
   {
    "level": 3,
@@ -1959,7 +2356,7 @@
    "explain": "Sopan = Wacika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-124"
+   "id": "k1-agama_hindu-146"
   },
   {
    "level": 3,
@@ -1975,7 +2372,7 @@
    "explain": "Bertengkar bukan perilaku baik.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-125"
+   "id": "k1-agama_hindu-147"
   },
   {
    "level": 1,
@@ -1987,7 +2384,7 @@
    "explain": "Manacika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-126"
+   "id": "k1-agama_hindu-148"
   },
   {
    "level": 2,
@@ -1999,7 +2396,7 @@
    "explain": "Wacika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-127"
+   "id": "k1-agama_hindu-149"
   },
   {
    "level": 2,
@@ -2011,7 +2408,7 @@
    "explain": "Kayika.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-128"
+   "id": "k1-agama_hindu-150"
   },
   {
    "level": 3,
@@ -2023,7 +2420,7 @@
    "explain": "Tri Mala.",
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-129"
+   "id": "k1-agama_hindu-151"
   },
   {
    "level": 3,
@@ -2038,7 +2435,7 @@
    ],
    "bab": "Bab 3 Subha dan Asubha Karma",
    "fromSource": true,
-   "id": "k1-agama_hindu-130"
+   "id": "k1-agama_hindu-152"
   }
  ],
  "semesters": {

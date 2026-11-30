@@ -1,0 +1,537 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Bahasa Bali kelas 3, diringkas dari sumatif sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "buron",
+   "icon": "🐄",
+   "color": "var(--c3)",
+   "title": "Adan Buron",
+   "sub": "nama hewan, amahan, tata cara endah",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "sampi",
+     "id": "sapi · ngamah padang (rumput) · memanak",
+     "pic": "🐂"
+    },
+    {
+     "en": "kambing",
+     "id": "kambing · ngamah don-donan · memanak",
+     "pic": "🐐"
+    },
+    {
+     "en": "cicing / kuluk",
+     "id": "anjing · ngamah tulang · memanak",
+     "pic": "🐕"
+    },
+    {
+     "en": "meong",
+     "id": "kucing · ngamah be (ikan) · memanak",
+     "pic": "🐈"
+    },
+    {
+     "en": "bojog",
+     "id": "monyet · ngamah biu (pisang) · memanak",
+     "pic": "🐒"
+    },
+    {
+     "en": "celeng",
+     "id": "babi · memanak di kandang",
+     "pic": "🐖"
+    },
+    {
+     "en": "siap",
+     "id": "ayam · ngamah jagung · mataluh",
+     "pic": "🐓"
+    },
+    {
+     "en": "kedis",
+     "id": "burung · ngamah padi · mataluh di sebun",
+     "pic": "🐦"
+    },
+    {
+     "en": "bebek",
+     "id": "itik · mataluh",
+     "pic": "🦆"
+    },
+    {
+     "en": "bikul",
+     "id": "tikus · memanak",
+     "pic": "🐀"
+    },
+    {
+     "type": "rule",
+     "title": "Tata cara endah (berkembang biak)",
+     "rows": [
+      {
+       "pic": "🍼",
+       "a": "Memanak",
+       "b": "melahirkan: sampi, kambing, cicing, meong, celeng"
+      },
+      {
+       "pic": "🥚",
+       "a": "Mataluh",
+       "b": "bertelur: siap, kedis, bebek"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tata cara endah (berkembang biak). Memanak, melahirkan: sampi, kambing, cicing, meong, celeng. Mataluh, bertelur: siap, kedis, bebek",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Adan khusus",
+     "rows": [
+      {
+       "pic": "🐣",
+       "a": "pitik",
+       "b": "anak ayam"
+      },
+      {
+       "pic": "🐓",
+       "a": "manuk",
+       "b": "ayam jantan"
+      },
+      {
+       "pic": "🐔",
+       "a": "pangina",
+       "b": "ayam betina yang bertelur"
+      },
+      {
+       "pic": "🐄",
+       "a": "godel",
+       "b": "anak sapi"
+      },
+      {
+       "pic": "🐷",
+       "a": "kucit",
+       "b": "anak babi"
+      },
+      {
+       "pic": "🐖",
+       "a": "bangkung",
+       "b": "babi betina yang beranak"
+      }
+     ],
+     "say": [
+      {
+       "text": "Adan khusus. pitik, anak ayam. manuk, ayam jantan. pangina, ayam betina yang bertelur. godel, anak sapi. kucit, anak babi. bangkung, babi betina yang beranak",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tongos (tempat)",
+     "rows": [
+      {
+       "pic": "🪺",
+       "a": "sebun",
+       "b": "sarang burung"
+      },
+      {
+       "pic": "🧺",
+       "a": "bada",
+       "b": "tempat ayam bertelur"
+      },
+      {
+       "pic": "🏠",
+       "a": "kandang",
+       "b": "tempat celeng / sampi"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tongos (tempat). sebun, sarang burung. bada, tempat ayam bertelur. kandang, tempat celeng / sampi",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bahasa Bali dari kucing adalah …",
+     "choices": [
+      "meong",
+      "cicing",
+      "bikul"
+     ],
+     "answer": 0,
+     "explain": "Meong.",
+     "img": "🐈"
+    },
+    {
+     "q": "Siap tata cara endahne …",
+     "choices": [
+      "mataluh",
+      "memanak",
+      "makeber"
+     ],
+     "answer": 0,
+     "explain": "Ayam bertelur."
+    },
+    {
+     "q": "Panak sampi madan …",
+     "choices": [
+      "godel",
+      "kucit",
+      "pitik"
+     ],
+     "answer": 0,
+     "explain": "Godel = anak sapi."
+    },
+    {
+     "q": "Amah-amahan bojoge …",
+     "choices": [
+      "biu",
+      "tulang",
+      "padang"
+     ],
+     "answer": 0,
+     "explain": "Monyet makan pisang.",
+     "img": "🐒"
+    },
+    {
+     "q": "Tongos kedis mataluh madan …",
+     "choices": [
+      "sebun",
+      "bada",
+      "kandang"
+     ],
+     "answer": 0,
+     "explain": "Sebun = sarang burung."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "entik",
+   "icon": "🌴",
+   "color": "var(--c4)",
+   "title": "Entik-entikan",
+   "sub": "pala bungkah, gantung, wija, rambat",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Soroh pala (4 jenis)",
+     "rows": [
+      {
+       "pic": "🍠",
+       "a": "Pala bungkah",
+       "b": "umbi-umbian: sela, kladi"
+      },
+      {
+       "pic": "🥭",
+       "a": "Pala gantung",
+       "b": "buahnya menggantung: poh, nyuh, buluan, gedang, sukun"
+      },
+      {
+       "pic": "🌽",
+       "a": "Pala wija",
+       "b": "biji-bijian: jagung, padi, kacang"
+      },
+      {
+       "pic": "🥒",
+       "a": "Pala rambat",
+       "b": "merambat: timun, labu"
+      }
+     ],
+     "say": [
+      {
+       "text": "Soroh pala (4 jenis). Pala bungkah, umbi-umbian: sela, kladi. Pala gantung, buahnya menggantung: poh, nyuh, buluan, gedang, sukun. Pala wija, biji-bijian: jagung, padi, kacang. Pala rambat, merambat: timun, labu",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "poh",
+     "id": "mangga · pala gantung",
+     "pic": "🥭"
+    },
+    {
+     "en": "nyuh",
+     "id": "kelapa · pala gantung",
+     "pic": "🥥"
+    },
+    {
+     "en": "gedang",
+     "id": "pepaya · pala gantung",
+     "svg": "papaya"
+    },
+    {
+     "en": "jagung",
+     "id": "pala wija",
+     "pic": "🌽"
+    },
+    {
+     "en": "sela",
+     "id": "ubi · pala bungkah",
+     "pic": "🍠"
+    },
+    {
+     "type": "rule",
+     "title": "Don (daun)",
+     "rows": [
+      {
+       "pic": "🍂",
+       "a": "kraras",
+       "b": "daun pisang kering"
+      },
+      {
+       "pic": "🍃",
+       "a": "plosor",
+       "b": "daun pisang muda"
+      },
+      {
+       "pic": "🌿",
+       "a": "busung",
+       "b": "janur, daun kelapa muda"
+      },
+      {
+       "pic": "🌱",
+       "a": "ambu",
+       "b": "daun enau (jaka) muda"
+      }
+     ],
+     "tip": "Apang entik-entikanne subur patut siam (disiram) 💧",
+     "say": [
+      {
+       "text": "Don (daun). kraras, daun pisang kering. plosor, daun pisang muda. busung, janur, daun kelapa muda. ambu, daun enau (jaka) muda",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sela lan kladi soroh pala …",
+     "choices": [
+      "bungkah",
+      "gantung",
+      "wija"
+     ],
+     "answer": 0,
+     "explain": "Umbi = pala bungkah.",
+     "img": "🍠"
+    },
+    {
+     "q": "Jagung soroh pala …",
+     "choices": [
+      "wija",
+      "bungkah",
+      "rambat"
+     ],
+     "answer": 0,
+     "explain": "Biji = pala wija.",
+     "img": "🌽"
+    },
+    {
+     "q": "Buah poh soroh pala …",
+     "choices": [
+      "gantung",
+      "wija",
+      "bungkah"
+     ],
+     "answer": 0,
+     "explain": "Menggantung.",
+     "img": "🥭"
+    },
+    {
+     "q": "Don nyuh ane muda madan …",
+     "choices": [
+      "busung",
+      "kraras",
+      "plosor"
+     ],
+     "answer": 0,
+     "explain": "Busung = janur."
+    },
+    {
+     "q": "Akuda soroh pala?",
+     "choices": [
+      "4",
+      "2",
+      "3"
+     ],
+     "answer": 0,
+     "explain": "Bungkah, gantung, wija, rambat."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  },
+  {
+   "id": "angka",
+   "icon": "🔢",
+   "color": "var(--c1)",
+   "title": "Angka Bali 20–50",
+   "sub": "duang dasa, selikur … seket",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "duang dasa",
+     "id": "20",
+     "pic": "2️⃣0️⃣"
+    },
+    {
+     "en": "selikur",
+     "id": "21",
+     "pic": "2️⃣1️⃣"
+    },
+    {
+     "en": "nem likur",
+     "id": "26",
+     "pic": "2️⃣6️⃣"
+    },
+    {
+     "en": "pitu likur",
+     "id": "27",
+     "pic": "2️⃣7️⃣"
+    },
+    {
+     "en": "selae",
+     "id": "25",
+     "pic": "2️⃣5️⃣"
+    },
+    {
+     "en": "telung dasa",
+     "id": "30",
+     "pic": "3️⃣0️⃣"
+    },
+    {
+     "en": "telung dasa lima",
+     "id": "35",
+     "pic": "3️⃣5️⃣"
+    },
+    {
+     "en": "telung dasa kutus",
+     "id": "38",
+     "pic": "3️⃣8️⃣"
+    },
+    {
+     "en": "petang dasa",
+     "id": "40",
+     "pic": "4️⃣0️⃣"
+    },
+    {
+     "en": "petang dasa pat",
+     "id": "44",
+     "pic": "4️⃣4️⃣"
+    },
+    {
+     "en": "petang dasa lima",
+     "id": "45",
+     "pic": "4️⃣5️⃣"
+    },
+    {
+     "en": "seket",
+     "id": "50",
+     "pic": "5️⃣0️⃣"
+    },
+    {
+     "type": "rule",
+     "title": "Cara membaca",
+     "rows": [
+      {
+       "pic": "➕",
+       "a": "… likur",
+       "b": "21–29: selikur, dualikur … sangalikur (kecuali 25 = selae)"
+      },
+      {
+       "pic": "🔟",
+       "a": "… dasa",
+       "b": "30 telung dasa, 40 petang dasa"
+      },
+      {
+       "pic": "5️⃣0️⃣",
+       "a": "seket",
+       "b": "lima puluh"
+      }
+     ],
+     "say": [
+      {
+       "text": "Cara membaca. … likur, 21–29: selikur, dualikur … sangalikur (kecuali 25 = selae). … dasa, 30 telung dasa, 40 petang dasa. seket, lima puluh",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Angka 25 dalam bahasa Bali …",
+     "choices": [
+      "selae",
+      "selikur",
+      "seket"
+     ],
+     "answer": 0,
+     "explain": "25 = selae."
+    },
+    {
+     "q": "\"Seket\" adalah angka …",
+     "choices": [
+      "50",
+      "40",
+      "15"
+     ],
+     "answer": 0,
+     "explain": "Seket = 50."
+    },
+    {
+     "q": "Angka 27 dalam bahasa Bali …",
+     "choices": [
+      "pitu likur",
+      "nem likur",
+      "selikur"
+     ],
+     "answer": 0,
+     "explain": "27 = pitu likur."
+    },
+    {
+     "q": "\"Petang dasa pat\" adalah angka …",
+     "choices": [
+      "44",
+      "40",
+      "34"
+     ],
+     "answer": 0,
+     "explain": "44."
+    },
+    {
+     "q": "Angka 35 dalam bahasa Bali …",
+     "choices": [
+      "telung dasa lima",
+      "selae",
+      "petang dasa lima"
+     ],
+     "answer": 0,
+     "explain": "35."
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
+  }
+ ]
+}

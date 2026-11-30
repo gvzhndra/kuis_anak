@@ -1480,6 +1480,162 @@
      "explain": "I → am."
     }
    ]
+  },
+  {
+   "id": "numbers",
+   "icon": "🔢",
+   "color": "var(--c1)",
+   "title": "Numbers 1–10",
+   "sub": "one, two … ten · before, after, minus",
+   "steps": [
+    "cards",
+    "match",
+    "listen",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "en": "one",
+     "id": "satu (1)",
+     "pic": "1️⃣"
+    },
+    {
+     "en": "two",
+     "id": "dua (2)",
+     "pic": "2️⃣"
+    },
+    {
+     "en": "three",
+     "id": "tiga (3)",
+     "pic": "3️⃣"
+    },
+    {
+     "en": "four",
+     "id": "empat (4)",
+     "pic": "4️⃣"
+    },
+    {
+     "en": "five",
+     "id": "lima (5)",
+     "pic": "5️⃣"
+    },
+    {
+     "en": "six",
+     "id": "enam (6)",
+     "pic": "6️⃣"
+    },
+    {
+     "en": "seven",
+     "id": "tujuh (7)",
+     "pic": "7️⃣"
+    },
+    {
+     "en": "eight",
+     "id": "delapan (8)",
+     "pic": "8️⃣"
+    },
+    {
+     "en": "nine",
+     "id": "sembilan (9)",
+     "pic": "9️⃣"
+    },
+    {
+     "en": "ten",
+     "id": "sepuluh (10)",
+     "pic": "🔟"
+    },
+    {
+     "type": "rule",
+     "title": "Before, after, minus",
+     "rows": [
+      {
+       "pic": "⬅️",
+       "a": "before",
+       "b": "sebelum",
+       "c": "The number before ten is nine."
+      },
+      {
+       "pic": "➡️",
+       "a": "after",
+       "b": "sesudah",
+       "c": "The number after two is three."
+      },
+      {
+       "pic": "➖",
+       "a": "minus",
+       "b": "dikurangi",
+       "c": "Ten minus three is seven."
+      }
+     ],
+     "say": [
+      {
+       "text": "Before. After. Minus. Ten minus three is seven.",
+       "lang": "en"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Seven\" adalah angka …",
+     "choices": [
+      "7",
+      "6",
+      "9",
+      "1"
+     ],
+     "answer": 0,
+     "explain": "Seven = 7.",
+     "choiceLang": "id"
+    },
+    {
+     "q": "What is the number before ten?",
+     "choices": [
+      "nine",
+      "eight",
+      "eleven",
+      "seven"
+     ],
+     "answer": 0,
+     "explain": "9, 10."
+    },
+    {
+     "q": "What is the number after two?",
+     "choices": [
+      "three",
+      "one",
+      "four",
+      "five"
+     ],
+     "answer": 0,
+     "explain": "2, 3."
+    },
+    {
+     "q": "Ten minus one is …",
+     "choices": [
+      "nine",
+      "eight",
+      "ten",
+      "seven"
+     ],
+     "answer": 0,
+     "explain": "10 − 1 = 9."
+    },
+    {
+     "q": "How many umbrellas?",
+     "choices": [
+      "eight",
+      "six",
+      "ten",
+      "four"
+     ],
+     "answer": 0,
+     "explain": "Ada 8.",
+     "img": "☂️☂️☂️☂️☂️☂️☂️☂️"
+    }
+   ],
+   "quizMix": 5,
+   "lembar": true
   }
  ]
 }

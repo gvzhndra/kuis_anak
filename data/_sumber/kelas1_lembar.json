@@ -1,0 +1,4397 @@
+{
+ "bahasa_indonesia": [
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata \"bu\" terdapat pada gambar …",
+   "choices": [
+    "📚 buku",
+    "⚽ bola",
+    "🐖 babi",
+    "🍌 pisang"
+   ],
+   "answer": 0,
+   "explain": "bu-ku.",
+   "img": "⚽ 🐖 📚",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Penulisan huruf kapital b yang benar adalah …",
+   "choices": [
+    "B",
+    "D",
+    "P",
+    "b"
+   ],
+   "answer": 0,
+   "explain": "Huruf kapital b = B.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Kukuruyuk\" termasuk suara …",
+   "choices": [
+    "ayam jantan",
+    "ayam betina",
+    "bebek",
+    "kucing"
+   ],
+   "answer": 0,
+   "explain": "Ayam jantan berkokok kukuruyuk.",
+   "img": "🐓",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Yang pertama kali kita sebutkan saat berkenalan adalah …",
+   "choices": [
+    "nama",
+    "alamat",
+    "umur",
+    "hobi"
+   ],
+   "answer": 0,
+   "explain": "Berkenalan: sebutkan nama dulu.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Huruf u – b – a – t disusun menjadi nama benda yang diawali huruf \"b\", yaitu …",
+   "choices": [
+    "batu",
+    "bola",
+    "ban",
+    "buku"
+   ],
+   "answer": 0,
+   "explain": "b-a-t-u = batu.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata dari kata \"boneka\" adalah …",
+   "choices": [
+    "bo-ne-ka",
+    "bon-e-ka",
+    "bone-ka",
+    "b-o-ne-ka"
+   ],
+   "answer": 0,
+   "explain": "bo-ne-ka (3 suku kata).",
+   "img": "🪆",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Sapi memiliki kaki empat. Sapi makan rumput. Warna kulitnya cokelat, putih, dan hitam. Suara sapi \"mooh\".\nMakanan sapi adalah …",
+   "choices": [
+    "rumput",
+    "cokelat, putih, dan hitam",
+    "empat",
+    "jagung"
+   ],
+   "answer": 0,
+   "explain": "\"Sapi makan rumput.\"",
+   "img": "🐄",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "(1) Letakkan pensil di antara ibu jari dan telunjuk.\n(2) Posisi badan ketika duduk harus tegak.\n(3) Ujung pensil dipegang dengan tiga jari.\nCara MEMEGANG pensil yang benar ditunjukkan nomor …",
+   "choices": [
+    "1 dan 3",
+    "1 dan 2",
+    "2 dan 3",
+    "hanya 2"
+   ],
+   "answer": 0,
+   "explain": "Nomor 2 tentang cara duduk, bukan cara memegang pensil.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata dirangkai menjadi …",
+   "choices": [
+    "kata",
+    "huruf",
+    "kalimat",
+    "angka"
+   ],
+   "answer": 0,
+   "explain": "Huruf → suku kata → kata → kalimat.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf besar disebut juga huruf …",
+   "choices": [
+    "kapital",
+    "vokal",
+    "konsonan",
+    "kecil"
+   ],
+   "answer": 0,
+   "explain": "Huruf besar = huruf kapital.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang sudah ada sejak dahulu disebut permainan …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "baru",
+    "online"
+   ],
+   "answer": 0,
+   "explain": "Permainan tradisional diwariskan turun-temurun.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Anak-anak melompat dengan satu kaki di kotak-kotak bernomor. Mereka sedang bermain …",
+   "choices": [
+    "engklek",
+    "lompat tali",
+    "egrang",
+    "congklak"
+   ],
+   "answer": 0,
+   "explain": "Engklek = melompat di kotak dengan satu kaki.",
+   "img": "🦶🔢",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang menggunakan biji dan papan, yaitu …",
+   "choices": [
+    "congklak",
+    "egrang",
+    "lompat tali",
+    "engklek"
+   ],
+   "answer": 0,
+   "explain": "Congklak: biji + papan berlubang.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "1. Saat bermain kita harus adil.\n2. Saat bermain kita boleh curang.\n3. Saat bermain kita harus tertib.\nBermain yang baik ditunjukkan oleh nomor …",
+   "choices": [
+    "1 dan 3",
+    "1 dan 2",
+    "2 dan 3",
+    "hanya 2"
+   ],
+   "answer": 0,
+   "explain": "Curang tidak baik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pemenggalan suku kata \"cacing\" yang tepat adalah …",
+   "choices": [
+    "ca-cing",
+    "cac-ing",
+    "ca-ci-ng",
+    "c-acing"
+   ],
+   "answer": 0,
+   "explain": "ca-cing.",
+   "img": "🪱",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kata \"halaman\" dimulai dengan suku kata …",
+   "choices": [
+    "ha",
+    "ca",
+    "ka",
+    "la"
+   ],
+   "answer": 0,
+   "explain": "ha-la-man.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata \"ha-ri-mau\" memiliki … suku kata.",
+   "choices": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "ha · ri · mau = 3.",
+   "img": "🐯",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "\"Siapa nama ibumu (…)\" Tanda baca yang tepat adalah tanda …",
+   "choices": [
+    "tanya (?)",
+    "titik (.)",
+    "koma (,)",
+    "seru (!)"
+   ],
+   "answer": 0,
+   "explain": "Kalimat tanya diakhiri tanda tanya.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Supaya mahir, kita harus berlatih …",
+   "choices": [
+    "terus-menerus",
+    "satu kali saja",
+    "jarang-jarang",
+    "kalau ingat saja"
+   ],
+   "answer": 0,
+   "explain": "Rajin berlatih membuat kita mahir.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Aldo pulang dengan tubuh kotor karena terjatuh di kubangan. Yang seharusnya dilakukan Aldo adalah …",
+   "choices": [
+    "mandi",
+    "makan",
+    "belajar",
+    "tidur"
+   ],
+   "answer": 0,
+   "explain": "Badan kotor → mandi.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Malas menggosok gigi mengakibatkan gigi …",
+   "choices": [
+    "berlubang",
+    "kuat",
+    "bersih",
+    "putih"
+   ],
+   "answer": 0,
+   "explain": "Kuman membuat gigi berlubang.",
+   "img": "🦷",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Makhluk hidup kecil yang tidak dapat dilihat mata disebut …",
+   "choices": [
+    "kuman",
+    "kuku",
+    "kuda",
+    "kupu-kupu"
+   ],
+   "answer": 0,
+   "explain": "Kuman sangat kecil.",
+   "img": "🦠",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "1. Menggosok gigi sebelum tidur\n2. Mandi sehari 2 kali\n3. Main hujan-hujanan\nKebiasaan yang baik ditunjukkan oleh nomor …",
+   "choices": [
+    "1 dan 2",
+    "1 dan 3",
+    "2 dan 3",
+    "hanya 3"
+   ],
+   "answer": 0,
+   "explain": "Main hujan-hujanan bisa membuat sakit.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Sungai itu penuh sampah botol, plastik, dan kaleng. Kondisi sungai itu …",
+   "choices": [
+    "kotor",
+    "rapi",
+    "bersih",
+    "jernih"
+   ],
+   "answer": 0,
+   "explain": "Banyak sampah = kotor.",
+   "img": "🏞️🥤🛍️🥫",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Ada teman membuang sampah ke sungai. Sikap yang seharusnya kita lakukan adalah …",
+   "choices": [
+    "menegur dan membersihkan",
+    "diam saja dan ikut membuang sampah",
+    "mengabaikan",
+    "bermain di sungai itu"
+   ],
+   "answer": 0,
+   "explain": "Tegur dengan sopan dan ikut membersihkan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata pertama pada kata \"kemarin\" adalah …",
+   "choices": [
+    "ke",
+    "ka",
+    "ki",
+    "ko"
+   ],
+   "answer": 0,
+   "explain": "ke-ma-rin.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama hewan pada gambar adalah …",
+   "choices": [
+    "kuda nil",
+    "kucing",
+    "kuda",
+    "kura-kura"
+   ],
+   "answer": 0,
+   "explain": "Itu kuda nil.",
+   "img": "🦛",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Huruf vokal pada kata \"keledai\" adalah …",
+   "choices": [
+    "e, a, i",
+    "k, l, d",
+    "l, d, i",
+    "k, e, l"
+   ],
+   "answer": 0,
+   "explain": "k-E-l-E-d-A-I → vokalnya e, a, i.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Cara membaca suku kata \"katak\" adalah …",
+   "choices": [
+    "ka-tak",
+    "k-atak",
+    "kat-ak",
+    "ka-ta-k"
+   ],
+   "answer": 0,
+   "explain": "ka-tak.",
+   "img": "🐸",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Hewan yang diawali huruf \"l\" adalah …",
+   "choices": [
+    "🪰 lalat",
+    "🦎 cicak",
+    "🐍 ular",
+    "🐈 kucing"
+   ],
+   "answer": 0,
+   "explain": "l-a-l-a-t.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang dilakukan saat bermain engklek adalah …",
+   "choices": [
+    "melompat",
+    "berlari",
+    "berjalan",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Engklek = melompat.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang biasa kamu lakukan untuk berpindah tempat adalah …",
+   "choices": [
+    "berjalan",
+    "melata",
+    "terbang",
+    "merayap"
+   ],
+   "answer": 0,
+   "explain": "Kita berjalan dengan kaki.",
+   "img": "🚶",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Hewan yang bergerak dengan cara melompat adalah …",
+   "choices": [
+    "kodok",
+    "burung",
+    "ikan",
+    "ular"
+   ],
+   "answer": 0,
+   "explain": "Kodok melompat.",
+   "img": "🐸",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "1. Berjalan  2. Melompat  3. Melata  4. Berlari  5. Terbang\nGerakan yang bisa kamu lakukan adalah nomor …",
+   "choices": [
+    "1, 2, dan 4",
+    "1, 3, dan 5",
+    "2, 3, dan 5",
+    "3 dan 5"
+   ],
+   "answer": 0,
+   "explain": "Manusia tidak bisa melata dan terbang.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kalimat yang terdapat huruf \"l\" adalah …",
+   "choices": [
+    "Kakak lari pagi.",
+    "Adik senang.",
+    "Ayah potong rumput.",
+    "Ibu masak nasi."
+   ],
+   "answer": 0,
+   "explain": "La-ri ada huruf l.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Rangkaian suku kata dari \"berlari\" adalah …",
+   "choices": [
+    "ber-la-ri",
+    "be-r-la-ri",
+    "ber-lari",
+    "berla-ri"
+   ],
+   "answer": 0,
+   "explain": "ber-la-ri.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Gerakan yang dilakukan Doni pada gambar adalah …",
+   "choices": [
+    "berenang",
+    "berkuda",
+    "melompat",
+    "terbang"
+   ],
+   "answer": 0,
+   "explain": "Doni berenang.",
+   "img": "🏊",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Cara cicak bergerak adalah …",
+   "choices": [
+    "merayap",
+    "terbang",
+    "berenang",
+    "melompat"
+   ],
+   "answer": 0,
+   "explain": "Cicak merayap di dinding.",
+   "img": "🦎",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf kapital dari \"l\" adalah …",
+   "choices": [
+    "L",
+    "K",
+    "I",
+    "J"
+   ],
+   "answer": 0,
+   "explain": "l kecil → L besar.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Nama hewan yang berawalan suku kata la- adalah …",
+   "answer": "lalat",
+   "accept": [
+    "laba-laba",
+    "landak",
+    "lalat buah",
+    "lele"
+   ],
+   "explain": "Contoh: la-lat, la-ba-la-ba, lan-dak.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kata \"melompat\" terdiri dari … suku kata.",
+   "answer": "3",
+   "accept": [
+    "tiga"
+   ],
+   "explain": "me-lom-pat = 3.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "type": "input",
+   "q": "Huruf vokal dari kata \"berlari\" adalah …",
+   "answer": "e, a, i",
+   "accept": [
+    "e a i",
+    "eai",
+    "e,a,i"
+   ],
+   "explain": "b-E-r-l-A-r-I.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Huruf kedua dalam abjad adalah huruf …",
+   "choices": [
+    "b",
+    "d",
+    "a",
+    "c"
+   ],
+   "answer": 0,
+   "explain": "a, b, c … → b.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Rangkaian huruf b-a-l-o-n membentuk kata …",
+   "choices": [
+    "balon",
+    "bola",
+    "bolan",
+    "label"
+   ],
+   "answer": 0,
+   "explain": "b-a-l-o-n = balon.",
+   "img": "🎈",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Nama hewan yang berawalan suku kata be- adalah …",
+   "choices": [
+    "beruang",
+    "burung",
+    "kucing",
+    "ayam"
+   ],
+   "answer": 0,
+   "explain": "be-ru-ang.",
+   "img": "🐻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ibu suka makan belimbing. Kata \"belimbing\" diawali suku kata …",
+   "choices": [
+    "be",
+    "ba",
+    "bi",
+    "bel"
+   ],
+   "answer": 0,
+   "explain": "be-lim-bing.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pemisahan suku kata yang benar dari kata \"bulan\" adalah …",
+   "choices": [
+    "bu-lan",
+    "bul-an",
+    "b-ulan",
+    "bula-n"
+   ],
+   "answer": 0,
+   "explain": "bu-lan.",
+   "img": "🌙",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama benda pada gambar adalah …",
+   "choices": [
+    "bintang",
+    "binatang",
+    "bulan",
+    "bunga"
+   ],
+   "answer": 0,
+   "explain": "Itu bintang.",
+   "img": "⭐",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Suara hewan pada gambar adalah …",
+   "choices": [
+    "kwek kwek",
+    "krok krok",
+    "kukuruyuk",
+    "meong"
+   ],
+   "answer": 0,
+   "explain": "Bebek: kwek kwek.",
+   "img": "🦆",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Byur … byur … byur\" adalah bunyi …",
+   "choices": [
+    "ombak",
+    "angin",
+    "ayam",
+    "kereta api"
+   ],
+   "answer": 0,
+   "explain": "Ombak berbunyi byur.",
+   "img": "🌊",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Petok petok\" adalah suara ayam …",
+   "choices": [
+    "betina",
+    "jantan",
+    "kecil sekali",
+    "jago"
+   ],
+   "answer": 0,
+   "explain": "Ayam betina berkotek petok petok.",
+   "img": "🐔",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hidung\" adalah …",
+   "choices": [
+    "hi",
+    "ha",
+    "ho",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hidung: hi-…",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hujan\" adalah …",
+   "choices": [
+    "hu",
+    "he",
+    "ho",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hujan: hu-…",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"hobi\" adalah …",
+   "choices": [
+    "ho",
+    "ha",
+    "he",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "hobi: ho-…",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"cabai\" adalah …",
+   "choices": [
+    "ca",
+    "ci",
+    "cu",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "cabai: ca-…",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"celana\" adalah …",
+   "choices": [
+    "ce",
+    "ca",
+    "ci",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "celana: ce-…",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Suku kata awal pada kata \"coba\" adalah …",
+   "choices": [
+    "co",
+    "cu",
+    "ce",
+    "ka"
+   ],
+   "answer": 0,
+   "explain": "coba: co-…",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kata yang diawali suku kata \"he\" adalah …",
+   "choices": [
+    "hewan",
+    "hati",
+    "hujan",
+    "hobi"
+   ],
+   "answer": 0,
+   "explain": "he-wan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan tradisional biasanya berasal dari …",
+   "choices": [
+    "daerah",
+    "luar angkasa",
+    "televisi",
+    "HP"
+   ],
+   "answer": 0,
+   "explain": "Setiap daerah punya permainan tradisional.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Contoh permainan tradisional adalah …",
+   "choices": [
+    "congklak",
+    "mobile legend",
+    "game di HP",
+    "video kartun"
+   ],
+   "answer": 0,
+   "explain": "Congklak = permainan tradisional.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan engklek dimainkan dengan cara …",
+   "choices": [
+    "melompat pada kotak",
+    "berenang",
+    "melempar bola",
+    "duduk diam"
+   ],
+   "answer": 0,
+   "explain": "Engklek: melompat pada kotak-kotak.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Congklak dimainkan menggunakan …",
+   "choices": [
+    "biji dan papan congklak",
+    "tali",
+    "bola",
+    "layang-layang"
+   ],
+   "answer": 0,
+   "explain": "Congklak: biji + papan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bermain permainan tradisional bersama teman membuat kita belajar …",
+   "choices": [
+    "kerja sama",
+    "bertengkar",
+    "curang",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Bermain bersama melatih kerja sama.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Permainan tradisional adalah permainan yang diwariskan secara …",
+   "choices": [
+    "turun-temurun",
+    "punah",
+    "online",
+    "diam-diam"
+   ],
+   "answer": 0,
+   "explain": "Diwariskan dari orang tua ke anak = turun-temurun.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Permainan tradisional yang menggunakan papan berlubang adalah …",
+   "choices": [
+    "congklak",
+    "gobak sodor",
+    "engklek",
+    "petak umpet"
+   ],
+   "answer": 0,
+   "explain": "Papan congklak berlubang.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Permainan yang dilakukan dengan melompat menggunakan satu kaki disebut …",
+   "choices": [
+    "engklek",
+    "congklak",
+    "kelereng",
+    "layang-layang"
+   ],
+   "answer": 0,
+   "explain": "Engklek.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Saat bermain bersama teman, kita harus menaati … permainan.",
+   "choices": [
+    "aturan",
+    "orang tua",
+    "hadiah",
+    "lawan"
+   ],
+   "answer": 0,
+   "explain": "Ikuti aturan permainan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah selesai bermain, kita sebaiknya … alat permainan.",
+   "choices": [
+    "merapikan",
+    "membuang",
+    "merusak",
+    "menyembunyikan"
+   ],
+   "answer": 0,
+   "explain": "Rapikan kembali mainan.",
+   "lembar": true
+  }
+ ],
+ "bahasa_inggris": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tia: \"How are you?\"\nLisa: \"…\"",
+   "choices": [
+    "I am fine, thank you.",
+    "How do you do?",
+    "How are you?",
+    "Good night."
+   ],
+   "answer": 0,
+   "explain": "How are you? → I am fine.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Siang hari kamu bertemu teman. We say …",
+   "choices": [
+    "Good afternoon",
+    "Good bye",
+    "Good evening",
+    "Good night"
+   ],
+   "answer": 0,
+   "explain": "Siang – sore = Good afternoon.",
+   "img": "☀️🌳",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Dad: \"Good …, son!\"  Rio: \"Good night, Dad!\"",
+   "choices": [
+    "night",
+    "evening",
+    "morning",
+    "afternoon"
+   ],
+   "answer": 0,
+   "explain": "Mau tidur → Good night.",
+   "img": "🛌",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Who is he? (RIO)",
+   "choices": [
+    "He is Rio.",
+    "She is Rio.",
+    "I am Rio.",
+    "You are Rio."
+   ],
+   "answer": 0,
+   "explain": "Laki-laki → he.",
+   "img": "👦",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Who is she? (CLOE)",
+   "choices": [
+    "She is Cloe.",
+    "He is Cloe.",
+    "I am Cloe.",
+    "It is Cloe."
+   ],
+   "answer": 0,
+   "explain": "Perempuan → she.",
+   "img": "👧",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "\"Saya Andri\" in English is …",
+   "choices": [
+    "I am Andri.",
+    "She is Andri.",
+    "He is Andri.",
+    "You are Andri."
+   ],
+   "answer": 0,
+   "explain": "Saya = I am.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "\"Saya seorang murid\" in English is …",
+   "choices": [
+    "I am a student.",
+    "I am a teacher.",
+    "She is a student.",
+    "He is a student."
+   ],
+   "answer": 0,
+   "explain": "Murid = student.",
+   "img": "🧒🎒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Agus: \"What is your name?\"\nTina: \"…\"",
+   "choices": [
+    "My name is Tina.",
+    "Her name is Tina.",
+    "His name is Tina.",
+    "Your name is Tina."
+   ],
+   "answer": 0,
+   "explain": "Namaku = my name.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "What is she?",
+   "choices": [
+    "She is a teacher.",
+    "She is a tailor.",
+    "She is a student.",
+    "She is a doctor."
+   ],
+   "answer": 0,
+   "explain": "Teacher = guru.",
+   "img": "👩‍🏫",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Rani: \"…\"\nDio: \"I am seven years old.\"",
+   "choices": [
+    "How old are you?",
+    "How do you do?",
+    "How are you?",
+    "What is your name?"
+   ],
+   "answer": 0,
+   "explain": "How old = berapa umur.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! I have … books.",
+   "choices": [
+    "four",
+    "one",
+    "three",
+    "five"
+   ],
+   "answer": 0,
+   "explain": "Ada 4 buku.",
+   "img": "📕📗📘📙",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ten minus three is …",
+   "choices": [
+    "seven",
+    "four",
+    "nine",
+    "six"
+   ],
+   "answer": 0,
+   "explain": "10 − 3 = 7.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! My number is …",
+   "choices": [
+    "five",
+    "three",
+    "ten",
+    "nine"
+   ],
+   "answer": 0,
+   "explain": "5 = five.",
+   "img": "5️⃣",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "What is the number before ten?",
+   "choices": [
+    "nine",
+    "eight",
+    "seven",
+    "eleven"
+   ],
+   "answer": 0,
+   "explain": "… 9, 10.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "What is the number after two?",
+   "choices": [
+    "three",
+    "one",
+    "four",
+    "five"
+   ],
+   "answer": 0,
+   "explain": "2, 3 …",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! My number is …",
+   "choices": [
+    "nine",
+    "two",
+    "five",
+    "six"
+   ],
+   "answer": 0,
+   "explain": "9 = nine.",
+   "img": "9️⃣",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "How many dolls do you have?",
+   "choices": [
+    "I have four dolls.",
+    "I have eight dolls.",
+    "I have six dolls.",
+    "I have two dolls."
+   ],
+   "answer": 0,
+   "explain": "Ada 4 boneka.",
+   "img": "🧸🧸🧸🧸",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Look at the picture! My mother has …",
+   "choices": [
+    "eight umbrellas",
+    "six umbrellas",
+    "ten umbrellas",
+    "four umbrellas"
+   ],
+   "answer": 0,
+   "explain": "Ada 8 payung.",
+   "img": "☂️☂️☂️☂️☂️☂️☂️☂️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Andre has three rulers.\" Gambar yang benar adalah …",
+   "choices": [
+    "📏📏📏",
+    "📏📏📏📏📏",
+    "📏📏",
+    "✏️✏️✏️"
+   ],
+   "answer": 0,
+   "explain": "Three = 3.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! My number is …",
+   "choices": [
+    "three",
+    "ten",
+    "nine",
+    "two"
+   ],
+   "answer": 0,
+   "explain": "3 = three.",
+   "img": "3️⃣",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! My number is …",
+   "choices": [
+    "ten",
+    "one",
+    "seven",
+    "six"
+   ],
+   "answer": 0,
+   "explain": "10 = ten.",
+   "img": "🔟",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "What is the number before three?",
+   "choices": [
+    "two",
+    "four",
+    "six",
+    "one"
+   ],
+   "answer": 0,
+   "explain": "2, 3.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ten minus one is …",
+   "choices": [
+    "nine",
+    "seven",
+    "eight",
+    "ten"
+   ],
+   "answer": 0,
+   "explain": "10 − 1 = 9.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! My number is …",
+   "choices": [
+    "seven",
+    "four",
+    "five",
+    "one"
+   ],
+   "answer": 0,
+   "explain": "7 = seven.",
+   "img": "7️⃣",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "How many rulers do you have?",
+   "choices": [
+    "I have seven rulers.",
+    "I have four rulers.",
+    "I have nine rulers.",
+    "I have two rulers."
+   ],
+   "answer": 0,
+   "explain": "Ada 7 penggaris.",
+   "img": "📏📏📏📏📏📏📏",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "How many notebooks do you have?",
+   "choices": [
+    "I have eight notebooks.",
+    "I have six notebooks.",
+    "I have seven notebooks.",
+    "I have three notebooks."
+   ],
+   "answer": 0,
+   "explain": "Ada 8 buku tulis.",
+   "img": "📒📕📗📘📙📓📔📒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! I have … scissors.",
+   "choices": [
+    "five",
+    "one",
+    "nine",
+    "three"
+   ],
+   "answer": 0,
+   "explain": "Ada 5 gunting.",
+   "img": "✂️✂️✂️✂️✂️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Look at the picture! I have … clock in my house.",
+   "choices": [
+    "one",
+    "nine",
+    "ten",
+    "two"
+   ],
+   "answer": 0,
+   "explain": "Ada 1 jam.",
+   "img": "🕒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the board?",
+   "choices": [
+    "It is black.",
+    "It is white.",
+    "It is red.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Board → black.",
+   "img": "⬛",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the chocolate?",
+   "choices": [
+    "It is brown.",
+    "It is green.",
+    "It is pink.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Chocolate → brown.",
+   "img": "🍫",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the banana?",
+   "choices": [
+    "It is yellow.",
+    "It is blue.",
+    "It is purple.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Banana → yellow.",
+   "img": "🍌",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the bunch of grapes?",
+   "choices": [
+    "It is purple.",
+    "It is orange.",
+    "It is white.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Bunch of grapes → purple.",
+   "img": "🍇",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the carrot?",
+   "choices": [
+    "It is orange.",
+    "It is purple.",
+    "It is black.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Carrot → orange.",
+   "img": "🥕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the elephant?",
+   "choices": [
+    "It is grey.",
+    "It is yellow.",
+    "It is pink.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Elephant → grey.",
+   "img": "🐘",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the spinach?",
+   "choices": [
+    "It is green.",
+    "It is red.",
+    "It is brown.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Spinach → green.",
+   "img": "🥬",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the sea?",
+   "choices": [
+    "It is blue.",
+    "It is brown.",
+    "It is orange.",
+    "It is a circle."
+   ],
+   "answer": 0,
+   "explain": "Sea → blue.",
+   "img": "🌊",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "What color is the Indonesian flag?",
+   "choices": [
+    "red and white",
+    "red and blue",
+    "blue and white",
+    "green and yellow"
+   ],
+   "answer": 0,
+   "explain": "Merah putih = red and white.",
+   "img": "🇮🇩",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "This is a sunflower. The color is …",
+   "choices": [
+    "yellow",
+    "pink",
+    "purple",
+    "blue"
+   ],
+   "answer": 0,
+   "explain": "Bunga matahari kuning.",
+   "img": "🌻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "The color of your grandmother's hair is …",
+   "choices": [
+    "white",
+    "red",
+    "green",
+    "blue"
+   ],
+   "answer": 0,
+   "explain": "Rambut nenek biasanya putih (uban).",
+   "img": "👵",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "\"This is a green leaf.\" Gambar yang benar adalah …",
+   "choices": [
+    "🍃",
+    "🌊",
+    "🍫",
+    "🍎"
+   ],
+   "answer": 0,
+   "explain": "Green leaf = daun hijau.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Look at the picture! This is a …",
+   "choices": [
+    "circle",
+    "triangle",
+    "square",
+    "star"
+   ],
+   "answer": 0,
+   "explain": "Bulat = circle.",
+   "img": "⚪",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "\"There are three squares.\" Gambar yang benar adalah …",
+   "choices": [
+    "🟥🟥🟥",
+    "🔺🔺🔺🔺",
+    "⚪⚪",
+    "🟥🟥"
+   ],
+   "answer": 0,
+   "explain": "Three squares = 3 persegi.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "This is a blackboard. Its color is … and its shape is …",
+   "choices": [
+    "black, rectangle",
+    "white, square",
+    "brown, triangle",
+    "red, circle"
+   ],
+   "answer": 0,
+   "explain": "Papan tulis hitam berbentuk persegi panjang.",
+   "img": "⬛",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 3,
+   "q": "This is a traffic sign. It is a red triangle. Its color is … and its shape is …",
+   "choices": [
+    "red, triangle",
+    "black, square",
+    "white, oval",
+    "blue, circle"
+   ],
+   "answer": 0,
+   "explain": "Rambu segitiga merah.",
+   "img": "🔺",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "\"Lonjong\" in English is …",
+   "choices": [
+    "oval",
+    "square",
+    "circle",
+    "triangle"
+   ],
+   "answer": 0,
+   "explain": "Lonjong = oval.",
+   "img": "🥚",
+   "imgSpeak": "",
+   "lembar": true
+  }
+ ],
+ "tik": [
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Cara berpikir yang terstruktur dan logis disebut …",
+   "choices": [
+    "berpikir komputasional",
+    "pola",
+    "data",
+    "mengacak"
+   ],
+   "answer": 0,
+   "explain": "Berpikir komputasional = berpikir runtut dan logis.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Sekumpulan informasi disebut …",
+   "choices": [
+    "data",
+    "pola",
+    "algoritma",
+    "monitor"
+   ],
+   "answer": 0,
+   "explain": "Data = kumpulan informasi/keterangan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Urutan langkah-langkah untuk menyelesaikan suatu masalah disebut …",
+   "choices": [
+    "algoritma",
+    "mengurutkan",
+    "mengelompokkan",
+    "pola"
+   ],
+   "answer": 0,
+   "explain": "Algoritma = urutan langkah.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Mandi pagi adalah tugas besar. Salah satu tugas kecil dari mandi pagi adalah …",
+   "choices": [
+    "menggosok gigi",
+    "memakai sepatu",
+    "bermain bola",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Tugas besar diurai menjadi tugas kecil.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Sesuatu yang bentuk atau warnanya berulang dengan teratur disebut …",
+   "choices": [
+    "pola",
+    "algoritma",
+    "data",
+    "berpikir komputasional"
+   ],
+   "answer": 0,
+   "explain": "Pola = berulang teratur.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "1 – 2 – 3 – 4 – 5. Angka disusun dengan rapi. Ini contoh …",
+   "choices": [
+    "mengurutkan data",
+    "mengacak data",
+    "membandingkan data",
+    "membuang data"
+   ],
+   "answer": 0,
+   "explain": "Disusun dari kecil ke besar = mengurutkan.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Edo ingin membuat teh manis.\n1. Tuang air panas\n2. Ambil gelas\n3. Masukkan gula\nUrutan algoritma yang benar adalah …",
+   "choices": [
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Ambil gelas, masukkan gula, tuang air panas.",
+   "img": "🍵",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Bola Dio 🏀 besar, bola Tia ⚽ kecil. Perbedaannya adalah …",
+   "choices": [
+    "Bola Dio lebih besar daripada bola Tia.",
+    "Bola Dio lebih kecil daripada bola Tia.",
+    "Bola Dio sama besar dengan bola Tia.",
+    "Bola Tia lebih besar daripada bola Dio."
+   ],
+   "answer": 0,
+   "explain": "Membandingkan ukuran.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Buku Made 📚 (1 tumpuk), buku Putu 📚📚 (2 tumpuk). Perbedaannya adalah …",
+   "choices": [
+    "Buku Made lebih sedikit daripada buku Putu.",
+    "Buku Made lebih banyak daripada buku Putu.",
+    "Buku Made sama banyak dengan buku Putu.",
+    "Buku Putu lebih sedikit daripada buku Made."
+   ],
+   "answer": 0,
+   "explain": "1 lebih sedikit dari 2.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Menemukan perbedaan dari beberapa data disebut …",
+   "choices": [
+    "membandingkan data",
+    "mengelompokkan data",
+    "mengurutkan data",
+    "menghapus data"
+   ],
+   "answer": 0,
+   "explain": "Mencari beda = membandingkan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Memisahkan data menurut kesamaannya disebut …",
+   "choices": [
+    "mengelompokkan data",
+    "mengurutkan data",
+    "membandingkan data",
+    "mengacak data"
+   ],
+   "answer": 0,
+   "explain": "Yang sama dikumpulkan = mengelompokkan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Kelompok benda yang digunakan untuk belajar adalah …",
+   "choices": [
+    "buku, pensil, penghapus",
+    "piring, sendok, garpu",
+    "baju, celana, topi",
+    "sapu, ember, pel"
+   ],
+   "answer": 0,
+   "explain": "Alat belajar = alat tulis.",
+   "img": "📚✏️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Bilangan 1, 3, 2 diurutkan dari yang paling kecil menjadi …",
+   "choices": [
+    "1, 2, 3",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "answer": 0,
+   "explain": "Kecil ke besar.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Bus A besar, bus B kecil, bus C sedang. Urutan dari yang TERBESAR ke terkecil adalah …",
+   "choices": [
+    "A – C – B",
+    "B – C – A",
+    "B – A – C",
+    "C – A – B"
+   ],
+   "answer": 0,
+   "explain": "Besar (A), sedang (C), kecil (B).",
+   "img": "🚌",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 5,
+   "q": "Adi mau memakai sepatu.\n1. Masukkan kaki ke dalam sepatu\n2. Pakai kaus kaki yang bersih\n3. Ikat tali sepatu\nUrutan yang benar adalah …",
+   "choices": [
+    "2 – 1 – 3",
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "1 – 3 – 2"
+   ],
+   "answer": 0,
+   "explain": "Kaus kaki dulu, lalu sepatu, lalu ikat tali.",
+   "img": "👟",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Lani menaruh semua krayon ungu di kotak A dan semua krayon biru di kotak B. Lani sedang … warnanya.",
+   "choices": [
+    "mengelompokkan",
+    "membuang",
+    "mengacak",
+    "mewarnai"
+   ],
+   "answer": 0,
+   "explain": "Dipisah menurut warna = mengelompokkan.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "⭐ ⭐ ⭐ … Bentuk untuk melengkapi pola adalah …",
+   "choices": [
+    "⭐",
+    "🔵",
+    "🖤",
+    "🔺"
+   ],
+   "answer": 0,
+   "explain": "Polanya bintang terus.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Saat ada tugas besar seperti membersihkan rumah, agar terasa ringan kita …",
+   "choices": [
+    "mengurai tugas menjadi tugas-tugas kecil",
+    "menangis",
+    "membiarkannya saja",
+    "menyuruh adik semuanya"
+   ],
+   "answer": 0,
+   "explain": "Tugas besar dipecah jadi tugas kecil.",
+   "img": "🧹",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "A – B – C – D – E. Huruf disusun dengan rapi. Ini contoh …",
+   "choices": [
+    "mengurutkan data",
+    "mengacak data",
+    "membandingkan data",
+    "menghapus data"
+   ],
+   "answer": 0,
+   "explain": "Urut sesuai abjad.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Pepaya, pisang, wortel. Yang BUKAN buah-buahan adalah …",
+   "choices": [
+    "wortel",
+    "pepaya",
+    "pisang",
+    "semuanya buah"
+   ],
+   "answer": 0,
+   "explain": "Wortel adalah sayuran.",
+   "img": "🥕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Merapikan kamar diurai menjadi tugas kecil. Yang termasuk tugas kecilnya adalah …",
+   "choices": [
+    "memasukkan mainan ke kotak",
+    "menonton TV",
+    "tidur siang",
+    "bermain di luar"
+   ],
+   "answer": 0,
+   "explain": "Tugas kecil: memasukkan mainan, menyapu, merapikan buku.",
+   "img": "🧸📦",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Mencuci tangan: urutan pertama yang benar adalah …",
+   "choices": [
+    "menggunakan sabun pada telapak tangan",
+    "mengeringkan tangan",
+    "membilas tangan",
+    "menggosok punggung tangan"
+   ],
+   "answer": 0,
+   "explain": "Sabun dulu, gosok, bilas, lalu keringkan.",
+   "img": "🧼",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Ban sepeda berbentuk … ",
+   "choices": [
+    "lingkaran",
+    "segitiga",
+    "persegi",
+    "persegi panjang"
+   ],
+   "answer": 0,
+   "explain": "Ban = lingkaran.",
+   "img": "🚲",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Potongan pizza berbentuk …",
+   "choices": [
+    "segitiga",
+    "lingkaran",
+    "persegi",
+    "oval"
+   ],
+   "answer": 0,
+   "explain": "Potongan pizza = segitiga.",
+   "img": "🍕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Telur berbentuk …",
+   "choices": [
+    "oval",
+    "segitiga",
+    "persegi",
+    "persegi panjang"
+   ],
+   "answer": 0,
+   "explain": "Telur lonjong = oval.",
+   "img": "🥚",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "Pintu dan jendela berbentuk …",
+   "choices": [
+    "persegi panjang",
+    "lingkaran",
+    "segitiga",
+    "oval"
+   ],
+   "answer": 0,
+   "explain": "Pintu = persegi panjang.",
+   "img": "🚪",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Ada 5 es krim di kiri dan 3 es krim di kanan. Yang kiri lebih …",
+   "choices": [
+    "banyak",
+    "sedikit",
+    "kecil",
+    "sama"
+   ],
+   "answer": 0,
+   "explain": "5 lebih banyak dari 3.",
+   "img": "🍦🍦🍦🍦🍦 🍦🍦🍦",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 5,
+   "q": "Ada 6 ikan di kiri dan 6 ikan di kanan. Banyaknya …",
+   "choices": [
+    "sama",
+    "lebih banyak",
+    "lebih sedikit",
+    "kurang"
+   ],
+   "answer": 0,
+   "explain": "6 = 6.",
+   "img": "🐟🐟🐟🐟🐟🐟 🐟🐟🐟🐟🐟🐟",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "6, 1, 3, 2 diurutkan dari yang terkecil menjadi …",
+   "choices": [
+    "1, 2, 3, 6",
+    "6, 3, 2, 1",
+    "1, 3, 2, 6",
+    "2, 1, 3, 6"
+   ],
+   "answer": 0,
+   "explain": "Kecil ke besar.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "7, 10, 8, 6 diurutkan dari yang terbesar menjadi …",
+   "choices": [
+    "10, 8, 7, 6",
+    "6, 7, 8, 10",
+    "10, 7, 8, 6",
+    "8, 10, 7, 6"
+   ],
+   "answer": 0,
+   "explain": "Besar ke kecil.",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 5,
+   "q": "a, b, c, …, e. Huruf yang hilang adalah …",
+   "choices": [
+    "d",
+    "f",
+    "g",
+    "b"
+   ],
+   "answer": 0,
+   "explain": "a b c d e.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "TIK adalah singkatan dari …",
+   "choices": [
+    "Teknologi Informasi dan Komunikasi",
+    "Central Processing Unit",
+    "Tetikus Komputer",
+    "Tombol Internet Komputer"
+   ],
+   "answer": 0,
+   "explain": "TIK = Teknologi Informasi dan Komunikasi.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Cara kita berbicara dan saling bertegur sapa dengan teman disebut …",
+   "choices": [
+    "komunikasi",
+    "menghitung",
+    "mengurutkan",
+    "menggambar"
+   ],
+   "answer": 0,
+   "explain": "Berbicara = berkomunikasi.",
+   "img": "🗣️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Asap api dan daun lontar adalah contoh alat komunikasi …",
+   "choices": [
+    "tradisional",
+    "baru",
+    "modern",
+    "listrik"
+   ],
+   "answer": 0,
+   "explain": "Cara lama = tradisional.",
+   "img": "🔥💨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Agar alat komunikasi modern bisa menyala, kita membutuhkan …",
+   "choices": [
+    "listrik",
+    "api",
+    "air",
+    "angin"
+   ],
+   "answer": 0,
+   "explain": "HP, komputer butuh listrik/baterai.",
+   "img": "🔌",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 1,
+   "q": "Budi ingin mengirim pesan tertulis kepada nenek yang tinggal jauh. Ia punya kentongan dan telepon genggam. Alat yang sebaiknya dipakai …",
+   "choices": [
+    "telepon genggam, karena bisa mengirim pesan tertulis jarak jauh",
+    "kentongan, karena untuk memberi tanda",
+    "keduanya, karena fungsinya sama",
+    "tidak ada yang bisa"
+   ],
+   "answer": 0,
+   "explain": "HP bisa mengirim pesan tertulis.",
+   "img": "📱",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar disebut …",
+   "choices": [
+    "keyboard",
+    "monitor",
+    "mouse",
+    "CPU"
+   ],
+   "answer": 0,
+   "explain": "Itu keyboard (papan ketik).",
+   "img": "⌨️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Ayu menyalakan komputer:\n1. Tekan tombol power CPU\n2. Colokkan kabel ke listrik\n3. Tekan tombol power monitor\n4. Tunggu sampai menyala\nKomputer belum menyala. Apa yang salah?",
+   "choices": [
+    "Kabel harus dicolok ke listrik sebelum tombol power CPU ditekan.",
+    "Tombol monitor ditekan sebelum CPU.",
+    "Monitor harus dinyalakan paling awal.",
+    "Tidak ada yang salah."
+   ],
+   "answer": 0,
+   "explain": "Colokkan kabel dulu, baru tekan power.",
+   "img": "🔌🖥️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Orang yang sedang menggunakan komputer disebut …",
+   "choices": [
+    "brainware",
+    "hardware",
+    "software",
+    "keyboard"
+   ],
+   "answer": 0,
+   "explain": "Brainware = pengguna komputer.",
+   "img": "🧑‍💻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Jika kabel langsung dicabut saat komputer menyala, komputer bisa …",
+   "choices": [
+    "rusak",
+    "senang",
+    "sehat",
+    "lebih cepat"
+   ],
+   "answer": 0,
+   "explain": "Matikan komputer dengan benar dulu.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Saat mouse digeser, kursor ikut bergerak. Kursor berbentuk gambar …",
+   "choices": [
+    "panah",
+    "bintang",
+    "kotak",
+    "bulan"
+   ],
+   "answer": 0,
+   "explain": "Kursor mouse = panah.",
+   "img": "🖱️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Bagian komputer yang menampilkan gambar dan tulisan adalah …",
+   "choices": [
+    "monitor",
+    "mouse",
+    "keyboard",
+    "CPU"
+   ],
+   "answer": 0,
+   "explain": "Monitor = layar.",
+   "img": "🖥️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar disebut …",
+   "choices": [
+    "mouse",
+    "keyboard",
+    "monitor",
+    "speaker"
+   ],
+   "answer": 0,
+   "explain": "Mouse (tetikus).",
+   "img": "🖱️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Kotak tempat \"otak\" komputer yang punya tombol power disebut …",
+   "choices": [
+    "CPU",
+    "monitor",
+    "mouse",
+    "keyboard"
+   ],
+   "answer": 0,
+   "explain": "CPU = otak komputer.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Urutan menyalakan komputer yang benar adalah …",
+   "choices": [
+    "colok kabel → power CPU → power monitor → tunggu menyala",
+    "power monitor → colok kabel → tunggu → power CPU",
+    "tunggu menyala → colok kabel → power CPU → power monitor",
+    "power CPU → tunggu → colok kabel → power monitor"
+   ],
+   "answer": 0,
+   "explain": "Kabel listrik dulu, lalu CPU, monitor, tunggu.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kentongan termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Kentongan = TIK tradisional.",
+   "img": "🪘",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Terompet termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Terompet = TIK tradisional.",
+   "img": "📯",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Surat termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Surat = TIK tradisional.",
+   "img": "✉️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Asap api termasuk alat TIK …",
+   "choices": [
+    "tradisional",
+    "modern",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Asap api = TIK tradisional.",
+   "img": "🔥💨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Telepon termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Telepon = TIK modern.",
+   "img": "☎️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Komputer termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Komputer = TIK modern.",
+   "img": "🖥️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Laptop termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Laptop = TIK modern.",
+   "img": "💻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Radio termasuk alat TIK …",
+   "choices": [
+    "modern",
+    "tradisional",
+    "mainan",
+    "alat makan"
+   ],
+   "answer": 0,
+   "explain": "Radio = TIK modern.",
+   "img": "📻",
+   "imgSpeak": "",
+   "lembar": true
+  }
+ ],
+ "pancasila": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Keterangan diri seseorang disebut …",
+   "choices": [
+    "identitas",
+    "karakter",
+    "mainan",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Identitas = keterangan diri.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Yang merupakan identitas diri adalah …",
+   "choices": [
+    "nama",
+    "mobil",
+    "sepeda",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Nama adalah identitas.",
+   "img": "🪪",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat berkenalan, kita menyebutkan …",
+   "choices": [
+    "nama",
+    "jabat tangan",
+    "harga baju",
+    "mainan"
+   ],
+   "answer": 0,
+   "explain": "Sebutkan nama saat berkenalan.",
+   "img": "🤝",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Setiap orang memiliki nama yang diberikan oleh …",
+   "choices": [
+    "orang tua",
+    "Tuhan",
+    "teman",
+    "guru"
+   ],
+   "answer": 0,
+   "explain": "Nama diberikan orang tua.",
+   "img": "👨‍👩‍👧",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Nama memiliki arti, yaitu sebuah …",
+   "choices": [
+    "doa",
+    "mainan",
+    "hadiah",
+    "lagu"
+   ],
+   "answer": 0,
+   "explain": "Nama adalah doa dari orang tua.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tuhan menciptakan setiap orang …",
+   "choices": [
+    "berbeda",
+    "sama",
+    "kembar semua",
+    "tanpa nama"
+   ],
+   "answer": 0,
+   "explain": "Setiap orang unik.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Seragam anak SD berwarna putih dan …",
+   "choices": [
+    "merah",
+    "biru",
+    "hijau",
+    "cokelat"
+   ],
+   "answer": 0,
+   "explain": "Seragam SD putih merah.",
+   "img": "👕",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Kelengkapan seragam yang dipakai di kepala disebut …",
+   "choices": [
+    "topi",
+    "sabuk",
+    "dasi",
+    "sepatu"
+   ],
+   "answer": 0,
+   "explain": "Topi di kepala.",
+   "img": "🧢",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Rok biasanya dipakai oleh anak …",
+   "choices": [
+    "perempuan",
+    "laki-laki",
+    "bayi",
+    "kakek"
+   ],
+   "answer": 0,
+   "explain": "Rok untuk anak perempuan.",
+   "img": "👗",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Aku dan teman-temanku berbeda. Sikap yang harus dimiliki adalah saling …",
+   "choices": [
+    "menghargai",
+    "mengejek",
+    "menjauhi",
+    "bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Perbedaan harus dihargai.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Memiliki teman membuat kita merasa …",
+   "choices": [
+    "senang",
+    "takut",
+    "sedih",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Berteman itu menyenangkan.",
+   "img": "😊",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Jika teman berbeda agama, kita harus …",
+   "choices": [
+    "menghormati",
+    "mengejek",
+    "menjauhi",
+    "memaksa"
+   ],
+   "answer": 0,
+   "explain": "Hormati perbedaan agama.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Contoh ciri fisik seseorang adalah …",
+   "choices": [
+    "berambut ikal",
+    "memakai celana",
+    "penyabar",
+    "suka menyanyi"
+   ],
+   "answer": 0,
+   "explain": "Ciri fisik = yang terlihat di tubuh (rambut, kulit, tinggi).",
+   "img": "👧",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Dika suka bermain bola. Itu adalah …",
+   "choices": [
+    "hobi",
+    "aturan",
+    "hukuman",
+    "suku"
+   ],
+   "answer": 0,
+   "explain": "Kegemaran = hobi.",
+   "img": "⚽",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Suku Loloan berasal dari …",
+   "choices": [
+    "Bali",
+    "Jakarta",
+    "Jawa",
+    "Papua"
+   ],
+   "answer": 0,
+   "explain": "Suku Loloan ada di Jembrana, Bali.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Setiap orang memiliki watak yang …",
+   "choices": [
+    "berbeda-beda",
+    "sama",
+    "sempurna",
+    "jahat"
+   ],
+   "answer": 0,
+   "explain": "Watak setiap orang berbeda.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Karina dari suku Gayo, Devika dari suku Jawa. Keberagaman mereka adalah …",
+   "choices": [
+    "suku",
+    "agama",
+    "hobi",
+    "umur"
+   ],
+   "answer": 0,
+   "explain": "Gayo dan Jawa adalah suku.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Saat bertemu guru pada pagi hari, kita mengucapkan …",
+   "choices": [
+    "selamat pagi",
+    "selamat makan",
+    "selamat tidur",
+    "selamat malam"
+   ],
+   "answer": 0,
+   "explain": "Pagi → selamat pagi.",
+   "img": "🌅",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Kamu pandai melukis. Temanmu ingin belajar denganmu. Sebaiknya kamu …",
+   "choices": [
+    "mengajari",
+    "mengejek",
+    "menolak",
+    "pergi"
+   ],
+   "answer": 0,
+   "explain": "Berbagi ilmu dengan teman.",
+   "img": "🎨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat bangun tidur di pagi hari, kita sebaiknya …",
+   "choices": [
+    "merapikan tempat tidur",
+    "tidur lagi",
+    "bermain",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Rapikan tempat tidur.",
+   "img": "🛏️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum berangkat ke sekolah, kita harus …",
+   "choices": [
+    "berpamitan kepada orang tua",
+    "bermain di luar",
+    "langsung pergi",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Pamit dan salim orang tua.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat orang tua sedang berbicara, kita harus …",
+   "choices": [
+    "mendengarkan dengan baik",
+    "berteriak",
+    "menutup telinga",
+    "pergi begitu saja"
+   ],
+   "answer": 0,
+   "explain": "Dengarkan orang tua.",
+   "img": "👂",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat bermain bersama teman, kita harus mengikuti …",
+   "choices": [
+    "aturan",
+    "keinginan sendiri",
+    "kemauan teman saja",
+    "yang curang"
+   ],
+   "answer": 0,
+   "explain": "Bermain harus sesuai aturan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Contoh permainan tradisional adalah …",
+   "choices": [
+    "congklak",
+    "bermain gawai",
+    "menonton televisi",
+    "game online"
+   ],
+   "answer": 0,
+   "explain": "Congklak = permainan tradisional.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "(1) Mengikuti aturan saat bermain\n(2) Boleh merebut mainan teman\n(3) Bergiliran saat bermain\n(4) Boleh marah jika kalah\nPernyataan yang benar ditunjukkan nomor …",
+   "choices": [
+    "(1) dan (3)",
+    "(2) dan (4)",
+    "(1) dan (4)",
+    "(2) dan (3)"
+   ],
+   "answer": 0,
+   "explain": "Taat aturan dan bergiliran.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Devika suka bermain bola basket. Hobi Devika adalah …",
+   "choices": [
+    "olahraga",
+    "memasak",
+    "membaca",
+    "menari"
+   ],
+   "answer": 0,
+   "explain": "Basket = olahraga.",
+   "img": "🏀",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Saat melaksanakan piket, kita harus …",
+   "choices": [
+    "bekerja sama",
+    "meninggalkan kelas",
+    "bermain",
+    "tidur"
+   ],
+   "answer": 0,
+   "explain": "Piket dikerjakan bersama.",
+   "img": "🧹",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Aturan di rumah harus kita …",
+   "choices": [
+    "patuhi",
+    "langgar",
+    "lupakan",
+    "ejek"
+   ],
+   "answer": 0,
+   "explain": "Aturan dipatuhi.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Kita tinggal bersama …",
+   "choices": [
+    "orang tua",
+    "sepupu",
+    "teman sekelas",
+    "guru"
+   ],
+   "answer": 0,
+   "explain": "Kita tinggal bersama orang tua.",
+   "img": "👨‍👩‍👧",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Aturan di rumah harus ditaati oleh …",
+   "choices": [
+    "semua anggota keluarga",
+    "ibu dan ayah saja",
+    "kakek dan nenek saja",
+    "adik saja"
+   ],
+   "answer": 0,
+   "explain": "Semua anggota keluarga.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah pulang sekolah, kita meletakkan sepatu di …",
+   "choices": [
+    "rak sepatu",
+    "atas meja makan",
+    "kamar ibu",
+    "tempat tidur"
+   ],
+   "answer": 0,
+   "explain": "Sepatu di rak sepatu.",
+   "img": "👟",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Bangun kesiangan merupakan sikap …",
+   "choices": [
+    "tidak menaati aturan",
+    "disiplin",
+    "menaati aturan",
+    "rajin"
+   ],
+   "answer": 0,
+   "explain": "Kesiangan = tidak disiplin.",
+   "img": "⏰",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ketika orang tua memberi nasihat, kita tidak mendengarkan. Sikap ini termasuk …",
+   "choices": [
+    "tidak menaati aturan",
+    "sopan",
+    "baik",
+    "disiplin"
+   ],
+   "answer": 0,
+   "explain": "Harus mendengarkan nasihat.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Pada malam hari saat waktunya tidur, kita harus …",
+   "choices": [
+    "gosok gigi dan berdoa",
+    "bertengkar dengan adik",
+    "berteriak-teriak",
+    "bermain HP"
+   ],
+   "answer": 0,
+   "explain": "Gosok gigi dan berdoa sebelum tidur.",
+   "img": "🪥🙏",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Karina membuat kolase di teras, lalu langsung bermain dan lupa membersihkan sampahnya. Sikap Karina mencerminkan …",
+   "choices": [
+    "melanggar aturan",
+    "taat aturan",
+    "rajin",
+    "disiplin"
+   ],
+   "answer": 0,
+   "explain": "Harus membereskan sampah sendiri.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah bangun tidur, kita sebaiknya …",
+   "choices": [
+    "mandi",
+    "bermain",
+    "tidur lagi",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Pagi: mandi.",
+   "img": "🛁",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Setelah pulang sekolah pada siang hari, kita sebaiknya …",
+   "choices": [
+    "meletakkan tas pada tempatnya",
+    "membuang tas",
+    "langsung bermain",
+    "melempar tas"
+   ],
+   "answer": 0,
+   "explain": "Tas diletakkan pada tempatnya.",
+   "img": "🎒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum makan siang, kita harus …",
+   "choices": [
+    "mencuci tangan",
+    "bermain",
+    "tidur",
+    "berlari"
+   ],
+   "answer": 0,
+   "explain": "Cuci tangan sebelum makan.",
+   "img": "🧼",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pada malam hari setelah belajar, kita sebaiknya …",
+   "choices": [
+    "menyiapkan perlengkapan sekolah untuk besok",
+    "bermain sampai larut",
+    "berlari-lari",
+    "menonton TV sampai pagi"
+   ],
+   "answer": 0,
+   "explain": "Siapkan buku untuk besok.",
+   "img": "📚",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum tidur malam, kita sebaiknya …",
+   "choices": [
+    "menggosok gigi",
+    "bermain terus",
+    "menonton TV sampai larut",
+    "makan permen"
+   ],
+   "answer": 0,
+   "explain": "Gosok gigi sebelum tidur.",
+   "img": "🪥",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Mematuhi aturan di rumah membuat keluarga menjadi …",
+   "choices": [
+    "tertib dan nyaman",
+    "berantakan",
+    "tidak teratur",
+    "sering bertengkar"
+   ],
+   "answer": 0,
+   "explain": "Aturan membuat rumah tertib.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Sebelum pergi bermain, kita harus … kepada orang tua.",
+   "choices": [
+    "berpamitan",
+    "berteriak",
+    "bersembunyi",
+    "marah"
+   ],
+   "answer": 0,
+   "explain": "Pamit dulu.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Membakar sampah dapat mencemari …",
+   "choices": [
+    "lingkungan",
+    "sesak napas",
+    "selokan",
+    "makanan"
+   ],
+   "answer": 0,
+   "explain": "Asap bakar sampah mencemari lingkungan.",
+   "img": "🔥",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Menjaga lingkungan yang bersih dan sehat adalah … kita.",
+   "choices": [
+    "tanggung jawab",
+    "hak",
+    "mainan",
+    "hadiah"
+   ],
+   "answer": 0,
+   "explain": "Kita bertanggung jawab menjaga kebersihan.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Salah satu manfaat menjaga kebersihan rumah adalah …",
+   "choices": [
+    "rumah menjadi sehat",
+    "rumah menjadi kotor",
+    "rumah menjadi berantakan",
+    "banyak nyamuk"
+   ],
+   "answer": 0,
+   "explain": "Rumah bersih = sehat.",
+   "img": "🏠✨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Ibu sedang membersihkan rumah, tetapi Rani ingin bermain. Sikap yang sebaiknya dilakukan Rani adalah …",
+   "choices": [
+    "membantu Ibu terlebih dahulu",
+    "membiarkan Ibu bekerja sendiri",
+    "pergi bermain tanpa izin",
+    "menonton TV"
+   ],
+   "answer": 0,
+   "explain": "Bantu Ibu dulu.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Salah satu manfaat mematuhi aturan di rumah adalah …",
+   "choices": [
+    "keluarga menjadi rukun",
+    "keluarga sering bertengkar",
+    "rumah menjadi berantakan",
+    "adik menangis"
+   ],
+   "answer": 0,
+   "explain": "Taat aturan → rukun.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Agar kehidupan di rumah tertib dan nyaman, setiap anggota keluarga harus …",
+   "choices": [
+    "mematuhi aturan",
+    "melanggar aturan",
+    "membuat keributan",
+    "bermain terus"
+   ],
+   "answer": 0,
+   "explain": "Patuhi aturan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Lingkungan yang bersih memiliki udara yang …",
+   "answer": "segar",
+   "accept": [
+    "bersih",
+    "sejuk"
+   ],
+   "explain": "Udara segar dan bersih.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kegiatan membersihkan lingkungan yang dilakukan bersama-sama disebut …",
+   "answer": "gotong royong",
+   "accept": [
+    "kerja bakti",
+    "gotong-royong"
+   ],
+   "explain": "Gotong royong / kerja bakti.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita tidak boleh bermain di tengah …",
+   "answer": "jalan",
+   "accept": [
+    "jalan raya"
+   ],
+   "explain": "Berbahaya bermain di jalan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Bermain bersama teman harus saling …",
+   "answer": "menghargai",
+   "accept": [
+    "menolong",
+    "berbagi",
+    "bergantian",
+    "menyayangi",
+    "mengalah"
+   ],
+   "explain": "Saling menghargai / berbagi.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Kita tidak boleh bermain di tempat yang …",
+   "answer": "berbahaya",
+   "accept": [
+    "bahaya",
+    "kotor",
+    "licin"
+   ],
+   "explain": "Tempat berbahaya.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "type": "input",
+   "q": "Tempat bermain yang bersih membuat kita merasa …",
+   "answer": "nyaman",
+   "accept": [
+    "senang",
+    "sehat",
+    "aman"
+   ],
+   "explain": "Nyaman dan senang.",
+   "lembar": true
+  }
+ ],
+ "agama_hindu": [
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Contoh perilaku menyayangi manusia dan diri sendiri adalah …",
+   "choices": [
+    "rukun dengan teman",
+    "merawat tanaman",
+    "memberi makan hewan",
+    "menyiram bunga"
+   ],
+   "answer": 0,
+   "explain": "Menyayangi sesama manusia = rukun.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Gambar berikut menyayangi ciptaan Sang Hyang Widhi, KECUALI …",
+   "choices": [
+    "👦🤜👦 berkelahi",
+    "👧🐈 menyayangi kucing",
+    "🧒🌳💧 menyiram pohon",
+    "👦🍚🐈 memberi makan hewan"
+   ],
+   "answer": 0,
+   "explain": "Berkelahi tidak menyayangi sesama.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Cara menyayangi manusia dan diri sendiri yaitu …",
+   "choices": [
+    "saling menghormati",
+    "saling mengejek",
+    "berkelahi",
+    "berbohong"
+   ],
+   "answer": 0,
+   "explain": "Saling menghormati.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Batu termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "benda mati",
+    "hewan",
+    "tumbuhan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Batu = benda mati.",
+   "img": "🪨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ikan termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "hewan",
+    "benda mati",
+    "tumbuhan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Ikan = hewan.",
+   "img": "🐠",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Pohon termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "tumbuhan",
+    "benda mati",
+    "hewan",
+    "manusia"
+   ],
+   "answer": 0,
+   "explain": "Pohon = tumbuhan.",
+   "img": "🌳",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Anak termasuk ciptaan Sang Hyang Widhi kelompok …",
+   "choices": [
+    "manusia",
+    "benda mati",
+    "hewan",
+    "tumbuhan"
+   ],
+   "answer": 0,
+   "explain": "Anak = manusia.",
+   "img": "🧒",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menginjak tanaman\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🦶🌱",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menangkap kupu-kupu sembarangan\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🥅🦋",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Memetik bunga sembarangan\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👧✋🌺",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Merusak pohon\" termasuk sikap …",
+   "choices": [
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👦🪓🌳",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "\"Menjaga kebersihan lingkungan\" termasuk sikap …",
+   "choices": [
+    "menyayangi ciptaan Sang Hyang Widhi",
+    "tidak menyayangi ciptaan Sang Hyang Widhi",
+    "Tri Murti",
+    "Sapta Kanda"
+   ],
+   "answer": 0,
+   "explain": "Kita harus menyayangi semua ciptaan-Nya.",
+   "img": "👧🧹",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tokoh Ramayana berkulit biru yang membawa busur panah adalah …",
+   "choices": [
+    "Sang Rama",
+    "Rahwana",
+    "Hanoman",
+    "Laksmana"
+   ],
+   "answer": 0,
+   "explain": "Rama digambarkan berkulit biru dengan busur.",
+   "img": "🏹",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Tokoh Ramayana yang berkepala sepuluh adalah …",
+   "choices": [
+    "Rahwana",
+    "Rama",
+    "Sita",
+    "Hanoman"
+   ],
+   "answer": 0,
+   "explain": "Rahwana = Dasamuka (sepuluh kepala).",
+   "img": "👹",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Tokoh Rama, Sita, dan Hanoman memiliki sifat …",
+   "choices": [
+    "baik",
+    "tidak baik",
+    "jahat",
+    "sombong"
+   ],
+   "answer": 0,
+   "explain": "Mereka teladan dharma.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Mengucapkan kata terima kasih termasuk bagian Tri Kaya Parisudha …",
+   "choices": [
+    "Wacika",
+    "Manacika",
+    "Kayika",
+    "Moha"
+   ],
+   "answer": 0,
+   "explain": "Ucapan baik = Wacika.",
+   "img": "🤝💬",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Belajar dengan rajin termasuk bagian Tri Kaya Parisudha …",
+   "choices": [
+    "Kayika",
+    "Manacika",
+    "Wacika",
+    "Mada"
+   ],
+   "answer": 0,
+   "explain": "Perbuatan baik = Kayika.",
+   "img": "📖",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Berbicara kasar dan berpikir negatif TIDAK termasuk …",
+   "choices": [
+    "Tri Kaya Parisudha",
+    "Tri Mala",
+    "perbuatan buruk",
+    "Asubha Karma"
+   ],
+   "answer": 0,
+   "explain": "Itu perilaku yang harus dihindari.",
+   "img": "🗣️💢",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Menonton TV sepanjang hari termasuk Tri Kaya Parisudha atau bukan?",
+   "choices": [
+    "bukan",
+    "ya, Manacika",
+    "ya, Wacika",
+    "ya, Kayika"
+   ],
+   "answer": 0,
+   "explain": "Itu bukan contoh perilaku yang disucikan.",
+   "img": "📺",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "type": "input",
+   "q": "Asubha Karma artinya perbuatan …",
+   "answer": "buruk",
+   "accept": [
+    "tidak baik",
+    "yang buruk",
+    "jahat"
+   ],
+   "explain": "Asubha = buruk.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Menolong teman yang terjatuh contoh perilaku … Parisudha.",
+   "answer": "Kayika",
+   "accept": [],
+   "explain": "Kayika = perbuatan baik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "type": "input",
+   "q": "Mengucapkan salam \"Om Swastyastu\" contoh perilaku … Parisudha.",
+   "answer": "Wacika",
+   "accept": [],
+   "explain": "Wacika = ucapan baik.",
+   "lembar": true
+  }
+ ],
+ "bahasa_bali": [
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Paningalan (mata) gunanya untuk …",
+   "choices": [
+    "ngantenang / melihat 🏞️",
+    "ningehang / mendengar 📢",
+    "ngamah / makan 🍲",
+    "ngadut / mencium 👃"
+   ],
+   "answer": 0,
+   "explain": "Paningalan (mata) → ngantenang / melihat 🏞️.",
+   "img": "👁️",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kuping (telinga) gunanya untuk …",
+   "choices": [
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngamah / makan 🍲",
+    "ngaba / membawa 🧺"
+   ],
+   "answer": 0,
+   "explain": "Kuping (telinga) → ningehang / mendengar 📢.",
+   "img": "👂",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Layah (lidah) gunanya untuk …",
+   "choices": [
+    "ngrasayang / merasakan makanan 🍲",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngaba / membawa 🧺"
+   ],
+   "answer": 0,
+   "explain": "Layah (lidah) → ngrasayang / merasakan makanan 🍲.",
+   "img": "👅",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Lima (tangan) gunanya untuk …",
+   "choices": [
+    "ngaba / membawa 🧺",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️",
+    "ngrasayang / merasakan 🍲"
+   ],
+   "answer": 0,
+   "explain": "Lima (tangan) → ngaba / membawa 🧺.",
+   "img": "🤲",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Cunguh (hidung) gunanya untuk …",
+   "choices": [
+    "ngadut / mencium bau 🍔",
+    "ngaba / membawa 🧺",
+    "ningehang / mendengar 📢",
+    "ngantenang / melihat 🏞️"
+   ],
+   "answer": 0,
+   "explain": "Cunguh (hidung) → ngadut / mencium bau 🍔.",
+   "img": "👃",
+   "imgSpeak": "",
+   "choiceLang": "id",
+   "lembar": true
+  }
+ ],
+ "seni_rupa": [
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat yang biasa digunakan untuk membuat sketsa gambar adalah …",
+   "choices": [
+    "pensil grafit",
+    "sendok",
+    "gunting",
+    "lem"
+   ],
+   "answer": 0,
+   "explain": "Gambar dibuat dulu dengan pensil grafit.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Pensil grafit berwarna …",
+   "choices": [
+    "hitam",
+    "putih",
+    "warna-warni",
+    "merah"
+   ],
+   "answer": 0,
+   "explain": "Grafit menghasilkan warna hitam/abu-abu.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Bagian luar pensil grafit terbuat dari …",
+   "choices": [
+    "kayu",
+    "kertas",
+    "plastik",
+    "besi"
+   ],
+   "answer": 0,
+   "explain": "Pensil dibungkus kayu.",
+   "img": "✏️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "(1) Pulpen  (2) Gunting  (3) Pensil\nBenda yang termasuk alat tulis terdapat pada nomor …",
+   "choices": [
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(2) dan (3)",
+    "hanya (2)"
+   ],
+   "answer": 0,
+   "explain": "Gunting alat potong, bukan alat tulis.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat tulis yang digunakan untuk menebalkan gambar adalah …",
+   "choices": [
+    "spidol",
+    "rautan",
+    "penghapus",
+    "gunting"
+   ],
+   "answer": 0,
+   "explain": "Gambar ditebalkan dengan spidol.",
+   "img": "🖊️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Posisi duduk yang benar saat menggambar adalah …",
+   "choices": [
+    "tegak",
+    "bungkuk",
+    "jongkok",
+    "tiduran"
+   ],
+   "answer": 0,
+   "explain": "Duduk tegak agar punggung sehat.",
+   "img": "🪑",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Alat yang digunakan untuk membuat garis lurus adalah …",
+   "choices": [
+    "penggaris",
+    "rautan",
+    "penghapus",
+    "gunting"
+   ],
+   "answer": 0,
+   "explain": "Garis lurus → penggaris.",
+   "img": "📏",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 1,
+   "q": "Benda yang digunakan untuk merekatkan kertas adalah …",
+   "choices": [
+    "lem",
+    "gunting",
+    "rautan",
+    "penggaris"
+   ],
+   "answer": 0,
+   "explain": "Lem untuk merekatkan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Alat tajam untuk memotong kertas yang pisaunya bisa digeser keluar-masuk disebut …",
+   "choices": [
+    "cutter",
+    "penggaris",
+    "gunting",
+    "rautan"
+   ],
+   "answer": 0,
+   "explain": "Cutter (pisau lipat kertas). Hati-hati memakainya!",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 1,
+   "q": "Bahan pembuat krayon adalah …",
+   "choices": [
+    "lilin",
+    "tepung",
+    "tanah liat",
+    "kayu"
+   ],
+   "answer": 0,
+   "explain": "Krayon dibuat dari lilin dan pewarna.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Ada pewarna kering, ada juga pewarna …",
+   "choices": [
+    "basah",
+    "campuran",
+    "alami",
+    "panas"
+   ],
+   "answer": 0,
+   "explain": "Pewarna kering dan pewarna basah.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Pewarna kering artinya pewarna yang tidak memerlukan …",
+   "choices": [
+    "air",
+    "waktu",
+    "warna",
+    "kertas"
+   ],
+   "answer": 0,
+   "explain": "Pewarna kering dipakai tanpa air.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Yang termasuk pewarna kering adalah …",
+   "choices": [
+    "pensil warna",
+    "cat akrilik",
+    "cat air",
+    "cat poster"
+   ],
+   "answer": 0,
+   "explain": "Pensil warna, krayon = pewarna kering.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 2,
+   "q": "Teknik arsir dilakukan dengan membuat …",
+   "choices": [
+    "garis-garis berulang",
+    "warna pekat penuh",
+    "satu titik besar",
+    "tempelan kertas"
+   ],
+   "answer": 0,
+   "explain": "Arsir = garis-garis rapat berulang.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Krayon disebut juga …",
+   "choices": [
+    "pastel minyak",
+    "grafit",
+    "spidol",
+    "cat air"
+   ],
+   "answer": 0,
+   "explain": "Krayon = pastel minyak.",
+   "img": "🖍️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Warna yang dihasilkan krayon …",
+   "choices": [
+    "sedikit berminyak",
+    "samar sekali",
+    "basah seperti air",
+    "tidak berwarna"
+   ],
+   "answer": 0,
+   "explain": "Krayon mengandung lilin/minyak.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 2,
+   "q": "Teknik mewarnai secara pekat dan penuh disebut teknik …",
+   "choices": [
+    "blok",
+    "arsir",
+    "menyilang",
+    "titik"
+   ],
+   "answer": 0,
+   "explain": "Blok = warna penuh dan pekat.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Agar terlihat indah, gambar sebaiknya diberi …",
+   "choices": [
+    "warna",
+    "uang",
+    "air",
+    "lem"
+   ],
+   "answer": 0,
+   "explain": "Gambar diwarnai agar indah.",
+   "img": "🎨",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Benda pada gambar adalah …",
+   "choices": [
+    "krayon",
+    "spidol",
+    "pensil warna",
+    "kuas"
+   ],
+   "answer": 0,
+   "explain": "Itu krayon.",
+   "img": "🖍️🖍️🖍️🖍️",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "q": "Gambar yang sebaiknya diberi warna kuning adalah …",
+   "choices": [
+    "🍌 pisang",
+    "🍓 stroberi",
+    "🍇 anggur",
+    "🥦 brokoli"
+   ],
+   "answer": 0,
+   "explain": "Pisang matang berwarna kuning.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam adalah bahan yang berasal dari …",
+   "choices": [
+    "alam",
+    "buatan manusia",
+    "pabrik",
+    "toko mainan"
+   ],
+   "answer": 0,
+   "explain": "Bahan alam dari alam sekitar.",
+   "img": "🍂",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam merupakan ciptaan …",
+   "choices": [
+    "Tuhan",
+    "manusia",
+    "pabrik",
+    "robot"
+   ],
+   "answer": 0,
+   "explain": "Diciptakan Tuhan.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "(1) biji-bijian  (2) plastisin  (3) daun kering\nYang merupakan bahan alam adalah …",
+   "choices": [
+    "(1) dan (3)",
+    "(1) dan (2)",
+    "(2) dan (3)",
+    "hanya (2)"
+   ],
+   "answer": 0,
+   "explain": "Plastisin buatan pabrik.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Karya seni yang dibuat dengan cara menempelkan bahan pada bidang gambar disebut …",
+   "choices": [
+    "kolase",
+    "lukisan",
+    "patung",
+    "origami"
+   ],
+   "answer": 0,
+   "explain": "Kolase = tempel-menempel.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Alat yang digunakan untuk menempel bahan alam pada kertas adalah …",
+   "choices": [
+    "lem",
+    "gunting",
+    "penggaris",
+    "pensil"
+   ],
+   "answer": 0,
+   "explain": "Lem untuk menempel.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Bahan alam yang termasuk biji-bijian adalah …",
+   "choices": [
+    "kacang hijau",
+    "tanah liat",
+    "daun kering",
+    "ranting"
+   ],
+   "answer": 0,
+   "explain": "Kacang hijau = biji.",
+   "img": "🫘",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kolase bunga matahari dibuat dari biji jagung kuning dan biji kacang hijau. Bahannya adalah …",
+   "choices": [
+    "biji jagung dan biji kacang hijau",
+    "biji jagung dan bunga kering",
+    "lada hitam dan ranting kering",
+    "kertas dan plastik"
+   ],
+   "answer": 0,
+   "explain": "Lihat bahan bijinya.",
+   "img": "🌻",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Bahan alam yang lunak dan mudah dibentuk adalah …",
+   "choices": [
+    "tanah liat",
+    "batu bata",
+    "plastisin",
+    "ranting"
+   ],
+   "answer": 0,
+   "explain": "Tanah liat = bahan alam yang lunak. Plastisin buatan pabrik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 3,
+   "q": "Kolase kupu-kupu berwarna cokelat dibuat dari …",
+   "choices": [
+    "daun kering",
+    "ranting kering",
+    "biji-bijian",
+    "kertas warna"
+   ],
+   "answer": 0,
+   "explain": "Daun kering berwarna cokelat.",
+   "img": "🦋🍂",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 3,
+   "q": "Ranting kering adalah bahan alam yang berasal dari …",
+   "choices": [
+    "tumbuhan",
+    "hewan",
+    "tanah liat",
+    "batu"
+   ],
+   "answer": 0,
+   "explain": "Ranting dari pohon.",
+   "img": "🌿",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Bahan yang bisa dipotong, dilipat, dan ditempel disebut bahan …",
+   "choices": [
+    "lembaran",
+    "alam",
+    "pewarna",
+    "cair"
+   ],
+   "answer": 0,
+   "explain": "Kertas, kain, plastik = bahan lembaran.",
+   "img": "📄",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Bahan lembaran ada … jenis (kertas, kain, plastik).",
+   "choices": [
+    "tiga",
+    "satu",
+    "dua",
+    "lima"
+   ],
+   "answer": 0,
+   "explain": "Kertas, kain, plastik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Boneka sayur dan buah dari kain flanel terbuat dari bahan lembaran …",
+   "choices": [
+    "kain",
+    "plastik",
+    "kertas",
+    "kayu"
+   ],
+   "answer": 0,
+   "explain": "Flanel adalah kain.",
+   "img": "🥕🍓",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 4,
+   "q": "Seni melipat kertas disebut …",
+   "choices": [
+    "origami",
+    "onigiri",
+    "kolase",
+    "batik"
+   ],
+   "answer": 0,
+   "explain": "Origami = melipat kertas.",
+   "img": "🦢",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Ayu membuat bunga dari pipet warna-warni. Bahan lembaran yang sulit terurai itu adalah …",
+   "choices": [
+    "plastik",
+    "kertas",
+    "kain",
+    "daun"
+   ],
+   "answer": 0,
+   "explain": "Plastik sulit terurai.",
+   "img": "🥤",
+   "imgSpeak": "",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Ibu menggambar dengan canting dan lilin di atas kain. Ibu sedang membuat …",
+   "choices": [
+    "batik tulis",
+    "origami",
+    "kolase",
+    "lukisan pasir"
+   ],
+   "answer": 0,
+   "explain": "Canting dipakai untuk membatik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Salah satu cara mewarnai bahan lembaran (kain) disebut …",
+   "choices": [
+    "teknik rintang warna",
+    "teknik cetak pasir",
+    "teknik melipat kertas",
+    "teknik menggunting"
+   ],
+   "answer": 0,
+   "explain": "Rintang warna: lilin menahan warna.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "q": "Teknik rintang warna TIDAK dapat dilakukan pada media …",
+   "choices": [
+    "plastik",
+    "kain",
+    "kertas",
+    "kain katun"
+   ],
+   "answer": 0,
+   "explain": "Lilin dan pewarna tidak meresap di plastik.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "q": "Teknik rintang warna digunakan untuk membuat …",
+   "choices": [
+    "batik tulis",
+    "alat tulis",
+    "origami",
+    "kolase"
+   ],
+   "answer": 0,
+   "explain": "Batik = rintang warna dengan lilin.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahan lembaran yang berasal dari serat kayu adalah …",
+   "answer": "kertas",
+   "accept": [],
+   "explain": "Kertas dibuat dari serat kayu.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Bahan lembaran kain berasal dari wol atau …",
+   "answer": "kapas",
+   "accept": [
+    "benang",
+    "sutra",
+    "serat"
+   ],
+   "explain": "Kain dari kapas/wol.",
+   "lembar": true
+  },
+  {
+   "level": 2,
+   "ch": 4,
+   "type": "input",
+   "q": "Kain batik tulis digambar menggunakan …",
+   "answer": "canting",
+   "accept": [],
+   "explain": "Canting berisi lilin cair.",
+   "lembar": true
+  },
+  {
+   "level": 1,
+   "ch": 2,
+   "type": "input",
+   "q": "Krayon atau pastel termasuk pewarna …",
+   "answer": "kering",
+   "accept": [],
+   "explain": "Tidak memakai air.",
+   "lembar": true
+  },
+  {
+   "level": 3,
+   "ch": 4,
+   "type": "input",
+   "q": "Lilin pada batik tulis digunakan untuk … warna.",
+   "answer": "merintangi",
+   "accept": [
+    "menahan",
+    "menutup",
+    "menghalangi",
+    "rintang"
+   ],
+   "explain": "Lilin merintangi warna.",
+   "lembar": true
+  }
+ ]
+}

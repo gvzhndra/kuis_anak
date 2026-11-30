@@ -1,0 +1,513 @@
+{
+ "title": "Belajar Dulu",
+ "lang": "id",
+ "note": "Mini materi Bahasa Indonesia kelas 3, diringkas dari sumatif tengah semester sekolah. Ketuk kartu untuk mendengar.",
+ "topics": [
+  {
+   "id": "kapital",
+   "icon": "🔠",
+   "color": "var(--c1)",
+   "title": "Huruf Kapital",
+   "sub": "awal kalimat, nama orang, hari, bulan, tempat",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Huruf kapital dipakai untuk …",
+     "rows": [
+      {
+       "pic": "✍️",
+       "a": "Awal kalimat",
+       "b": "Anak-anak bermain di halaman."
+      },
+      {
+       "pic": "👤",
+       "a": "Nama orang",
+       "b": "Eko Prasetyo"
+      },
+      {
+       "pic": "📅",
+       "a": "Nama hari & bulan",
+       "b": "hari Senin, bulan Agustus"
+      },
+      {
+       "pic": "🗺️",
+       "a": "Nama tempat & negara",
+       "b": "kota Bandung, Indonesia"
+      }
+     ],
+     "tip": "Kata \"hari\", \"bulan\", \"kota\" ditulis kecil kalau di tengah kalimat; NAMA-nya yang kapital.",
+     "say": [
+      {
+       "text": "Huruf kapital dipakai untuk …. Awal kalimat, Anak-anak bermain di halaman.. Nama orang, Eko Prasetyo. Nama hari & bulan, hari Senin, bulan Agustus. Nama tempat & negara, kota Bandung, Indonesia",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Penulisan nama orang yang benar …",
+     "choices": [
+      "Eko Prasetyo",
+      "eko prasetyo",
+      "Eko prasetyo"
+     ],
+     "answer": 0,
+     "explain": "Setiap kata nama diawali kapital."
+    },
+    {
+     "q": "Yang benar adalah …",
+     "choices": [
+      "Kami libur hari Senin.",
+      "Kami libur hari senin.",
+      "kami libur hari Senin."
+     ],
+     "answer": 0,
+     "explain": "Awal kalimat dan nama hari kapital."
+    },
+    {
+     "q": "Nama negara yang benar …",
+     "choices": [
+      "Indonesia",
+      "indonesia",
+      "INdonesia"
+     ],
+     "answer": 0,
+     "explain": "Huruf pertama kapital."
+    },
+    {
+     "q": "Yang benar adalah …",
+     "choices": [
+      "Paman datang bulan Agustus.",
+      "Paman datang bulan agustus.",
+      "paman datang bulan Agustus."
+     ],
+     "answer": 0,
+     "explain": "Nama bulan kapital."
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true
+  },
+  {
+   "id": "tandabaca",
+   "icon": "❗",
+   "color": "var(--c2)",
+   "title": "Tanda Baca",
+   "sub": "titik, koma, tanya, seru",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Tanda baca di akhir kalimat",
+     "rows": [
+      {
+       "pic": "⏺️",
+       "a": "Titik ( . )",
+       "b": "kalimat berita: Ibu memasak nasi."
+      },
+      {
+       "pic": "❓",
+       "a": "Tanya ( ? )",
+       "b": "kalimat tanya: Berapa harga buku ini?"
+      },
+      {
+       "pic": "❗",
+       "a": "Seru ( ! )",
+       "b": "perintah atau perasaan: Tolong tutup pintu! Aduh, sakit!"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tanda baca di akhir kalimat. Titik ( . ), kalimat berita: Ibu memasak nasi.. Tanya ( ? ), kalimat tanya: Berapa harga buku ini?. Seru ( ! ), perintah atau perasaan: Tolong tutup pintu! Aduh, sakit!",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "title": "Tanda koma ( , )",
+     "rows": [
+      {
+       "pic": "🍎",
+       "a": "Memisahkan daftar",
+       "b": "Ibu membeli apel, jeruk, dan pisang."
+      },
+      {
+       "pic": "🗣️",
+       "a": "Setelah seruan",
+       "b": "Wah, indah sekali!"
+      }
+     ],
+     "say": [
+      {
+       "text": "Tanda koma ( , ). Memisahkan daftar, Ibu membeli apel, jeruk, dan pisang.. Setelah seruan, Wah, indah sekali!",
+       "lang": "id"
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Tolong tutup pintu itu …\" diakhiri tanda …",
+     "choices": [
+      "seru (!)",
+      "tanya (?)",
+      "koma (,)"
+     ],
+     "answer": 0,
+     "explain": "Kalimat perintah."
+    },
+    {
+     "q": "\"Berapa harga buku ini …\" diakhiri tanda …",
+     "choices": [
+      "tanya (?)",
+      "titik (.)",
+      "seru (!)"
+     ],
+     "answer": 0,
+     "explain": "Ada kata tanya."
+    },
+    {
+     "q": "Tanda titik dipakai untuk mengakhiri kalimat …",
+     "choices": [
+      "berita",
+      "tanya",
+      "perintah"
+     ],
+     "answer": 0,
+     "explain": "Kalimat berita/pernyataan."
+    },
+    {
+     "q": "\"Aduh … kakiku sakit!\" mengungkapkan perasaan …",
+     "choices": [
+      "kesakitan",
+      "gembira",
+      "bingung"
+     ],
+     "answer": 0,
+     "explain": "Aduh = sakit."
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true
+  },
+  {
+   "id": "fakta",
+   "icon": "🔍",
+   "color": "var(--c3)",
+   "title": "Fakta & Fiksi",
+   "sub": "nyata atau khayalan?",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Bedanya",
+     "rows": [
+      {
+       "pic": "✅",
+       "a": "Fakta",
+       "b": "benar-benar terjadi dan dapat dibuktikan"
+      },
+      {
+       "pic": "🦄",
+       "a": "Fiksi",
+       "b": "khayalan / rekaan, tidak masuk akal di dunia nyata"
+      }
+     ],
+     "say": [
+      {
+       "text": "Bedanya. Fakta, benar-benar terjadi dan dapat dibuktikan. Fiksi, khayalan / rekaan, tidak masuk akal di dunia nyata",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "Matahari terbit di sebelah timur.",
+     "id": "FAKTA",
+     "pic": "🌅"
+    },
+    {
+     "en": "Burung merpati punya dua sayap.",
+     "id": "FAKTA",
+     "pic": "🕊️"
+    },
+    {
+     "en": "Naga hijau mengeluarkan api.",
+     "id": "FIKSI",
+     "pic": "🐉"
+    },
+    {
+     "en": "Pohon pisang itu menangis.",
+     "id": "FIKSI",
+     "pic": "🌴😢"
+    },
+    {
+     "en": "Laporan hasil pengamatan",
+     "id": "biasanya berisi fakta",
+     "pic": "📋"
+    },
+    {
+     "en": "Dongeng dan fabel",
+     "id": "biasanya berisi fiksi",
+     "pic": "📖🦊"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "\"Sapi adalah hewan pemakan tumbuhan.\" Kalimat …",
+     "choices": [
+      "fakta",
+      "fiksi",
+      "perintah"
+     ],
+     "answer": 0,
+     "explain": "Kenyataan.",
+     "img": "🐄"
+    },
+    {
+     "q": "\"Kucing itu bisa berbicara bahasa manusia.\" Kalimat …",
+     "choices": [
+      "fiksi",
+      "fakta",
+      "berita"
+     ],
+     "answer": 0,
+     "explain": "Khayalan.",
+     "img": "🐈"
+    },
+    {
+     "q": "Ciri kalimat fakta adalah …",
+     "choices": [
+      "dapat dibuktikan",
+      "berdasarkan khayalan",
+      "mustahil terjadi"
+     ],
+     "answer": 0,
+     "explain": "Fakta bisa dibuktikan."
+    },
+    {
+     "q": "Teks yang biasanya berisi fakta …",
+     "choices": [
+      "laporan pengamatan",
+      "dongeng kancil",
+      "kisah penyihir"
+     ],
+     "answer": 0,
+     "explain": "Laporan = nyata."
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true
+  },
+  {
+   "id": "tunggal",
+   "icon": "1️⃣",
+   "color": "var(--c4)",
+   "title": "Kalimat Tunggal",
+   "sub": "satu subjek, satu predikat",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Kalimat tunggal",
+     "rows": [
+      {
+       "pic": "👤",
+       "a": "Subjek (S)",
+       "b": "pelaku: Dona, Wayan, Siti"
+      },
+      {
+       "pic": "🏃",
+       "a": "Predikat (P)",
+       "b": "kegiatan: memetik, memasak, menyiram"
+      },
+      {
+       "pic": "1️⃣",
+       "a": "Ciri",
+       "b": "hanya satu S dan satu P, tanpa kata hubung dan, karena, sebab, lalu"
+      }
+     ],
+     "say": [
+      {
+       "text": "Kalimat tunggal. Subjek (S), pelaku: Dona, Wayan, Siti. Predikat (P), kegiatan: memetik, memasak, menyiram. Ciri, hanya satu S dan satu P, tanpa kata hubung dan, karena, sebab, lalu",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "Siti menyiram bunga.",
+     "id": "kalimat tunggal ✔",
+     "pic": "🌷"
+    },
+    {
+     "en": "Siti menyiram bunga dan ibu menyapu.",
+     "id": "bukan tunggal (ada \"dan\")",
+     "pic": "🌷🧹"
+    },
+    {
+     "en": "Reno bermain bola di lapangan.",
+     "id": "tunggal — keterangan tempat boleh",
+     "pic": "⚽"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Contoh kalimat tunggal …",
+     "choices": [
+      "Dini menggambar pemandangan.",
+      "Ayah membaca dan ibu memasak.",
+      "Edo tidak sekolah karena sakit."
+     ],
+     "answer": 0,
+     "explain": "Satu S, satu P."
+    },
+    {
+     "q": "\"Dona memetik bunga di kebun.\" Subjeknya …",
+     "choices": [
+      "Dona",
+      "memetik",
+      "bunga"
+     ],
+     "answer": 0,
+     "explain": "Pelaku."
+    },
+    {
+     "q": "\"Wayan memasak sayur.\" Predikatnya …",
+     "choices": [
+      "memasak",
+      "Wayan",
+      "sayur"
+     ],
+     "answer": 0,
+     "explain": "Kegiatan."
+    },
+    {
+     "q": "Kalimat tunggal memiliki … predikat.",
+     "choices": [
+      "satu",
+      "dua",
+      "tiga"
+     ],
+     "answer": 0,
+     "explain": "Satu."
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true
+  },
+  {
+   "id": "idepokok",
+   "icon": "💡",
+   "color": "var(--c5)",
+   "title": "Ide Pokok",
+   "sub": "gagasan utama paragraf",
+   "steps": [
+    "cards",
+    "quiz"
+   ],
+   "cards": [
+    {
+     "type": "rule",
+     "title": "Ide pokok",
+     "rows": [
+      {
+       "pic": "💡",
+       "a": "Artinya",
+       "b": "gagasan utama / pikiran utama sebuah paragraf"
+      },
+      {
+       "pic": "1️⃣",
+       "a": "Letaknya",
+       "b": "sering di kalimat pertama"
+      },
+      {
+       "pic": "🔍",
+       "a": "Caranya",
+       "b": "baca teks dengan teliti, cari kalimat yang dijelaskan kalimat lain"
+      }
+     ],
+     "say": [
+      {
+       "text": "Ide pokok. Artinya, gagasan utama / pikiran utama sebuah paragraf. Letaknya, sering di kalimat pertama. Caranya, baca teks dengan teliti, cari kalimat yang dijelaskan kalimat lain",
+       "lang": "id"
+      }
+     ]
+    },
+    {
+     "en": "Kelinci adalah hewan yang lincah.",
+     "id": "ide pokok — kalimat lain menjelaskan kelinci",
+     "pic": "🐇"
+    },
+    {
+     "en": "Wortel kaya akan vitamin A.",
+     "id": "ide pokok — lalu dijelaskan manfaatnya",
+     "pic": "🥕"
+    },
+    {
+     "en": "Buah pisang baik untuk kesehatan.",
+     "id": "ide pokok — lalu vitamin, mudah dicerna",
+     "pic": "🍌"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Ide pokok disebut juga …",
+     "choices": [
+      "gagasan utama",
+      "judul",
+      "kalimat tanya"
+     ],
+     "answer": 0,
+     "explain": "Gagasan utama."
+    },
+    {
+     "q": "Ide pokok sering terletak di kalimat …",
+     "choices": [
+      "pertama",
+      "terakhir saja",
+      "tengah saja"
+     ],
+     "answer": 0,
+     "explain": "Kalimat pertama."
+    },
+    {
+     "q": "Untuk menemukan ide pokok, kita membaca dengan …",
+     "choices": [
+      "teliti",
+      "cepat-cepat",
+      "asal"
+     ],
+     "answer": 0,
+     "explain": "Teliti."
+    },
+    {
+     "q": "\"Hujan deras turun sejak sore. Air menggenangi halaman. Anak-anak bermain air.\" Ide pokoknya …",
+     "choices": [
+      "hujan deras turun",
+      "anak bermain air",
+      "halaman tergenang"
+     ],
+     "answer": 0,
+     "explain": "Semua tentang hujan deras.",
+     "img": "🌧️"
+    }
+   ],
+   "quizMix": 4,
+   "lembar": true
+  }
+ ]
+}
